@@ -1,0 +1,17 @@
+{
+  "name": "floweroflife",
+  "private": true,
+  "type": "module",
+  "description": "Static site for two ebooks on the history of the Flower of Life symbol",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node check.mjs",
+    "dev": "node build.mjs && wrangler dev",
+    "deploy": "node build.mjs && node check.mjs && wrangler deploy"
+  },
+  "devDependencies": {
+    "markdown-it": "^14.1.0",
+    "sharp": "^0.34.0",
+    "wrangler": "^4.0.0"
+  }
+}

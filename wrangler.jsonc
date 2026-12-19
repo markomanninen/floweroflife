@@ -1,0 +1,10 @@
+{
+  // One Cloudflare Worker project that serves both ebooks as static files.
+  "name": "floweroflife",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,93 @@
+{
+    "title": "Artifacts of the Flower of Life",
+    "description": "The essay presents the continuity of historical artifacts of the Flower of Life from 1500 BC to 1500 AD",
+    "author": "Marko T. Manninen",
+    "isbn": "978-952-68480-0-6 (PDF), 978-952-68480-1-3 (EPUB), 978-952-68480-2-0 (MOBI)",
+    
+    "plugins": ["regexplace", "ga"],
+    
+    "pluginsConfig": {
+        "ga": {
+            "token": "UA-70930023-1"
+        },
+        "regexplace": {
+            "substitutes": [
+                {"pattern": "<!-- pagebreak -->", "flags": "g", "substitute": "<div class=\"page-break\"></div>"},
+                {"pattern": "<!-- pagewrapper -->", "flags": "g", "substitute": "<div id=\"_PAGE_PATH_\">"},
+                {"pattern": "<!-- endpagewrapper -->", "flags": "g", "substitute": "</div>"},
+                {"pattern": "<!-- nopb -->", "flags": "g", "substitute": "<div class=\"nopb\">"},
+                {"pattern": "<!-- endnopb -->", "flags": "g", "substitute": "</div>"},
+                {"pattern": "<!-- note -->", "flags": "g", "substitute": "<div class=\"note\">"},
+                {"pattern": "<!-- endnote -->", "flags": "g", "substitute": "</div>"},
+                {
+                    "pattern": "<img ([^>]*) {0,}\/{0,}> {0,}{caption=1([^\\}]*)}", 
+                    "flags": "g", 
+                    "substitute": "<figure id=\"fig_PAGE_LEVEL_._INDEX_\"><img $2 $1><figcaption></figcaption></figure>", 
+                    "decode": true
+                },
+                {
+                    "pattern": "<img (.*)alt=\"([^\"]*)\"(.*) {0,1}\/{0,1}><figcaption></figcaption>", 
+                    "flags": "g", 
+                    "substitute": "<img$1alt=\"$2\"$3><figcaption><span>Picture _PAGE_LEVEL_._INDEX_</span>: $2</figcaption>",
+                    "store": {
+                        "substitute": "<a href=\"_PAGE_PATH_#fig_PAGE_LEVEL_._INDEX_\">Pic. _PAGE_LEVEL_._INDEX_</a> <span>$2</span>",
+                        "variable_name": "pictures"
+                    }
+                },
+                {
+                    "pattern": "<!-- cite author=\"(.*?)\" title=\"(.*?)\" date=\"(.*?)\" location=\"(.*?)\" type=\"(.*?)\"(.*?) -->",
+                    "flags": "g",
+                    "substitute": "<sup><a id=\"cite_INDEX_\" href=\"references.html#ref_PAGE_LEVEL_._INDEX_\" title=\"$1: $2 $3\" type=\"$5\">_INDEX_</a></sup>",
+                    "store": {
+                        "substitute": "<span><a id=\"ref_PAGE_LEVEL_._INDEX_\" href=\"_PAGE_PATH_#cite_INDEX_\">_PAGE_LEVEL_._INDEX_.</a></span> <div><span>$1:</span> <span><a$6>$2</a></span> <span>$3</span> <span>$4</span></div>",
+                        "variable_name": "citations"
+                    }
+                }
+            ]
+        },
+        "": [
+            {
+                "pattern": "((?!([^<]+)?>)([0-9A-Za-z\\u0080-\\u00FF'.-]?)+(?!([^{]+)?})([0-9A-Za-z\\u0080-\\u00FF'])?(?!([^&]+)?;)([0-9A-Za-z\\u0080-\\u00FF']))",
+                "flags": "g",
+                "substitute": "$1",
+                "unreset": true,
+                "store": {
+                    "substitute": "{$1}",
+                    "unique": true,
+                    "lower": true,
+                    "variable_name": "uniquewords"
+                }
+            },
+            {
+                "pattern": "((?!([^<]+)?>)([0-9A-Za-z\\u0080-\\u00FF'.-]?)+(?!([^{]+)?})([0-9A-Za-z\\u0080-\\u00FF'])?(?!([^&]+)?;)([0-9A-Za-z\\u0080-\\u00FF']))",
+                "flags": "g",
+                "substitute": "$1",
+                "unreset": true,
+                "store": {
+                    "substitute": "{$1}",
+                    "variable_name": "allwords"
+                }
+            }
+        ],
+        "sitemap": {
+            "hostname": "http://artifacts.flowerofliferesearch.com/"
+        }
+    },
+    "variables": {
+        "pictures": [],
+        "allwords": [],
+        "uniquewords": [],
+        "citations": []
+    },
+    "pdf": {
+        "headerTemplate": "<html><body><div id=\"pdf-header\" class=\"pdf-header\"><span>_SECTION_&nbsp;</span> <span class=\"header-pages-count sub\"><a href=\"http://artifacts.flowerofliferesearch.com\">http://artifacts.flowerofliferesearch.com</a></span></div><script>if (_PAGENUM_ == 68) document.getElementById('pdf-header').style.display = 'none'</script></body></html>",
+        "footerTemplate": "<html><body><div id=\"pdf-footer\" class=\"pdf-footer\"><span class=\"sub\">_TITLE_ | Published: 12/12/2015 | Updated: 01/12/2016 | _AUTHOR_ © 2016</span> <span class=\"footer-pages-count\"> _PAGENUM_ / 68 </span></div><script>if (_PAGENUM_ == 68) document.getElementById('pdf-footer').style.display = 'none'</script></body></html>"
+    },
+    "styles": {
+        "website": "media/website.css",
+        "ebook": "media/ebook.css",
+        "pdf": "media/ebook.css",
+        "mobi": "media/epub.css",
+        "epub": "media/epub.css"
+    }
+}
