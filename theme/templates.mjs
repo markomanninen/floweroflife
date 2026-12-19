@@ -68,7 +68,7 @@ ${next ? `<a class="pager-link pager-next" href="${next.url}"><span><small>Next<
 <header class="topbar">
 <button type="button" class="btn toc-open" aria-controls="toc" aria-expanded="false">${ICONS.menu}<span>Contents</span></button>
 <a class="topbar-book" href="/${book.slug}/">${esc(book.title)}</a>
-<a class="topbar-home" href="/">All books</a>
+<a class="topbar-home" href="/">Front page</a>
 </header>
 <div class="shell">
 <nav id="toc" class="toc" aria-label="Contents of ${esc(book.title)}">
