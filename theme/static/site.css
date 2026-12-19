@@ -126,6 +126,7 @@ img { max-width: 100%; height: auto; }
 .toc-list a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
 .toc-num { flex: none; min-width: 1.9em; color: var(--soft); font-variant-numeric: tabular-nums; }
 .toc-list a[aria-current="page"] .toc-num { color: inherit; }
+.toc-extra { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
 .toc-foot { margin: 20px 12px 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.95rem; }
 .toc-foot a { display: inline-block; line-height: 44px; }
 

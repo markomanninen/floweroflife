@@ -90,6 +90,10 @@ ${THEME_BUTTON}
 </div>
 <div class="toc-scroll">
 ${toc}
+<ol class="toc-list toc-extra">
+<li><a href="/errata/#${errataAnchor(book)}">Errata to this book</a></li>
+<li><a href="/update-2026/">New findings and citations, 2026</a></li>
+</ol>
 <p class="toc-foot"><a href="/">Flower of Life Research</a></p>
 </div>
 </nav>
