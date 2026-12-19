@@ -72,3 +72,16 @@ export const books = [
     source: 'https://github.com/markomanninen/creativepowerofthefloweroflife',
   },
 ];
+
+// Documents outside the two books. Each one gets its own page and a card on the front page.
+export const documents = [
+  {
+    slug: 'update-2026',
+    file: 'updates/2026.md',
+    title: 'New findings and citations, 2026',
+    label: 'New in 2026',
+    blurb:
+      'A review of what scholars and museums have published since the books came out. It covers changed museum records, new literature on the six-fold lattice, the Cownose pattern and the six-petal rosette, and the works that cite or use the books.',
+    action: 'Read the update',
+  },
+];

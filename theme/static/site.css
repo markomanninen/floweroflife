@@ -16,8 +16,21 @@
   color-scheme: light dark;
 }
 
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #16140f;
+  --panel: #1e1b15;
+  --ink: #e9e2d2;
+  --soft: #a79d89;
+  --line: #37322a;
+  --accent: #dc9a6c;
+  --accent-ink: #1b140d;
+  --note-bg: #2b2516;
+}
+/* Without the theme script the page follows the system setting. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --paper: #16140f;
     --panel: #1e1b15;
     --ink: #e9e2d2;
@@ -185,9 +198,7 @@ figcaption {
 }
 
 img.math { height: auto; width: auto; max-height: 1.9em; vertical-align: middle; }
-@media (prefers-color-scheme: dark) {
-  img.math { filter: invert(0.9) hue-rotate(180deg); }
-}
+:root[data-theme="dark"] img.math { filter: invert(0.9) hue-rotate(180deg); }
 img.faded { opacity: 0.3; }
 img.thumb { display: block; width: 84px; max-width: none; border-radius: 4px; }
 
@@ -290,4 +301,35 @@ img.thumb { display: block; width: 84px; max-width: none; border-radius: 4px; }
   .prose th, .prose td { padding: 8px 8px; }
   .prose th:first-child, .prose td:first-child { padding-left: 0; }
   img.thumb { width: 64px; }
+}
+
+/* Card of a stand-alone document on the front page. */
+.docs { display: grid; gap: 24px; margin-top: 24px; }
+.doc-card {
+  background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--accent);
+  border-radius: 16px; padding: 22px 22px 24px;
+}
+.doc-label { margin: 0 0 0.5rem; color: var(--accent); font: 700 0.8rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; }
+.doc-card h2 { margin: 0 0 0.6rem; font-size: 1.5rem; line-height: 1.2; text-wrap: balance; }
+.doc-card h2 a { color: var(--ink); text-decoration: none; }
+.doc-card p { margin: 0 0 1.1rem; max-width: 46rem; }
+.doc-card .book-actions { justify-content: flex-start; margin: 0 !important; }
+.document .main { padding-top: 8px; }
+.document .prose li { margin: 0.6rem 0; }
+
+/* Diagrams drawn in dark lines on a transparent ground get a paper backing in the dark theme. */
+:root[data-theme="dark"] img.on-paper { background: #efe8d8; border-radius: 6px; }
+:root[data-theme="dark"] figure.fig img.on-paper { padding: 10px; box-sizing: border-box; }
+
+/* Theme switcher. The label names the theme the button switches to. */
+.theme-toggle { flex: none; padding: 0 12px; gap: 6px; font-size: 0.92rem; }
+.theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+.home-top { display: flex; justify-content: flex-end; max-width: 62rem; margin: 0 auto; padding: 12px 20px 0; }
+.home-top + .home-main { padding-top: 12px; }
+@media (max-width: 480px) {
+  .reader .topbar { gap: 8px; }
+  .reader .toc-open { padding: 0 10px; }
+  .reader .topbar-home { font-size: 0.88rem; }
 }

@@ -12,8 +12,8 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import MarkdownIt from 'markdown-it';
 import sharp from 'sharp';
-import { site, books } from './site.config.mjs';
-import { pageShell, homePage, notFoundPage, flowerSvg } from './theme/templates.mjs';
+import { site, books, documents } from './site.config.mjs';
+import { pageShell, docShell, homePage, notFoundPage, flowerSvg } from './theme/templates.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -97,7 +97,7 @@ async function scanImages() {
           jobs.push(
             sharp(abs)
               .metadata()
-              .then((meta) => imageInfo.set(`${book.slug}/${rel}`, { abs, width: meta.width, height: meta.height })),
+              .then((meta) => imageInfo.set(`${book.slug}/${rel}`, { abs, width: meta.width, height: meta.height, alpha: Boolean(meta.hasAlpha) })),
           );
         }
       }
@@ -116,7 +116,7 @@ function useImage(bookSlug, rel, maxWidth = MAX_IMAGE_WIDTH) {
   const suffix = maxWidth === MAX_IMAGE_WIDTH ? '' : `-${maxWidth}`;
   const url = `/${bookSlug}/${rel.replace(/\.(jpe?g|png)$/i, '')}${suffix}.webp`;
   usedImages.set(url, { abs: info.abs, width });
-  return { url, width, height };
+  return { url, width, height, alpha: info.alpha };
 }
 
 async function writeImages() {
@@ -378,6 +378,8 @@ function finishHtml(page, html, byKey, allPages) {
       attrs.delete('height');
       classes.add('thumb');
     }
+    // A picture with transparency needs a light backing in the dark theme.
+    if (img.alpha && !isMath) classes.add('on-paper');
     const widthAttr = attrs.get('width');
     if (widthAttr && /%$/.test(widthAttr)) {
       attrs.set('style', `${attrs.get('style') || ''}width:${widthAttr};`);
@@ -515,7 +517,17 @@ async function main() {
     });
   }
 
-  write('index.html', homePage({ site, books, esc, flower: flowerSvg() }));
+  // Stand-alone documents, such as the research update.
+  for (const doc of documents) {
+    const page = { source: fs.readFileSync(path.join(ROOT, doc.file), 'utf8') };
+    let body = renderMarkdown(page);
+    body = body.replace(/<a href="(https?:[^"]*)"/g, '<a href="$1" rel="noopener"');
+    body = body.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, '</table></div>');
+    write(path.join(doc.slug, 'index.html'), docShell({ site, doc, body, esc }));
+    urls.push(`/${doc.slug}/`);
+  }
+
+  write('index.html', homePage({ site, books, documents, esc, flower: flowerSvg() }));
   write('404.html', notFoundPage({ site, books, esc }));
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
   write(

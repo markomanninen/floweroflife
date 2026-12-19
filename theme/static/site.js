@@ -1,3 +1,25 @@
+// Theme switcher. The choice is kept on the device, and the first visit
+// follows the system setting.
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.theme-toggle');
+  function show() {
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    buttons.forEach(function (button) {
+      button.querySelector('.theme-label').textContent = next === 'dark' ? 'Dark' : 'Light';
+      button.setAttribute('aria-label', 'Switch to the ' + next + ' theme');
+    });
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      show();
+    });
+  });
+  show();
+})();
+
 // Contents panel of the reader. On a wide screen the panel is a fixed
 // sidebar. On a narrow screen it opens as a modal panel that closes from its
 // close button, from the Escape key or by choosing a chapter.
