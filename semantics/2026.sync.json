@@ -123,7 +123,12 @@
   "searched.p2.s2:02447c0fd312"
  ],
  "a-petrie-ajoittamaton": [
-  "searched.p2.s4:c3cc76d10b57"
+  "searched.p2.s4:20cba111d607"
+ ],
+ "a-petrie-murray": [
+  "searched.p2.s5:c172e0f14839",
+  "searched.p2.s6:733ddf3b67f6",
+  "searched.p2.s7:cb5352499ec5"
  ],
  "a-petrie-lasi": [
   "searched.p3.s1:c1078a9fb5af",
@@ -379,6 +384,7 @@
   "open.p4.s1:8aa1a813c94c"
  ],
  "o-petrie-1935": [
-  "open.p5.s1:1dadb1ea0709"
+  "open.p5.s1:44b29d198fc2",
+  "open.p5.s2:62359d491433"
  ]
 }

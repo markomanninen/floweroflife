@@ -434,9 +434,24 @@
    "type": "lahde",
    "section": "searched",
    "laji": "A",
-   "title": "Tietue ei anna ajoitusta eikä löytöpaikkaa ja viittaa Petrien julkaisuun 1935",
+   "title": "Museon tietue ei anna sirulle ajoitusta eikä löytöpaikkaa",
    "units": [
     "searched.p2.s4"
+   ],
+   "edellyttaa": [
+    "a-petrie-siru"
+   ]
+  },
+  {
+   "id": "a-petrie-murray",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Murray julkaisi sirun 1935 koptilaisena maalattuna keramiikkana, ilman vuosisataa, käsin piirrettynä mallikappaleena",
+   "units": [
+    "searched.p2.s5",
+    "searched.p2.s6",
+    "searched.p2.s7"
    ],
    "edellyttaa": [
     "a-petrie-siru"
@@ -1314,12 +1329,14 @@
    "type": "oletus",
    "section": "open",
    "laji": "O",
-   "title": "Petrien sirun ajoitus ja löytöpaikka pitäisi löytyä vuoden 1935 julkaisusta, jota ei ole luettu",
+   "title": "Sirun UC19502 löytöpaikka on tuntematon, koska tietue ja Murrayn artikkeli eivät nimeä sitä, ja kuvataulun V kuvateksti on näkemättä",
    "units": [
-    "open.p5"
+    "open.p5.s1",
+    "open.p5.s2"
    ],
    "edellyttaa": [
-    "a-petrie-ajoittamaton"
+    "a-petrie-ajoittamaton",
+    "a-petrie-murray"
    ]
   }
  ],
@@ -1426,6 +1443,11 @@
   },
   {
    "from": "o-petrie-1935",
+   "type": "rajaa",
+   "to": "t-petrie-neliohila"
+  },
+  {
+   "from": "a-petrie-murray",
    "type": "rajaa",
    "to": "t-petrie-neliohila"
   }

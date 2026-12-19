@@ -632,8 +632,26 @@
       {
        "id": "searched.p2.s4",
        "line": 50,
-       "hash": "c3cc76d10b57",
-       "text": "The record gives no date and no findspot, and it names the place where Flinders Petrie published the sherd, Ancient Egypt and the East, 1935, plate V, 6."
+       "hash": "20cba111d607",
+       "text": "The record gives no date and no findspot."
+      },
+      {
+       "id": "searched.p2.s5",
+       "line": 50,
+       "hash": "c172e0f14839",
+       "text": "Margaret Murray published the sherd in 1935 as Coptic painted pottery, which places it in Christian Egypt, many centuries after the Bronze Age objects of the books (\"Coptic Painted Pottery\", Ancient Egypt and the East, June 1935, page 9, plate V, 6)."
+      },
+      {
+       "id": "searched.p2.s6",
+       "line": 50,
+       "hash": "733ddf3b67f6",
+       "text": "She gives no century for it and writes that \"the exact dating of Coptic pottery is still unknown\"."
+      },
+      {
+       "id": "searched.p2.s7",
+       "line": 50,
+       "hash": "cb5352499ec5",
+       "text": "She calls the sherd \"an artist's pattern-piece\", because the design stays inside a rectangle, and she notes that the circles \"have been drawn by hand without any mechanical means\"."
       }
      ]
     },
@@ -1701,8 +1719,14 @@
       {
        "id": "open.p5.s1",
        "line": 123,
-       "hash": "1dadb1ea0709",
-       "text": "The date and findspot of the Petrie Museum sherd UC19502 should be in Petrie's publication of 1935, which has not been read for this page."
+       "hash": "44b29d198fc2",
+       "text": "The findspot of the Petrie Museum sherd UC19502 is still unknown, because neither the museum's record nor Murray's article of 1935 names one."
+      },
+      {
+       "id": "open.p5.s2",
+       "line": 123,
+       "hash": "62359d491433",
+       "text": "The article was read for this page from the text of the scan, and the caption on its plate V was not seen."
       }
      ]
     }
@@ -1739,6 +1763,6 @@
  "counts": {
   "sections": 10,
   "paragraphs": 68,
-  "sentences": 196
+  "sentences": 200
  }
 }
