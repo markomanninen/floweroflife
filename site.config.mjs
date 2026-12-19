@@ -94,5 +94,7 @@ export const documents = [
     blurb:
       'Statements in the two books that have turned out to be wrong, each with a link to the place in the book and to the source of the correction.',
     action: 'Read the errata',
+    // The front page links to the errata from each book's card, so this page has no card of its own.
+    card: false,
   },
 ];
