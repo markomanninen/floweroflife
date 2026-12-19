@@ -124,9 +124,9 @@
    "type": "maaritelma",
    "section": "intro",
    "laji": "D",
-   "title": "Ensimmäinen kirja kutsuu neljän suunnan hilaa nimellä Cownose, babylonialaisittain apsamikku",
+   "title": "Ensimmäinen kirja kutsuu neljän suunnan hilaa nimellä Cownose babylonialaisen sanan apsamikku mukaan, jolla matemaattiset tekstit nimeävät neljän ympyrän välisen koveran neliön",
    "units": [
-    "intro.p4.s4"
+    "intro.p4.s4-s5"
    ],
    "edellyttaa": [
     "d-neliohila",
@@ -151,9 +151,9 @@
    "type": "lahde",
    "section": "oldest",
    "laji": "A",
-   "title": "Ensimmäinen kirja ajoittaa vanhimmat varmat kuuden suunnan hilat noin vuosiin 1600–1100 eaa.",
+   "title": "Ensimmäinen kirja ajoittaa kuvion varhaisimmat esiintymät noin vuosiin 1600–1100 eaa., ja varhaisimmat (Mykenen kultalevyt, Theban rasian kansi) ovat rajattuja kuvioita, eivät kentän täyttävää hilaa",
    "units": [
-    "oldest.p1.s1"
+    "oldest.p1.s1-s2"
    ],
    "edellyttaa": [
     "d-kuusihila",
@@ -167,13 +167,23 @@
    "laji": "A",
    "title": "Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.",
    "units": [
-    "oldest.p1.s2"
+    "oldest.p1.s3"
    ],
    "edellyttaa": [
     "a-kirjan-ajoitus",
     "o-rajaus"
    ],
    "taustatieto": "Haun oma tulos. Särmät tukee kertovat, mitkä osion kohdat koettelevat sitä, eivätkä ne ole johto."
+  },
+  {
+   "id": "o-quivron",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "O",
+   "title": "Toisen kirjan aiempi ehdokas, Quivronin kuvan 16.8 Indus-ornamentti ennen vuotta 2500 eaa., jää ratkaisematta, koska esinettä ei ole löydetty eikä piirrosta tarkistettu",
+   "units": [
+    "oldest.p1.s4-s5"
+   ]
   },
   {
    "id": "a-met-rasia",
@@ -193,9 +203,9 @@
    "type": "lahde",
    "section": "oldest",
    "laji": "A",
-   "title": "Garfinkel ja Krulwich laskivat 375 Halaf-keramiikan kukkaa, joiden terälehtiluvut kahdentuvat ja joissa kuusi on poikkeus",
+   "title": "Garfinkel ja Krulwich laskivat 375 Halaf-keramiikan kukkaa: suurissa kukissa 4, 8, 16 ja 32 terälehteä, yhden maljan pohjassa 64 kukan ruudukko, kuusiterälehtisiä vähän",
    "units": [
-    "oldest.p3.s1-s4"
+    "oldest.p3.s1-s5"
    ]
   },
   {
@@ -203,9 +213,9 @@
    "type": "vaite",
    "section": "oldest",
    "laji": "T",
-   "title": "Halaf-keramiikka ei anna hilalle varhaisempaa esimerkkiä, koska jokainen kukka on yksittäinen",
+   "title": "Halaf-keramiikka ei anna hilalle varhaisempaa esimerkkiä, koska kukat ovat erillään tai ruudukon ruuduissa eikä tutkimus raportoi lomittaisten ympyröiden hilaa",
    "units": [
-    "oldest.p3.s5"
+    "oldest.p3.s6"
    ],
    "johto": [
     "a-kirjan-ajoitus",
@@ -318,7 +328,7 @@
    "type": "vaite",
    "section": "museums",
    "laji": "T",
-   "title": "Lomittaiset ympyrät, joissa kussakin on kuusi terälehteä, ovat kuuden suunnan hila eivätkä yksittäinen ruusuke",
+   "title": "Lomittaiset ympyrät, joissa kussakin on kuusi terälehteä, vastaavat kuuden suunnan hilaa, koska ympyrät jakavat terälehtensä hilana ja ruusuke on yksittäinen ympyrä",
    "units": [
     "museums.p8.s2"
    ],
@@ -333,7 +343,7 @@
    "type": "oletus",
    "section": "searched",
    "laji": "O",
-   "title": "Haku kävi läpi yhdentoista museon verkkoluettelot kuvioiden sanoilla ja esinetyypeillä",
+   "title": "Haku kävi läpi kolmentoista museon verkkoluettelot kuvioiden sanoilla ja esinetyypeillä",
    "units": [
     "searched.p1"
    ],
@@ -427,7 +437,7 @@
    "type": "vaite",
    "section": "searched",
    "laji": "T",
-   "title": "Yhdestätoista luettelosta ei löytynyt kirjoista puuttuvaa kuuden suunnan hilaa",
+   "title": "Kolmestatoista luettelosta ei löytynyt kirjoista puuttuvaa kuuden suunnan hilaa",
    "units": [
     "searched.p6.s1"
    ],
@@ -444,9 +454,9 @@
    "type": "oletus",
    "section": "searched",
    "laji": "O",
-   "title": "Luettelohaku lukee kuraattorien kuvauksia, joten hila voi jäädä löytymättä, ja viittä museota ei voitu hakea",
+   "title": "Luettelohaku lukee kuraattorien kuvauksia, joten hila voi jäädä löytymättä; Leidenin ja Toronton avatut kuvat eivät näytä hilaa, ja kolme museota jäi hakematta (Fitzwilliam huoltokatko, Berliini aikakatkaisu, Penn pääsy evätty)",
    "units": [
-    "searched.p6.s2-s4"
+    "searched.p6.s2-s6"
    ],
    "edellyttaa": [
     "o-museohaku"
@@ -634,7 +644,7 @@
    "laji": "T",
    "title": "Induksen intersecting circle -kuvio kahtena siirrettynä kerroksena on neljän suunnan hila",
    "units": [
-    "fourfold.p3.s4"
+    "fourfold.p3.s4-s5"
    ],
    "johto": [
     "a-indus-viite",
@@ -647,9 +657,9 @@
    "type": "lahde",
    "section": "fourfold",
    "laji": "A",
-   "title": "Tekijät pitävät jokaista selitystä kuvion piirtotavasta arvauksena",
+   "title": "Tekijöiden mukaan ympyrä syntyy helposti narulla ja tikulla tai painamalla pyöreä esine saveen ja harpin kaltaisista välineistä on näyttöä, ja arvailua on vain ympyröiden tähtitieteellinen merkitys",
    "units": [
-    "fourfold.p3.s5"
+    "fourfold.p3.s6-s7"
    ],
    "edellyttaa": [
     "t-indus-kaksi-kerrosta"
@@ -660,9 +670,9 @@
    "type": "lahde",
    "section": "fourfold",
    "laji": "A",
-   "title": "Sparavigna ja Baldi kuvaavat Khan haudan puupaneelin (noin 1400–1350 eaa., Museo Egizio), ja kuva 4 on sen valokuva",
+   "title": "Sparavigna ja Baldi kuvaavat arkkitehti Khan (toimi noin 1400–1350 eaa.) haudan puupaneelin, joka on Torinon Museo Egiziossa, ja kuva 4 on sen valokuva",
    "units": [
-    "fourfold.p4.s1-s3"
+    "fourfold.p4.s1-s4"
    ]
   },
   {
@@ -670,13 +680,23 @@
    "type": "vaite",
    "section": "fourfold",
    "laji": "T",
-   "title": "Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan",
+   "title": "Valokuvan samankokoiset mustat ympyrät jakautuvat naapuriensa leikkaamina neljään terälehteen, joten paneelissa on neljän suunnan hila",
    "units": [
-    "fourfold.p4.s4"
+    "fourfold.p4.s5"
    ],
    "johto": [
     "a-kha",
     "d-neliohila"
+   ]
+  },
+  {
+   "id": "a-kha-kuvateksti",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Kuvatekstin mukaan punaiset viivat merkitsevät ympyröiden keskipisteiden ruudukon",
+   "units": [
+    "fourfold.p4.s6"
    ]
   },
   {
@@ -686,7 +706,7 @@
    "laji": "A",
    "title": "Tekijät päättelevät harpin ja viivaimen käytön ja pitävät paneelia valmistelupiirroksena",
    "units": [
-    "fourfold.p4.s5"
+    "fourfold.p4.s7"
    ],
    "edellyttaa": [
     "t-kha-neliohila"
@@ -699,7 +719,7 @@
    "laji": "A",
    "title": "Artikkeli on vertaisarvioimaton preprint",
    "units": [
-    "fourfold.p4.s6"
+    "fourfold.p4.s8"
    ],
    "edellyttaa": [
     "a-kha"
@@ -710,9 +730,9 @@
    "type": "lahde",
    "section": "fourfold",
    "laji": "A",
-   "title": "Xie Mingliang seuraa neliterälehtistä ketjukuviota Tang-kauden ajoitetuissa esineissä ja katsoo sen tulleen lännestä",
+   "title": "Xie Mingliang seuraa neliterälehtistä ketjukuviota Tang-kauden ajoitetuissa esineissä ja katsoo sen luultavasti tulleen lännestä",
    "units": [
-    "fourfold.p5.s1-s3"
+    "fourfold.p5.s1-s4"
    ]
   },
   {
@@ -722,7 +742,7 @@
    "laji": "T",
    "title": "Neliterälehtinen ketju on neljän suunnan hila, Japanissa shippō",
    "units": [
-    "fourfold.p5.s4"
+    "fourfold.p5.s5"
    ],
    "johto": [
     "a-xie",
@@ -737,7 +757,7 @@
    "laji": "A",
    "title": "Xie toistaa vuoden 1103 Yingzao Fashin ristikkoikkunoiden kuviot, ja sivu tunnistaa kuvan 20 neljän suunnan hilaksi ja kuvan 22 kahdeksi kuusijakoiseksi malliksi",
    "units": [
-    "fourfold.p5.s5-s7"
+    "fourfold.p5.s6-s8"
    ],
    "edellyttaa": [
     "a-xie",
@@ -752,7 +772,7 @@
    "laji": "A",
    "title": "Kuvataulu tarkistettiin Siku Quanshu -käsikirjoituksen skannauksesta (nide 32, kuva 100)",
    "units": [
-    "fourfold.p5.s8"
+    "fourfold.p5.s9"
    ],
    "edellyttaa": [
     "a-yingzao"
@@ -765,7 +785,7 @@
    "laji": "T",
    "title": "Mallissa culiu chong qiuwen jokaisessa ympyrässä on kuusi naapurien kanssa jaettua terälehteä, joten se on kuuden suunnan hila",
    "units": [
-    "fourfold.p5.s9"
+    "fourfold.p5.s10"
    ],
    "johto": [
     "a-yingzao-kuvataulu",
@@ -779,7 +799,7 @@
    "laji": "A",
    "title": "Mallissa culiu tianhua qiuwen ympyrät ovat kauempana toisistaan, naapuri leikkaa vain kapean linssin ja keskellä on pieni kukka",
    "units": [
-    "fourfold.p5.s10"
+    "fourfold.p5.s11"
    ],
    "edellyttaa": [
     "a-yingzao-kuvataulu"
@@ -792,7 +812,7 @@
    "laji": "A",
    "title": "Sama nide piirtää kuuden suunnan hilan myös kattopaneeliin culiu qiuwen kuusikulmion sisään (kuva 94)",
    "units": [
-    "fourfold.p5.s11"
+    "fourfold.p5.s12"
    ],
    "edellyttaa": [
     "a-yingzao-kuvataulu",
@@ -806,7 +826,7 @@
    "laji": "T",
    "title": "Yingzao Fashi on uusi kiinalainen lähde molemmille hiloille, koska kirjat eivät mainitse sitä",
    "units": [
-    "fourfold.p5.s12"
+    "fourfold.p5.s13"
    ],
    "johto": [
     "a-yingzao",
@@ -821,7 +841,7 @@
    "laji": "A",
    "title": "Käsikirjan teksti on vuodelta 1103, ja piirrokset tunnetaan myöhemmistä kopioista",
    "units": [
-    "fourfold.p5.s13"
+    "fourfold.p5.s14"
    ],
    "edellyttaa": [
     "a-yingzao"
@@ -834,7 +854,7 @@
    "laji": "A",
    "title": "Xie ajoittaa Kouyunjikin huoneen I kynnyksen noin vuosiin 668–631 eaa. ja kertoo Readen näkemyksen tekstiilimallista",
    "units": [
-    "fourfold.p5.s14"
+    "fourfold.p5.s15"
    ],
    "edellyttaa": [
     "a-xie"
@@ -993,7 +1013,7 @@
    "type": "lahde",
    "section": "rosette",
    "laji": "A",
-   "title": "Englantilaisten rakennusten suojamerkkien tutkimus tuntee ruusukkeen nimillä hexafoil ja daisy wheel, ja Hoggard ja Lacy viittaavat kirjaan",
+   "title": "Vanhojen rakennusten ja hautakivien suojamerkkien tutkimus kirjaa ruusukkeen nimillä hexafoil ja daisy wheel, ja Hoggard ja Lacy viittaavat ensimmäiseen kirjaan",
    "units": [
     "rosette.p4"
    ],
@@ -1133,7 +1153,7 @@
    "type": "lahde",
    "section": "citing",
    "laji": "A",
-   "title": "Kaksi turkkilaista tutkimusta (Gökler, Şen) käyttää kirjoja laajasti, ja molemmat on luettu kokonaan",
+   "title": "Kaksi turkkilaista tutkimusta käyttää kirjoja laajasti: Gökler raportoi yksittäisiä ruusukkeita moskeijoissa vuodesta 1605 ja ajoittaa osan myöhempiin korjauksiin, Şen kirjaa 18 Karsin hautakiveä (1823–1902), joista yhdessä on täysi Flower of Life",
    "units": [
     "citing.p1",
     "citing.p2",
@@ -1148,18 +1168,28 @@
    "type": "lahde",
    "section": "citing",
    "laji": "A",
-   "title": "Kuusi muuta teosta luettelee kirjat lähteissään",
+   "title": "Neljä teosta luettelee ensimmäisen kirjan lähteissään, ja jokainen viite on nähty",
    "units": [
     "citing.p4",
     "citing.p5",
     "citing.p6",
     "citing.p7",
-    "citing.p8",
-    "citing.p9",
-    "citing.p10"
+    "citing.p8"
    ],
    "edellyttaa": [
     "d-kirjat"
+   ]
+  },
+  {
+   "id": "o-scholar",
+   "type": "lahde",
+   "section": "citing",
+   "laji": "O",
+   "title": "Google Scholar listaa kaksi muuta viittaavaa työtä (Hoggard 2022, Persengieva 2021), joita ei saatu auki, joten viittauksen sisältö on lukematta",
+   "units": [
+    "citing.p9",
+    "citing.p10",
+    "citing.p11"
    ]
   },
   {
@@ -1169,10 +1199,10 @@
    "laji": "A",
    "title": "Tekijä tietää kolme muuta kirjojen käyttöä: Morroni, DeMeritt ja Resonance Science Foundation",
    "units": [
-    "citing.p11",
     "citing.p12",
     "citing.p13",
-    "citing.p14"
+    "citing.p14",
+    "citing.p15"
    ],
    "edellyttaa": [
     "d-kirjat"
