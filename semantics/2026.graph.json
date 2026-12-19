@@ -23,32 +23,38 @@
    "thread": "Vertaa viiden esineen tietoja kirjassa ja museoiden luetteloissa."
   },
   {
-   "id": "fourfold",
+   "id": "searched",
    "map_code": "3",
+   "otsikko": "Museum collections searched for further objects",
+   "thread": "Kertoo, mistä museoluetteloista uusia esineitä haettiin, mitä löytyi ja mitä ei voitu hakea."
+  },
+  {
+   "id": "fourfold",
+   "map_code": "4",
    "otsikko": "New literature on the four-fold lattice",
    "thread": "Tunnistaa neljän suunnan hilan neljän alueen uusista lähteistä määritelmän avulla."
   },
   {
    "id": "rosette",
-   "map_code": "4",
+   "map_code": "5",
    "otsikko": "New literature on the six-petal rosette",
    "thread": "Luettelee ruusukkeen uuden tutkimuksen."
   },
   {
    "id": "regions",
-   "map_code": "5",
+   "map_code": "6",
    "otsikko": "Sub-Saharan Africa, the Americas and Oceania",
    "thread": "Kertoo, mistä kolmea kuviota haettiin kirjojen ulkopuolisilta alueilta ja ettei niitä löytynyt."
   },
   {
    "id": "citing",
-   "map_code": "6",
+   "map_code": "7",
    "otsikko": "Works that cite or use the books",
    "thread": "Luettelee kirjoja käyttävät ja niihin viittaavat teokset."
   },
   {
    "id": "open",
-   "map_code": "7",
+   "map_code": "8",
    "otsikko": "Questions the review left open",
    "thread": "Kirjaa haun rajat."
   }
@@ -320,6 +326,130 @@
     "a-bm-kuvaus",
     "d-kuusihila",
     "d-ruusuke"
+   ]
+  },
+  {
+   "id": "o-museohaku",
+   "type": "oletus",
+   "section": "searched",
+   "laji": "O",
+   "title": "Haku kävi läpi yhdentoista museon verkkoluettelot kuvioiden sanoilla ja esinetyypeillä",
+   "units": [
+    "searched.p1"
+   ],
+   "edellyttaa": [
+    "d-kirjat",
+    "o-kolme-kuviota"
+   ]
+  },
+  {
+   "id": "a-petrie-siru",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Petrie-museon ruukunsirussa UC19502 mustat ympyrät leikkaavat toisensa terälehdiksi punaisten koverien neliöiden ympärille, ja valokuva on katsottu",
+   "units": [
+    "searched.p2.s1",
+    "searched.p2.s3"
+   ],
+   "edellyttaa": [
+    "o-museohaku"
+   ]
+  },
+  {
+   "id": "t-petrie-neliohila",
+   "type": "vaite",
+   "section": "searched",
+   "laji": "T",
+   "title": "Petrien siru UC19502 kantaa neljän suunnan hilaa",
+   "units": [
+    "searched.p2.s2"
+   ],
+   "johto": [
+    "a-petrie-siru",
+    "d-neliohila"
+   ]
+  },
+  {
+   "id": "a-petrie-ajoittamaton",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Tietue ei anna ajoitusta eikä löytöpaikkaa ja viittaa Petrien julkaisuun 1935",
+   "units": [
+    "searched.p2.s4"
+   ],
+   "edellyttaa": [
+    "a-petrie-siru"
+   ]
+  },
+  {
+   "id": "a-petrie-lasi",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Petrien lasimaljan UC22191 muotissa on intersecting circles, eikä pieni valokuva näytä, kumpi hila",
+   "units": [
+    "searched.p3"
+   ],
+   "edellyttaa": [
+    "o-museohaku"
+   ]
+  },
+  {
+   "id": "a-getty-mosaiikki",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Gettyn roomalaisen lattiamosaiikin paneelit (Sainte-Colombe, 150–200 jaa.) kuvataan risteävien ympyröiden kentäksi, ja hila tunnetaan vain kuvauksesta",
+   "units": [
+    "searched.p4"
+   ],
+   "edellyttaa": [
+    "o-museohaku"
+   ]
+  },
+  {
+   "id": "a-ashmolean",
+   "type": "lahde",
+   "section": "searched",
+   "laji": "A",
+   "title": "Ashmoleanin luettelossa on Egyptin tekstiilejä 900–1400-luvuilta ja japanilaisia shippō-miekansuojuksia 1600–1800-luvuilta, luettu ilman kuvia",
+   "units": [
+    "searched.p5"
+   ],
+   "edellyttaa": [
+    "o-museohaku"
+   ]
+  },
+  {
+   "id": "t-ei-uutta-kuusihilaa",
+   "type": "vaite",
+   "section": "searched",
+   "laji": "T",
+   "title": "Yhdestätoista luettelosta ei löytynyt kirjoista puuttuvaa kuuden suunnan hilaa",
+   "units": [
+    "searched.p6.s1"
+   ],
+   "johto": [
+    "o-museohaku",
+    "t-petrie-neliohila",
+    "a-petrie-lasi",
+    "a-getty-mosaiikki",
+    "a-ashmolean"
+   ]
+  },
+  {
+   "id": "o-museohaun-raja",
+   "type": "oletus",
+   "section": "searched",
+   "laji": "O",
+   "title": "Luettelohaku lukee kuraattorien kuvauksia, joten hila voi jäädä löytymättä, ja viittä museota ei voitu hakea",
+   "units": [
+    "searched.p6.s2-s4"
+   ],
+   "edellyttaa": [
+    "o-museohaku"
    ]
   },
   {
@@ -1088,16 +1218,29 @@
    ]
   },
   {
-   "id": "o-museot",
+   "id": "o-hendrickx",
    "type": "oletus",
    "section": "open",
    "laji": "O",
-   "title": "Useiden suurten museoiden kokoelmia ei haettu esine kerrallaan",
+   "title": "Hendrickx-Baudot'n artikkeli risteävistä ympyröistä Lähi-idän maalatussa keramiikassa (1970) on lukematta",
    "units": [
     "open.p4"
    ],
    "edellyttaa": [
-    "o-rajaus"
+    "o-museohaku"
+   ]
+  },
+  {
+   "id": "o-petrie-1935",
+   "type": "oletus",
+   "section": "open",
+   "laji": "O",
+   "title": "Petrien sirun ajoitus ja löytöpaikka pitäisi löytyä vuoden 1935 julkaisusta, jota ei ole luettu",
+   "units": [
+    "open.p5"
+   ],
+   "edellyttaa": [
+    "a-petrie-ajoittamaton"
    ]
   }
  ],
@@ -1158,11 +1301,6 @@
    "to": "o-enin-neliohilasta"
   },
   {
-   "from": "o-museot",
-   "type": "rajaa",
-   "to": "a-ei-vanhempaa"
-  },
-  {
    "from": "a-met-rasia",
    "type": "havainnollistaa",
    "to": "a-kirjan-ajoitus"
@@ -1191,6 +1329,26 @@
    "from": "a-pullen",
    "type": "tukee",
    "to": "t-bara-vanhin"
+  },
+  {
+   "from": "o-museohaun-raja",
+   "type": "rajaa",
+   "to": "t-ei-uutta-kuusihilaa"
+  },
+  {
+   "from": "t-ei-uutta-kuusihilaa",
+   "type": "tukee",
+   "to": "a-ei-vanhempaa"
+  },
+  {
+   "from": "a-petrie-ajoittamaton",
+   "type": "rajaa",
+   "to": "t-petrie-neliohila"
+  },
+  {
+   "from": "o-petrie-1935",
+   "type": "rajaa",
+   "to": "t-petrie-neliohila"
   }
  ]
 }

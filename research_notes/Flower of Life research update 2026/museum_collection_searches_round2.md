@@ -2,7 +2,7 @@
 
 Patterns used. (1) six-fold lattice, (2) four-fold lattice (intersecting circles on a square grid), (3) single six-petal compass rosette. A verdict marked "picture" comes from an object picture that was viewed, and one marked "text" comes from the museum's words alone.
 
-Summary so far. Two Petrie Museum objects carry pattern 2 or a close relative. The Getty holds Roman floor mosaic panels described as a field of intersecting circles. Walters, Ashmolean and Museo Egizio gave nothing for patterns 1 and 2 before the late Islamic and Japanese periods. Penn, Fitzwilliam and the Israel Museum are blocked. ISAC gave only painted sherds with joined circles by text and a useful literature lead (Hendrickx-Baudot 1970). The run was cut off by an IDE restart after the Petrie search, and the remaining museums are listed at the end.
+Summary so far. Two Petrie Museum objects carry pattern 2 or a close relative, one of them a painted sherd with a square lattice of intersecting circles seen in the picture. The Getty holds two Roman floor mosaic panels (AD 150-200) described as a field of intersecting circles and small crosses, by text only. Walters, Ashmolean and Museo Egizio gave nothing for patterns 1 and 2 before the late Islamic and Japanese periods. Penn, Fitzwilliam and the Israel Museum are blocked. ISAC gave only painted sherds with joined circles by text and a useful literature lead (Hendrickx-Baudot 1970). The run was cut off once by an IDE restart and then completed for the museums that could be reached.
 
 ## Petrie Museum (UCL), searched through Chrome
 
@@ -44,11 +44,13 @@ Negative or minor.
 - Kha tomb objects found, none with a circle grid in its heading. Suppl. 8212 and 8213 (boxes decorated with offering scenes), 8314, 8378, 8412, 8421, 8440, 8450, 8477, 8479 beauty-case, 8493, 8514, 8515, 8527, 8593, 8600, 8613, 8615/01 inlaid box, 8617. The black-circle panel was not identified, because headings seldom mention ornament and no picture of each was viewed.
 - Verdict. Not found. The inventory number remains unknown.
 
-## J. Paul Getty Museum, searched partly (SPARQL)
+## J. Paul Getty Museum, partly searched (SPARQL)
 
-- Route. data.getty.edu/museum/collection/sparql with a CONTAINS filter on crm:P190_has_symbolic_content (descriptions). One phrase takes about 45 seconds, and parallel requests exhaust memory on the server (error MemoryLimitExceededException), so queries must run one at a time. A second sequence of phrases was running when the IDE restart killed it.
-- Done. "intersecting circles" returned Getty floor mosaic panels, see the hit below. A broad "circles" query returned a truncated file that was not read in full.
-- Hit by text. Object ids a60eba97-1a38-4ff1-8601-286b4eab602c (proper right bottom corner panel B1 on plan) and ddc58cc3-0997-4b50-b763-278ff59dd7d8 (proper left bottom corner panel A on plan) of a floor mosaic, "meander pattern on the outer border, double strand guilloche, and a field of intersecting circles and small crosses". A Roman mosaic field of intersecting circles is pattern 2 or 1 by text only. Accession numbers, culture and date were not yet read from the object records (the Linked Art record is at https://data.getty.edu/museum/collection/object/<id>).
+- Route. data.getty.edu/museum/collection/sparql with a CONTAINS filter on crm:P190_has_symbolic_content (the description statements). One phrase takes 45 seconds or more, and parallel requests exhaust the server's memory (MemoryLimitExceededException), so queries must run one at a time. Phrases completed. "intersecting circles" (hit below) and "interlaced circle" (0). The phrases overlapping circle, interlocking circle, hexafoil, six-petal and compass did not return within 300 seconds, or were cut off by the IDE restart, so they are not searched.
+- Hits, text only. The Getty page shows "Image not available" for the panel, so no picture was viewed.
+  - 62.AH.2.2, Mosaic Floor Panel, Roman, from Sainte-Colombe near Vienne in Gaul, A.D. 150-200. Description "Proper right bottom corner panel (B1 on plan) of a floor mosaic. Includes meander pattern on the outer border, double strand guilloche, and a field of intersecting circles and small crosses." Record https://www.getty.edu/art/collection/object/109EZZ and Linked Art https://data.getty.edu/museum/collection/object/a60eba97-1a38-4ff1-8601-286b4eab602c
+  - 62.AH.2.1, Mosaic Floor Panel, same floor, A.D. 150-200, proper left bottom corner panel (A on plan), same wording. Linked Art https://data.getty.edu/museum/collection/object/ddc58cc3-0997-4b50-b763-278ff59dd7d8
+  - Both are parts of the Getty's "Mosaic Floor with Orpheus and the Animals, with Four Seasons in the Corners". A field of intersecting circles with small crosses in the corners sounds like the Roman four-fold lattice (small crosses fill the concave squares), which would make it pattern 2, but this is a text verdict and needs a photograph or the Gaulish mosaic corpus (Lafaye 1909, no. 219, cited by the Getty) to confirm.
 
 ## ISAC Chicago (Oriental Institute), searched through Chrome
 
@@ -67,10 +69,37 @@ Negative or minor.
 
 - data.fitzmuseum.cam.ac.uk presents a certificate for fitzmuseum.cam.ac.uk only (host name mismatch), so curl and Chrome refuse it. collection.beta.fitz.ms has the same fault. fitzmuseum.cam.ac.uk/explore-our-collection answers HTTP 503. The certificate fault was not bypassed.
 
-## Israel Museum, not searched
+## Israel Museum, searched through Chrome (titles only)
 
-- Answers curl with a JavaScript challenge (status 247) on /en/collections and its search address. Left alone as a bot check. Not tried in Chrome in this round.
+- Route. The curl request meets a JavaScript challenge, but in Chrome the site loads and passes without interaction. The search page imj.org.il/en/searchnew?key=...&type=All returns object titles only (no descriptions). Queries 4. intersecting circles, overlapping circles (same list), rosette, interlocking (empty).
+- Titles found, none a lattice. Many scarabs with "concentric circles" or "linked concentric circles" (for example "Canaanite scarab decorated with a design of linked concentric circles" and "Scarab depicting three rows of linked concentric circles"), "Rosette-shaped seal amulet" series, "Keystone decorated with a rosette", "Cowroid depicting a rosette-like pattern". No pictures viewed, so no verdict beyond the titles.
+- Verdict. No pattern 1 or 2 object found by title.
 
-## Not yet searched at the time of the restart
+## National Museums Scotland, searched through Chrome
 
-Brooklyn Museum (curl got HTTP 429), Royal Ontario Museum (403), Rijksmuseum van Oudheden (403), National Museums Scotland (403), Staatliche Museen zu Berlin (search.smb.museum answered 504).
+- Route. nms.ac.uk/collections/search/results?keyword=... in Chrome after declining optional cookies (the curl request got 403). Queries 5. intersecting circles (7), overlapping circles (13), interlocking circles (2), six-petalled (19), compass-drawn (1).
+- Hits by text only. None ancient with a lattice. X.GVA 87 A and X.GVA 110 are Traprain Law silver (AD 350-450) with "geometric and vegetal motifs", A.1919.70 a 16th century Italian iron grille of connected circles, A.1880.56.70 B and C casts of 15th century rose windows with intersecting circles, A.1995.698 an ocarina with four intersecting circles (mid 20th century). Nothing for patterns 1 or 2 before the Middle Ages.
+
+## Brooklyn Museum, lightly searched through Chrome
+
+- Route. brooklynmuseum.org/search/collection?query=... in Chrome (curl got HTTP 429 and the old open-collection address is dead). Queries 4. "intersecting circles" (15 objects, all modern design or 19th century), "interlocking circles" (5, modern), "overlapping circles" (8, modern), cosmetic box Egypt (1834 objects, first 24 looked at).
+- Picture viewed. Cosmetic Box, Egypt, about 1336-1292 BCE, https://www.brooklynmuseum.org/objects/4055. A sliding-lid wooden box with carved bands of upright strokes, dots and small circles, no lattice. Negative (picture). The Greek "Cosmetic Box (Pyxis)" lid thumbnail shows radial concentric bands, not a lattice (thumbnail only).
+- Verdict. Nothing found. Searching was shallow.
+
+## Rijksmuseum van Oudheden, not searched
+
+- rmo.nl/collectie/collectiezoeker/ presents a security check ("Turvatarkistuksen suorittaminen", a bot check) to Chrome and returns 403 to curl. Left alone. collections.rmo.nl does not resolve.
+
+## Royal Ontario Museum, not searched
+
+- collections.rom.on.ca answers curl with 403 and the old collections page on rom.on.ca is a 404. No working search route was found in this round.
+
+## Staatliche Museen zu Berlin, not searched
+
+- recherche.smb.museum redirects to search.smb.museum, which answers curl with HTTP 504 and never finished loading in Chrome (navigation timed out, the tab stayed on the previous page).
+
+## Method notes for a later round
+
+- The Ashmolean API (prd-online.glamdigital.io/v2/search/ash?q="phrase"&size=200) and the Petrie Axiell pages are the best sources here. The Walters data dump is complete and greppable.
+- Penn, Fitzwilliam, RMO, ROM and SMB need another route (a certificate fix on the museum's side, a different host, or a person on the site).
+- Literature lead for pattern 2 on painted pottery (found through ISAC). Hendrickx-Baudot 1970, Orientalia Lovaniensia Periodica 1, pp. 43-62.

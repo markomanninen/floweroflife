@@ -81,6 +81,44 @@
  "t-bm-kuusihila": [
   "museums.p8.s2:18906df1647d"
  ],
+ "o-museohaku": [
+  "searched.p1.s1:9f767da29ad1",
+  "searched.p1.s2:cf1f73b2dc66",
+  "searched.p1.s3:ca55efdb274b"
+ ],
+ "a-petrie-siru": [
+  "searched.p2.s1:2778493c49bf",
+  "searched.p2.s3:6ff3b411f2f6"
+ ],
+ "t-petrie-neliohila": [
+  "searched.p2.s2:02447c0fd312"
+ ],
+ "a-petrie-ajoittamaton": [
+  "searched.p2.s4:c3cc76d10b57"
+ ],
+ "a-petrie-lasi": [
+  "searched.p3.s1:c1078a9fb5af",
+  "searched.p3.s2:0428eab4d688",
+  "searched.p3.s3:57383eccb758"
+ ],
+ "a-getty-mosaiikki": [
+  "searched.p4.s1:e6146f154628",
+  "searched.p4.s2:d79bc47db344",
+  "searched.p4.s3:466fa3484f5a"
+ ],
+ "a-ashmolean": [
+  "searched.p5.s1:0368cebc9c86",
+  "searched.p5.s2:436582dc19e7",
+  "searched.p5.s3:f6df884dd7a0"
+ ],
+ "t-ei-uutta-kuusihilaa": [
+  "searched.p6.s1:103f9b00cd59"
+ ],
+ "o-museohaun-raja": [
+  "searched.p6.s2:ff75edaf0242",
+  "searched.p6.s3:557d35d76174",
+  "searched.p6.s4:0dd735f8ae15"
+ ],
  "o-enin-neliohilasta": [
   "fourfold.p1.s1:062740d95fac"
  ],
@@ -290,7 +328,10 @@
  "o-gerdes-meurant": [
   "open.p3.s1:0c9d74840d86"
  ],
- "o-museot": [
-  "open.p4.s1:1bc536244d57"
+ "o-hendrickx": [
+  "open.p4.s1:8aa1a813c94c"
+ ],
+ "o-petrie-1935": [
+  "open.p5.s1:1dadb1ea0709"
  ]
 }
