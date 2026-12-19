@@ -25,3 +25,4 @@
 * [Credits](credits.md)
 * [Keywords](keywords.md)
 * [Back cover](backcover.md)
+* [Errata](errata.md)

@@ -480,6 +480,8 @@ function finishHtml(page, html, byKey, allPages) {
       const samePage = target === page;
       attrs.set('href', (samePage && frag ? '' : target.url) + (frag ? `#${frag}` : ''));
       if (href === '#') return '<a class="nolink">';
+    } else if (documents.some((d) => href.split('#')[0] === `/${d.slug}/`)) {
+      // A stand-alone document of the site, such as the research update.
     } else {
       problems.push(`${page.book.slug}/${page.file} links to ${href}, which the site does not have`);
     }

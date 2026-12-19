@@ -50,11 +50,6 @@ ${THEME_SCRIPT}
 ${extra}</head>`;
 }
 
-// The errata page has one section for each book, headed by the book's title.
-function errataAnchor(book) {
-  return book.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-}
-
 function elsewhere(book) {
   return `<a href="${book.academia}" rel="noopener">Academia</a>, <a href="${book.researchgate}" rel="noopener">ResearchGate</a> and <a href="${book.source}" rel="noopener">GitHub</a>`;
 }
@@ -91,10 +86,6 @@ ${THEME_BUTTON}
 </div>
 <div class="toc-scroll">
 ${toc}
-<ol class="toc-list toc-extra">
-<li><a href="/errata/#${errataAnchor(book)}">Errata to this book</a></li>
-<li><a href="/update-2026/">New findings and citations, 2026</a></li>
-</ol>
 <p class="toc-foot"><a href="/">Flower of Life Research</a></p>
 </div>
 </nav>
@@ -104,7 +95,7 @@ ${body}
 </article>
 ${pager}
 <footer class="foot">
-<p>This book is also available on ${elsewhere(book)}. Known errors in the book are listed in the <a href="/errata/#${errataAnchor(book)}">errata</a>, and newer museum records in the <a href="/update-2026/">2026 update</a>.</p>
+<p>This book is also available on ${elsewhere(book)}. Known errors in the book are listed in the <a href="/${book.slug}/errata/">errata</a>, and newer museum records in the <a href="/update-2026/">2026 update</a>.</p>
 <p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page. Send new finds and corrections to <a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a>.</p>
 </footer>
 </main>
@@ -162,7 +153,7 @@ export function homePage({ site, books, documents = [], esc, flower }) {
 <li>${b.pages} pages in the PDF edition</li>
 <li>ISBN ${b.isbn}</li>
 </ul>
-<p class="book-actions"><a class="btn btn-primary" href="/${b.slug}/">Read online</a> <a class="btn" href="/errata/#${errataAnchor(b)}">Errata</a></p>
+<p class="book-actions"><a class="btn btn-primary" href="/${b.slug}/">Read online</a> <a class="btn" href="/${b.slug}/errata/">Errata</a></p>
 <p class="book-links">The same book is on <a href="${b.academia}" rel="noopener">Academia</a> and <a href="${b.researchgate}" rel="noopener">ResearchGate</a>, and its source text is on <a href="${b.source}" rel="noopener">GitHub</a>.</p>
 </div>
 </article>`,

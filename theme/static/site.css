@@ -134,7 +134,6 @@ img { max-width: 100%; height: auto; }
 .toc-list a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
 .toc-num { flex: none; min-width: 1.9em; color: var(--soft); font-variant-numeric: tabular-nums; }
 .toc-list a[aria-current="page"] .toc-num { color: inherit; }
-.toc-extra { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
 .toc-foot { margin: 20px 12px 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.95rem; }
 .toc-foot a { display: inline-block; line-height: 44px; }
 
@@ -145,8 +144,8 @@ img { max-width: 100%; height: auto; }
   .topbar { padding: 0 24px; }
   .shell { display: grid; grid-template-columns: var(--toc-w) minmax(0, 1fr); }
   .toc {
-    position: sticky; top: var(--topbar); inset: auto; z-index: 1;
-    display: flex; height: calc(100vh - var(--topbar));
+    position: sticky; inset: auto; top: var(--topbar); z-index: 1;
+    display: flex; height: calc(100vh - var(--topbar)); height: calc(100dvh - var(--topbar));
     border-right: 1px solid var(--line);
   }
   .toc-head { display: none; }
