@@ -638,17 +638,41 @@
       {
        "id": "fourfold.p5.s8",
        "line": 42,
-       "hash": "ee357b0ca84b",
-       "text": "In the second design the circles overlap into six-petal rosettes, and the drawing has the look of the six-fold lattice, which a clear copy of the manual's own plate would confirm."
+       "hash": "e87944a40d7e",
+       "text": "The plate itself was checked for this page in a scan of the Siku Quanshu copy of the manual, a court manuscript of the late 18th century (volume 32, image 100)."
       },
       {
        "id": "fourfold.p5.s9",
        "line": 42,
-       "hash": "daeb5dfcaa8e",
-       "text": "The books do not mention the manual, so it is a new dated Chinese source for the four-fold lattice, and for the six-fold lattice as well if the manual's plate confirms the second design."
+       "hash": "65c9a709a781",
+       "text": "In culiu chong qiuwen every circle holds six petals that it shares with its six neighbours, which is the six-fold lattice defined at the top of this page."
       },
       {
        "id": "fourfold.p5.s10",
+       "line": 42,
+       "hash": "e025108b9d74",
+       "text": "In culiu tianhua qiuwen the circles stand further apart, so each neighbour cuts only a narrow lens from a circle, and a small flower fills the middle of the circle."
+      },
+      {
+       "id": "fourfold.p5.s11",
+       "line": 42,
+       "hash": "31714705c477",
+       "text": "The same volume draws the six-fold lattice once more, inside a hexagon on a ceiling panel named culiu qiuwen (簇六毬文, image 94)."
+      },
+      {
+       "id": "fourfold.p5.s12",
+       "line": 42,
+       "hash": "c917eee76083",
+       "text": "The books do not mention the manual, so it is a new Chinese source for both lattices."
+      },
+      {
+       "id": "fourfold.p5.s13",
+       "line": 42,
+       "hash": "58beaaa05e10",
+       "text": "Its text dates from 1103, and its drawings are known from later copies such as this manuscript."
+      },
+      {
+       "id": "fourfold.p5.s14",
        "line": 42,
        "hash": "9fd4fda2e837",
        "text": "Xie also discusses the door sill from room I of the North Palace at Kouyunjik, which he dates to about 668 to 631 BC, and he reports Julian Reade's view that the Assyrian carvers copied a Phoenician textile whose design came from Egypt."
@@ -1040,6 +1064,6 @@
  "counts": {
   "sections": 8,
   "paragraphs": 45,
-  "sentences": 109
+  "sentences": 113
  }
 }

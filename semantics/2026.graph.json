@@ -610,16 +610,56 @@
    "taustatieto": "Tunnistukset neljän suunnan hilaksi ja kuusijakoisiksi ovat sivun omia, Xien artikkelin kuvista tehtyjä."
   },
   {
+   "id": "a-yingzao-kuvataulu",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Kuvataulu tarkistettiin Siku Quanshu -käsikirjoituksen skannauksesta (nide 32, kuva 100)",
+   "units": [
+    "fourfold.p5.s8"
+   ],
+   "edellyttaa": [
+    "a-yingzao"
+   ]
+  },
+  {
    "id": "t-yingzao-kuusi",
    "type": "vaite",
    "section": "fourfold",
    "laji": "T",
-   "title": "Toinen malleista näyttää kuuden suunnan hilalta, minkä käsikirjan oman kuvataulun selvä kopio vahvistaisi",
+   "title": "Mallissa culiu chong qiuwen jokaisessa ympyrässä on kuusi naapurien kanssa jaettua terälehteä, joten se on kuuden suunnan hila",
    "units": [
-    "fourfold.p5.s8"
+    "fourfold.p5.s9"
    ],
    "johto": [
-    "a-yingzao",
+    "a-yingzao-kuvataulu",
+    "d-kuusihila"
+   ]
+  },
+  {
+   "id": "a-yingzao-tianhua",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Mallissa culiu tianhua qiuwen ympyrät ovat kauempana toisistaan, naapuri leikkaa vain kapean linssin ja keskellä on pieni kukka",
+   "units": [
+    "fourfold.p5.s10"
+   ],
+   "edellyttaa": [
+    "a-yingzao-kuvataulu"
+   ]
+  },
+  {
+   "id": "a-yingzao-katto",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Sama nide piirtää kuuden suunnan hilan myös kattopaneeliin culiu qiuwen kuusikulmion sisään (kuva 94)",
+   "units": [
+    "fourfold.p5.s11"
+   ],
+   "edellyttaa": [
+    "a-yingzao-kuvataulu",
     "d-kuusihila"
    ]
   },
@@ -628,14 +668,27 @@
    "type": "vaite",
    "section": "fourfold",
    "laji": "T",
-   "title": "Yingzao Fashi on uusi ajoitettu kiinalainen lähde neljän suunnan hilalle, ja kuuden suunnan hilalle, jos käsikirjan kuvataulu vahvistaa toisen mallin",
+   "title": "Yingzao Fashi on uusi kiinalainen lähde molemmille hiloille, koska kirjat eivät mainitse sitä",
    "units": [
-    "fourfold.p5.s9"
+    "fourfold.p5.s12"
    ],
    "johto": [
     "a-yingzao",
     "t-yingzao-kuusi",
     "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-yingzao-ajoitus",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Käsikirjan teksti on vuodelta 1103, ja piirrokset tunnetaan myöhemmistä kopioista",
+   "units": [
+    "fourfold.p5.s13"
+   ],
+   "edellyttaa": [
+    "a-yingzao"
    ]
   },
   {
@@ -645,7 +698,7 @@
    "laji": "A",
    "title": "Xie ajoittaa Kouyunjikin huoneen I kynnyksen noin vuosiin 668–631 eaa. ja kertoo Readen näkemyksen tekstiilimallista",
    "units": [
-    "fourfold.p5.s10"
+    "fourfold.p5.s14"
    ],
    "edellyttaa": [
     "a-xie"
@@ -890,6 +943,11 @@
    "from": "a-met-rasia",
    "type": "havainnollistaa",
    "to": "a-kirjan-ajoitus"
+  },
+  {
+   "from": "a-yingzao-ajoitus",
+   "type": "rajaa",
+   "to": "t-yingzao-uusi"
   }
  ]
 }
