@@ -35,14 +35,20 @@
    "thread": "Luettelee ruusukkeen uuden tutkimuksen."
   },
   {
-   "id": "citing",
+   "id": "regions",
    "map_code": "5",
+   "otsikko": "Sub-Saharan Africa, the Americas and Oceania",
+   "thread": "Kertoo, mistä kolmea kuviota haettiin kirjojen ulkopuolisilta alueilta ja ettei niitä löytynyt."
+  },
+  {
+   "id": "citing",
+   "map_code": "6",
    "otsikko": "Works that cite or use the books",
    "thread": "Luettelee kirjoja käyttävät ja niihin viittaavat teokset."
   },
   {
    "id": "open",
-   "map_code": "6",
+   "map_code": "7",
    "otsikko": "Questions the review left open",
    "thread": "Kirjaa haun rajat."
   }
@@ -705,6 +711,102 @@
    ]
   },
   {
+   "id": "a-kawung",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Kawung on neljän suunnan hilan jaavalainen nimi ja batiikin kuvio, jota kumpikaan kirja ei mainitse",
+   "units": [
+    "fourfold.p6.s1-s2"
+   ],
+   "edellyttaa": [
+    "d-neliohila",
+    "d-kirjat"
+   ],
+   "taustatieto": "Tunnistus kawungin ja neljän suunnan hilan välillä on sivun oma, kawung-kankaan valokuvasta tarkistettu."
+  },
+  {
+   "id": "a-maziyah",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Maziyah seuraa kuviota kauppareiteillä: Preah Khan Angkorissa 1100-luvulla (Green) ja Gujaratin puuvilla Egyptissä 1260–1330 (Barnes)",
+   "units": [
+    "fourfold.p6.s3-s5"
+   ],
+   "edellyttaa": [
+    "a-kawung"
+   ]
+  },
+  {
+   "id": "a-bara",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Kawung peittää Baran kivisen Ganesha-patsaan lanteille kiedotun kankaan",
+   "units": [
+    "fourfold.p6.s6"
+   ],
+   "edellyttaa": [
+    "a-kawung"
+   ]
+  },
+  {
+   "id": "a-bara-vuosi",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Jalustan piirtokirjoitus luetaan vuodeksi 1239 tai 1259",
+   "units": [
+    "fourfold.p6.s7"
+   ],
+   "edellyttaa": [
+    "a-bara"
+   ],
+   "taustatieto": "Lukutavat ovat toissijaisista lähteistä, alkuperäistä epigrafista julkaisua ei tavoitettu."
+  },
+  {
+   "id": "a-pullen",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Pullen pitää Baran Ganeshaa kawungin varhaisimpana esityksenä Jaavalla",
+   "units": [
+    "fourfold.p6.s8"
+   ],
+   "edellyttaa": [
+    "a-bara"
+   ]
+  },
+  {
+   "id": "a-prambanan",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Maziyah sijoittaa kawungin neljä vuosisataa aiemmas, Prambananin 800-luvun Ganeshaan",
+   "units": [
+    "fourfold.p6.s9"
+   ],
+   "edellyttaa": [
+    "a-maziyah"
+   ]
+  },
+  {
+   "id": "t-bara-vanhin",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Ainoa katsottu Prambananin valokuva ei näytä luettavaa kuviota, joten Prambanan on vahvistamaton ja Baran Ganesha (1239 tai 1259) on vanhin jaavalainen esimerkki, jonka sivu voi vahvistaa",
+   "units": [
+    "fourfold.p6.s10"
+   ],
+   "johto": [
+    "a-prambanan",
+    "a-bara",
+    "a-bara-vuosi"
+   ]
+  },
+  {
    "id": "a-ruusuke-tutkimus",
    "type": "lahde",
    "section": "rosette",
@@ -768,6 +870,132 @@
    "edellyttaa": [
     "d-ruusuke",
     "d-kirjat"
+   ]
+  },
+  {
+   "id": "o-alueet-haku",
+   "type": "oletus",
+   "section": "regions",
+   "laji": "O",
+   "title": "Kirjoissa ei ole esineitä näiltä alueilta, ja haku tehtiin katsomalla valokuvia geometrista koristelua kantavista esinetyypeistä",
+   "units": [
+    "regions.p1.s1-s2"
+   ],
+   "edellyttaa": [
+    "d-kirjat",
+    "o-kolme-kuviota"
+   ]
+  },
+  {
+   "id": "t-alueet-ei-loytoja",
+   "type": "vaite",
+   "section": "regions",
+   "laji": "T",
+   "title": "Kumpaakaan hilaa ei löytynyt, ja ruusuke löytyi vain sieltä, minne eurooppalaiset siirtolaiset toivat sen Pohjois-Amerikkaan",
+   "units": [
+    "regions.p1.s3"
+   ],
+   "johto": [
+    "a-afrikka",
+    "a-walters",
+    "a-gerdes",
+    "a-amerikat",
+    "a-amerikka-ruusuke",
+    "a-oseania"
+   ],
+   "todistus_seuraa": true
+  },
+  {
+   "id": "a-afrikka",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "Swahilirannikon ovien ja syvennysten 12 valokuvassa sekä etiopialaisten ja Timbuktun käsikirjoitusten 8 sivussa ei ole kuvioita",
+   "units": [
+    "regions.p2.s1-s3"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku"
+   ]
+  },
+  {
+   "id": "a-walters",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "Waltersin kahden etiopialaisen kulkueristin interlocking circles on valokuvissa nauhapunosta eikä kumpaakaan hilaa",
+   "units": [
+    "regions.p2.s4"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku",
+    "d-kuusihila",
+    "d-neliohila"
+   ]
+  },
+  {
+   "id": "a-gerdes",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "Gerdesin African Pythagoras ei sisällä ympyrähilaa eikä harpilla piirrettyä ruusuketta",
+   "units": [
+    "regions.p2.s5"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku"
+   ]
+  },
+  {
+   "id": "a-amerikat",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "22 valokuvassa (Mimbres, Hohokam, Mississippin simpukkakoristeet, inka- ja wari-tunikat) on eläimiä, suoraviivaisia kuvioita, spiraaleja ja kierteitä",
+   "units": [
+    "regions.p3.s1-s4"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku"
+   ]
+  },
+  {
+   "id": "a-amerikka-ruusuke",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "Kuusiterälehtinen ruusuke ilmestyy eurooppalaisen asutuksen jälkeen, esimerkkinä Winterthurin pennsylvanialainen arkku 1800–1840",
+   "units": [
+    "regions.p3.s5"
+   ],
+   "edellyttaa": [
+    "d-ruusuke"
+   ]
+  },
+  {
+   "id": "a-oseania",
+   "type": "lahde",
+   "section": "regions",
+   "laji": "A",
+   "title": "11 valokuvassa (Lapita-keramiikka, Fidžin ja Samoan niinikangas, maorien veisto ja kudonta) on leimattuja kaaria, siksakkeja ja spiraaleja",
+   "units": [
+    "regions.p4"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku"
+   ]
+  },
+  {
+   "id": "o-alueet-otos",
+   "type": "oletus",
+   "section": "regions",
+   "laji": "O",
+   "title": "Kussakin otoksessa on 8–22 valokuvaa, joten harvinainen kuvio on voinut jäädä näkemättä",
+   "units": [
+    "regions.p5"
+   ],
+   "edellyttaa": [
+    "o-alueet-haku"
    ]
   },
   {
@@ -847,16 +1075,16 @@
    ]
   },
   {
-   "id": "o-alueet",
+   "id": "o-gerdes-meurant",
    "type": "oletus",
    "section": "open",
    "laji": "O",
-   "title": "Haku tavoitti vähän tutkimuksia Saharan eteläpuolisesta Afrikasta, Amerikoista ja Oseaniasta, joten sivu ei sano niistä mitään",
+   "title": "Gerdesin kaksi kirjaa ja Meurantin Shoowa Design jäivät lukematta, ja ne ovat todennäköisimmät paikat afrikkalaiselle esimerkille",
    "units": [
     "open.p3"
    ],
    "edellyttaa": [
-    "o-rajaus"
+    "a-gerdes"
    ]
   },
   {
@@ -930,11 +1158,6 @@
    "to": "o-enin-neliohilasta"
   },
   {
-   "from": "o-alueet",
-   "type": "rajaa",
-   "to": "a-ei-vanhempaa"
-  },
-  {
    "from": "o-museot",
    "type": "rajaa",
    "to": "a-ei-vanhempaa"
@@ -948,6 +1171,26 @@
    "from": "a-yingzao-ajoitus",
    "type": "rajaa",
    "to": "t-yingzao-uusi"
+  },
+  {
+   "from": "o-gerdes-meurant",
+   "type": "rajaa",
+   "to": "t-alueet-ei-loytoja"
+  },
+  {
+   "from": "o-alueet-otos",
+   "type": "rajaa",
+   "to": "t-alueet-ei-loytoja"
+  },
+  {
+   "from": "a-bara-vuosi",
+   "type": "rajaa",
+   "to": "t-bara-vanhin"
+  },
+  {
+   "from": "a-pullen",
+   "type": "tukee",
+   "to": "t-bara-vanhin"
   }
  ]
 }

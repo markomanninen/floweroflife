@@ -179,6 +179,30 @@
  "a-xie-kynnys": [
   "fourfold.p5.s14:9fd4fda2e837"
  ],
+ "a-kawung": [
+  "fourfold.p6.s1:084c12022483",
+  "fourfold.p6.s2:7a9c631d43a7"
+ ],
+ "a-maziyah": [
+  "fourfold.p6.s3:14a312b47595",
+  "fourfold.p6.s4:9aab6f3ad390",
+  "fourfold.p6.s5:5f35dc14057a"
+ ],
+ "a-bara": [
+  "fourfold.p6.s6:408e4bcdd477"
+ ],
+ "a-bara-vuosi": [
+  "fourfold.p6.s7:5845c2b62722"
+ ],
+ "a-pullen": [
+  "fourfold.p6.s8:1e079b52cc40"
+ ],
+ "a-prambanan": [
+  "fourfold.p6.s9:64a041eb0bb3"
+ ],
+ "t-bara-vanhin": [
+  "fourfold.p6.s10:a0c9424a6c30"
+ ],
  "a-ruusuke-tutkimus": [
   "rosette.p1.s1:7c9087d0dcbe"
  ],
@@ -194,6 +218,43 @@
  "a-suojamerkit": [
   "rosette.p4.s1:7a5c8f454934",
   "rosette.p4.s2:a91328d56d93"
+ ],
+ "o-alueet-haku": [
+  "regions.p1.s1:c309e6ac051d",
+  "regions.p1.s2:8ad162b84ddf"
+ ],
+ "t-alueet-ei-loytoja": [
+  "regions.p1.s3:eac9b2d8286c"
+ ],
+ "a-afrikka": [
+  "regions.p2.s1:55fe7dd53c88",
+  "regions.p2.s2:7afd76d7a244",
+  "regions.p2.s3:5108bcc7fc60"
+ ],
+ "a-walters": [
+  "regions.p2.s4:aadf72d49206"
+ ],
+ "a-gerdes": [
+  "regions.p2.s5:9e37f4b2e26d"
+ ],
+ "a-amerikat": [
+  "regions.p3.s1:466029a6dd46",
+  "regions.p3.s2:e76df4432c27",
+  "regions.p3.s3:94531c92e8be",
+  "regions.p3.s4:8bcfc0ff0b30"
+ ],
+ "a-amerikka-ruusuke": [
+  "regions.p3.s5:148f28165749"
+ ],
+ "a-oseania": [
+  "regions.p4.s1:5216e713fd61",
+  "regions.p4.s2:bce29ded0715",
+  "regions.p4.s3:e8eea12f889b",
+  "regions.p4.s4:009583a2a8c5"
+ ],
+ "o-alueet-otos": [
+  "regions.p5.s1:a5473a467c4e",
+  "regions.p5.s2:a609dacbe727"
  ],
  "a-turkki": [
   "citing.p1.s1:2c219251f82c",
@@ -226,8 +287,8 @@
  "o-mykene": [
   "open.p2.s1:a650e3fbb37a"
  ],
- "o-alueet": [
-  "open.p3.s1:d35432402992"
+ "o-gerdes-meurant": [
+  "open.p3.s1:0c9d74840d86"
  ],
  "o-museot": [
   "open.p4.s1:1bc536244d57"

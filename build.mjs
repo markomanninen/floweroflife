@@ -104,7 +104,61 @@ async function scanImages() {
     };
     walk(base);
   }
+  // A stand-alone document keeps its pictures in a media folder beside its source file.
+  for (const doc of documents) {
+    const base = path.join(ROOT, path.dirname(doc.file), 'media');
+    if (!fs.existsSync(base)) continue;
+    for (const name of fs.readdirSync(base)) {
+      if (!/\.(jpe?g|png)$/i.test(name)) continue;
+      const abs = path.join(base, name);
+      jobs.push(
+        sharp(abs)
+          .metadata()
+          .then((meta) => imageInfo.set(`${doc.slug}/media/${name}`, { abs, width: meta.width, height: meta.height, alpha: Boolean(meta.hasAlpha) })),
+      );
+    }
+  }
   await Promise.all(jobs);
+}
+
+// Turns the captioned picture lines of a stand-alone document into numbered figures.
+// The caption is Markdown, so it can link to the source of the picture. Lines that
+// follow each other without a blank line form one row.
+function documentFigures(doc, source) {
+  let count = 0;
+  const figure = (line) => {
+    const m = line.match(/^!\[(.*)\]\(media\/([^)\s]+)\)\{caption=1([^}]*)\}\s*$/);
+    if (!m) return null;
+    const img = useImage(doc.slug, `media/${m[2]}`);
+    if (!img) {
+      problems.push(`${doc.file} shows a picture that is missing, media/${m[2]}`);
+      return '';
+    }
+    count += 1;
+    const opts = attrsToFigure(m[3]);
+    const maxw = opts.width ? ` style="--maxw:${esc(opts.width.replace(/px$/, ''))}px"` : '';
+    const alt = m[1].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_]/g, '');
+    return (
+      `<figure id="fig${count}" class="fig"${maxw}><img src="${esc(img.url)}" alt="${esc(alt)}" width="${img.width}" height="${img.height}" loading="lazy" decoding="async">` +
+      `<figcaption><span class="fignum">Picture ${count}</span> ${md.renderInline(m[1])}</figcaption></figure>`
+    );
+  };
+  const out = [];
+  let run = [];
+  const flush = () => {
+    if (run.length === 1) out.push('', run[0], '');
+    else if (run.length > 1) out.push('', `<div class="figrow figrow-${Math.min(run.length, 3)}">${run.join('')}</div>`, '');
+    run = [];
+  };
+  for (const line of source.split('\n')) {
+    const html = figure(line);
+    if (html === null) {
+      flush();
+      out.push(line);
+    } else if (html) run.push(html);
+  }
+  flush();
+  return out.join('\n');
 }
 
 // Registers an image for output and returns its address and pixel size.
@@ -519,7 +573,7 @@ async function main() {
 
   // Stand-alone documents, such as the research update.
   for (const doc of documents) {
-    const page = { source: fs.readFileSync(path.join(ROOT, doc.file), 'utf8') };
+    const page = { source: documentFigures(doc, fs.readFileSync(path.join(ROOT, doc.file), 'utf8')) };
     let body = renderMarkdown(page);
     body = body.replace(/<a href="(https?:[^"]*)"/g, '<a href="$1" rel="noopener"');
     body = body.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, '</table></div>');

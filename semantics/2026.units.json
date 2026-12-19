@@ -678,6 +678,73 @@
        "text": "Xie also discusses the door sill from room I of the North Palace at Kouyunjik, which he dates to about 668 to 631 BC, and he reports Julian Reade's view that the Assyrian carvers copied a Phoenician textile whose design came from Egypt."
       }
      ]
+    },
+    {
+     "id": "fourfold.p6",
+     "kind": "item",
+     "line": 43,
+     "sentences": [
+      {
+       "id": "fourfold.p6.s1",
+       "line": 43,
+       "hash": "084c12022483",
+       "text": "Java."
+      },
+      {
+       "id": "fourfold.p6.s2",
+       "line": 43,
+       "hash": "7a9c631d43a7",
+       "text": "Kawung is the Javanese name of the four-fold lattice, a classic pattern of batik cloth, and neither book mentions it."
+      },
+      {
+       "id": "fourfold.p6.s3",
+       "line": 43,
+       "hash": "14a312b47595",
+       "text": "Siti Maziyah follows kawung along the trade routes between India, China and Java."
+      },
+      {
+       "id": "fourfold.p6.s4",
+       "line": 43,
+       "hash": "9aab6f3ad390",
+       "text": "She reports it carved in stone at Preah Khan, a temple at Angkor in Cambodia, in the 12th century, where Gillian Green calls it the \"cash\" motif after the round Chinese coin."
+      },
+      {
+       "id": "fourfold.p6.s5",
+       "line": 43,
+       "hash": "5f35dc14057a",
+       "text": "She also reports it printed on cotton cloth from Gujarat in western India that was found in Egypt and that Ruth Barnes dates between 1260 and 1330 (Maziyah, 2019)."
+      },
+      {
+       "id": "fourfold.p6.s6",
+       "line": 43,
+       "hash": "408e4bcdd477",
+       "text": "On Java kawung covers the cloth wrapped around the hips of a stone statue of Ganesha, the elephant-headed Hindu god, from Bara near Blitar in East Java."
+      },
+      {
+       "id": "fourfold.p6.s7",
+       "line": 43,
+       "hash": "5845c2b62722",
+       "text": "The inscription on the base of the statue gives its year, which is read as 1239 and by other scholars as 1259."
+      },
+      {
+       "id": "fourfold.p6.s8",
+       "line": 43,
+       "hash": "1e079b52cc40",
+       "text": "Lesley Pullen calls the Ganesha of Bara the earliest representation of kawung in Java (Patterned Splendour, 2021)."
+      },
+      {
+       "id": "fourfold.p6.s9",
+       "line": 43,
+       "hash": "64a041eb0bb3",
+       "text": "Maziyah places kawung four centuries earlier, on the 9th-century Ganesha of the Prambanan temples in Central Java."
+      },
+      {
+       "id": "fourfold.p6.s10",
+       "line": 43,
+       "hash": "a0c9424a6c30",
+       "text": "The one photograph of the Prambanan statue viewed for this page shows no legible pattern on its cloth, so this page counts the Prambanan statue as unconfirmed, and the Ganesha of Bara of 1239 or 1259 is the oldest Javanese example that the page can confirm."
+      }
+     ]
     }
    ]
   },
@@ -685,16 +752,16 @@
    "id": "rosette",
    "title": "New literature on the six-petal rosette",
    "level": "h2",
-   "line": 44,
+   "line": 53,
    "paragraphs": [
     {
      "id": "rosette.p1",
      "kind": "text",
-     "line": 46,
+     "line": 55,
      "sentences": [
       {
        "id": "rosette.p1.s1",
-       "line": 46,
+       "line": 55,
        "hash": "7c9087d0dcbe",
        "text": "Since 2016 several studies have treated the six-petal rosette by itself, a figure that both books mention beside the lattices."
       }
@@ -703,11 +770,11 @@
     {
      "id": "rosette.p2",
      "kind": "item",
-     "line": 48,
+     "line": 57,
      "sentences": [
       {
        "id": "rosette.p2.s1",
-       "line": 48,
+       "line": 57,
        "hash": "7022610a4e9c",
        "text": "Ofra Guri-Rimon published four Jewish stone ossuaries of the Hecht Museum in Haifa that carry six-petalled rosettes inside zigzag circles (Journal of Hellenistic Pottery and Material Culture, 2017)."
       }
@@ -716,17 +783,17 @@
     {
      "id": "rosette.p3",
      "kind": "item",
-     "line": 49,
+     "line": 58,
      "sentences": [
       {
        "id": "rosette.p3.s1",
-       "line": 49,
+       "line": 58,
        "hash": "db3ea2f1ee72",
        "text": "Lars Marius Garshol devoted an article to the six-petal rosette under the title \"Olav's Rose, Perun's Mark, Taranis's Wheel\" (Peregrinations 7, no. 4, 2021)."
       },
       {
        "id": "rosette.p3.s2",
-       "line": 49,
+       "line": 58,
        "hash": "895e9b13aa0f",
        "text": "The review has read only the summary of this article, so this page reports its subject and leaves its argument aside."
       }
@@ -735,19 +802,176 @@
     {
      "id": "rosette.p4",
      "kind": "item",
-     "line": 50,
+     "line": 59,
      "sentences": [
       {
        "id": "rosette.p4.s1",
-       "line": 50,
+       "line": 59,
        "hash": "7a5c8f454934",
        "text": "Research on protective marks in old English buildings treats the compass-drawn rosette under the names hexafoil and daisy wheel."
       },
       {
        "id": "rosette.p4.s2",
-       "line": 50,
+       "line": 59,
        "hash": "a91328d56d93",
        "text": "Brian Hoggard and Robyn S. Lacy work in this field, and both list the first book in their references, as the next section shows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regions",
+   "title": "Sub-Saharan Africa, the Americas and Oceania",
+   "level": "h2",
+   "line": 61,
+   "paragraphs": [
+    {
+     "id": "regions.p1",
+     "kind": "text",
+     "line": 63,
+     "sentences": [
+      {
+       "id": "regions.p1.s1",
+       "line": 63,
+       "hash": "c309e6ac051d",
+       "text": "The books contain no object from sub-Saharan Africa, the Americas before European settlement, or Oceania."
+      },
+      {
+       "id": "regions.p1.s2",
+       "line": 63,
+       "hash": "8ad162b84ddf",
+       "text": "The review looked for the three patterns in these regions by viewing photographs of the kinds of objects that carry geometric ornament there."
+      },
+      {
+       "id": "regions.p1.s3",
+       "line": 63,
+       "hash": "eac9b2d8286c",
+       "text": "It found neither lattice in them, and it found the six-petal rosette only where European settlers brought it to North America."
+      }
+     ]
+    },
+    {
+     "id": "regions.p2",
+     "kind": "item",
+     "line": 65,
+     "sentences": [
+      {
+       "id": "regions.p2.s1",
+       "line": 65,
+       "hash": "55fe7dd53c88",
+       "text": "Sub-Saharan Africa."
+      },
+      {
+       "id": "regions.p2.s2",
+       "line": 65,
+       "hash": "7afd76d7a244",
+       "text": "Twelve photographs of carved doors and plaster niches from Lamu, Kilwa, Zanzibar, Mikindani and Mombasa on the Swahili coast of East Africa show studs, vine scrolls and chain borders."
+      },
+      {
+       "id": "regions.p2.s3",
+       "line": 65,
+       "hash": "5108bcc7fc60",
+       "text": "Eight pages of Ethiopian and Timbuktu manuscripts show interlaced borders and one astronomical diagram."
+      },
+      {
+       "id": "regions.p2.s4",
+       "line": 65,
+       "hash": "aadf72d49206",
+       "text": "The Walters Art Museum describes two Ethiopian processional crosses of the 15th century (54.2894 and 54.2942) as made of \"interlocking circles\", and their photographs show bands that loop over and under each other, which is interlace and neither lattice."
+      },
+      {
+       "id": "regions.p2.s5",
+       "line": 65,
+       "hash": "9e37f4b2e26d",
+       "text": "Paulus Gerdes's African Pythagoras (2011), a survey of African geometric design, contains no lattice of circles and no compass-drawn rosette."
+      }
+     ]
+    },
+    {
+     "id": "regions.p3",
+     "kind": "item",
+     "line": 66,
+     "sentences": [
+      {
+       "id": "regions.p3.s1",
+       "line": 66,
+       "hash": "466029a6dd46",
+       "text": "The Americas."
+      },
+      {
+       "id": "regions.p3.s2",
+       "line": 66,
+       "hash": "e76df4432c27",
+       "text": "Twenty-two photographs were viewed."
+      },
+      {
+       "id": "regions.p3.s3",
+       "line": 66,
+       "hash": "94531c92e8be",
+       "text": "They show painted pottery of the Mimbres and Hohokam cultures from the south-west of North America, engraved shell pendants of the Mississippian culture, and woven tunics of the Inca and Wari cultures from the Andes."
+      },
+      {
+       "id": "regions.p3.s4",
+       "line": 66,
+       "hash": "8bcfc0ff0b30",
+       "text": "The ornament consists of animals, stepped and straight-line figures, spirals and coils."
+      },
+      {
+       "id": "regions.p3.s5",
+       "line": 66,
+       "hash": "148f28165749",
+       "text": "The six-petal rosette appears after European settlement, for example as three painted rosettes on the front of a Pennsylvania blanket chest of 1800 to 1840 (Winterthur Museum 1959.1960)."
+      }
+     ]
+    },
+    {
+     "id": "regions.p4",
+     "kind": "item",
+     "line": 67,
+     "sentences": [
+      {
+       "id": "regions.p4.s1",
+       "line": 67,
+       "hash": "5216e713fd61",
+       "text": "Oceania."
+      },
+      {
+       "id": "regions.p4.s2",
+       "line": 67,
+       "hash": "bce29ded0715",
+       "text": "Eleven photographs were viewed."
+      },
+      {
+       "id": "regions.p4.s3",
+       "line": 67,
+       "hash": "e8eea12f889b",
+       "text": "They show sherds of Lapita pottery, the stamped ware of the first settlers of the western Pacific, from Fiji, barkcloth from Fiji and Samoa, and Maori carving and weaving."
+      },
+      {
+       "id": "regions.p4.s4",
+       "line": 67,
+       "hash": "009583a2a8c5",
+       "text": "The ornament consists of stamped arcs, zigzags, chevrons, checkerboards and spirals."
+      }
+     ]
+    },
+    {
+     "id": "regions.p5",
+     "kind": "text",
+     "line": 69,
+     "sentences": [
+      {
+       "id": "regions.p5.s1",
+       "line": 69,
+       "hash": "a5473a467c4e",
+       "text": "Each of these samples holds between 8 and 22 photographs, so a pattern that is rare in a region could have escaped it."
+      },
+      {
+       "id": "regions.p5.s2",
+       "line": 69,
+       "hash": "a609dacbe727",
+       "text": "A dated object from one of these regions that carries one of the three patterns would be new to the books."
       }
      ]
     }
@@ -757,16 +981,16 @@
    "id": "citing",
    "title": "Works that cite or use the books",
    "level": "h2",
-   "line": 52,
+   "line": 71,
    "paragraphs": [
     {
      "id": "citing.p1",
      "kind": "text",
-     "line": 54,
+     "line": 73,
      "sentences": [
       {
        "id": "citing.p1.s1",
-       "line": 54,
+       "line": 73,
        "hash": "2c219251f82c",
        "text": "Two Turkish studies draw on the books at length, and both were read in full for this page."
       }
@@ -775,23 +999,23 @@
     {
      "id": "citing.p2",
      "kind": "item",
-     "line": 56,
+     "line": 75,
      "sentences": [
       {
        "id": "citing.p2.s1",
-       "line": 56,
+       "line": 75,
        "hash": "be651d5a8e97",
        "text": "B."
       },
       {
        "id": "citing.p2.s2",
-       "line": 56,
+       "line": 75,
        "hash": "cce597219ce0",
        "text": "M. Gökler, \"Yaşam Çiçeği ve Osmanlı Cami Mimarisine Yansımaları\" (The Flower of Life and its reflections in Ottoman mosque architecture), Selçuk Üniversitesi Türkiyat Araştırmaları Dergisi 60, 2023."
       },
       {
        "id": "citing.p2.s3",
-       "line": 56,
+       "line": 75,
        "hash": "787e81b74f40",
        "text": "Gökler uses Creative Power of the Flower of Life for the ancient examples and adds his own survey of Ottoman mosques, where he finds the motif from 1605 onwards."
       }
@@ -800,11 +1024,11 @@
     {
      "id": "citing.p3",
      "kind": "item",
-     "line": 57,
+     "line": 76,
      "sentences": [
       {
        "id": "citing.p3.s1",
-       "line": 57,
+       "line": 76,
        "hash": "8585b9c5e828",
        "text": "A. Şen, on the Flower of Life and Tree of Life motifs of the gravestones of Kars, Motif Akademi Halkbilimi Dergisi 19, no. 55, 2026. Şen builds the chain of ancient examples from the books and credits several pictures to them."
       }
@@ -813,11 +1037,11 @@
     {
      "id": "citing.p4",
      "kind": "text",
-     "line": 59,
+     "line": 78,
      "sentences": [
       {
        "id": "citing.p4.s1",
-       "line": 59,
+       "line": 78,
        "hash": "0c5785fa14d1",
        "text": "The following works list the books in their references."
       }
@@ -826,17 +1050,17 @@
     {
      "id": "citing.p5",
      "kind": "item",
-     "line": 61,
+     "line": 80,
      "sentences": [
       {
        "id": "citing.p5.s1",
-       "line": 61,
+       "line": 80,
        "hash": "78e98dd1d844",
        "text": "Brian Hoggard, Magical House Protection."
       },
       {
        "id": "citing.p5.s2",
-       "line": 61,
+       "line": 80,
        "hash": "935a72594e08",
        "text": "The Archaeology of Counter-Witchcraft (Berghahn, 2019)."
       }
@@ -845,11 +1069,11 @@
     {
      "id": "citing.p6",
      "kind": "item",
-     "line": 62,
+     "line": 81,
      "sentences": [
       {
        "id": "citing.p6.s1",
-       "line": 62,
+       "line": 81,
        "hash": "ca79df3b0ab0",
        "text": "Brian Hoggard, \"Supernatural defenses activated through death\", Preternature 11, no. 1, 2022."
       }
@@ -858,17 +1082,17 @@
     {
      "id": "citing.p7",
      "kind": "item",
-     "line": 63,
+     "line": 82,
      "sentences": [
       {
        "id": "citing.p7.s1",
-       "line": 63,
+       "line": 82,
        "hash": "45b9b482ff02",
        "text": "Robyn S. Lacy, Daisy Wheel, Hexfoil, Hexafoil, Rosette."
       },
       {
        "id": "citing.p7.s2",
-       "line": 63,
+       "line": 82,
        "hash": "988a8439d1bb",
        "text": "Protective Marks in Gravestone Art (Berghahn, 2024)."
       }
@@ -877,11 +1101,11 @@
     {
      "id": "citing.p8",
      "kind": "item",
-     "line": 64,
+     "line": 83,
      "sentences": [
       {
        "id": "citing.p8.s1",
-       "line": 64,
+       "line": 83,
        "hash": "327547e851a0",
        "text": "Vatan Özgül, a Turkish book of 2022 on the founding period of the Ottoman state, which cites the online edition of Artifacts of the Flower of Life."
       }
@@ -890,11 +1114,11 @@
     {
      "id": "citing.p9",
      "kind": "item",
-     "line": 65,
+     "line": 84,
      "sentences": [
       {
        "id": "citing.p9.s1",
-       "line": 65,
+       "line": 84,
        "hash": "d81ed99d2593",
        "text": "A Vietnamese archaeology volume of 2020, which lists Artifacts of the Flower of Life in its references."
       }
@@ -903,11 +1127,11 @@
     {
      "id": "citing.p10",
      "kind": "item",
-     "line": 66,
+     "line": 85,
      "sentences": [
       {
        "id": "citing.p10.s1",
-       "line": 66,
+       "line": 85,
        "hash": "da98a4ed2315",
        "text": "M. Persengieva, summary of a doctoral dissertation on the symbolism of the floor mosaics in the Early Christian basilicas of the Balkans (2021)."
       }
@@ -916,11 +1140,11 @@
     {
      "id": "citing.p11",
      "kind": "text",
-     "line": 68,
+     "line": 87,
      "sentences": [
       {
        "id": "citing.p11.s1",
-       "line": 68,
+       "line": 87,
        "hash": "2d869e1ea402",
        "text": "Marko T. Manninen knows of three further uses of the books."
       }
@@ -929,11 +1153,11 @@
     {
      "id": "citing.p12",
      "kind": "item",
-     "line": 70,
+     "line": 89,
      "sentences": [
       {
        "id": "citing.p12.s1",
-       "line": 70,
+       "line": 89,
        "hash": "6935cba185be",
        "text": "The essayist Furio Morroni refers to the books in his published writing."
       }
@@ -942,17 +1166,17 @@
     {
      "id": "citing.p13",
      "kind": "item",
-     "line": 71,
+     "line": 90,
      "sentences": [
       {
        "id": "citing.p13.s1",
-       "line": 71,
+       "line": 90,
        "hash": "1293ad73cb0e",
        "text": "Matthew S. DeMeritt refers to the books in The Flower of Life Revealed."
       },
       {
        "id": "citing.p13.s2",
-       "line": 71,
+       "line": 90,
        "hash": "ee52a1f0da34",
        "text": "Ancient Meanings, Modern Dimensions (2025)."
       }
@@ -961,11 +1185,11 @@
     {
      "id": "citing.p14",
      "kind": "item",
-     "line": 72,
+     "line": 91,
      "sentences": [
       {
        "id": "citing.p14.s1",
-       "line": 72,
+       "line": 91,
        "hash": "aed1f5a550c7",
        "text": "The Resonance Science Foundation has used material from the books in a study item of one of its courses."
       }
@@ -977,16 +1201,16 @@
    "id": "open",
    "title": "Questions the review left open",
    "level": "h2",
-   "line": 74,
+   "line": 93,
    "paragraphs": [
     {
      "id": "open.p1",
      "kind": "item",
-     "line": 76,
+     "line": 95,
      "sentences": [
       {
        "id": "open.p1.s1",
-       "line": 76,
+       "line": 95,
        "hash": "962c9d19eb53",
        "text": "The inventory number of the Kha panel in the Museo Egizio is still to be found, and the museum's own record would confirm the date that the preprint gives."
       }
@@ -995,11 +1219,11 @@
     {
      "id": "open.p2",
      "kind": "item",
-     "line": 77,
+     "line": 96,
      "sentences": [
       {
        "id": "open.p2.s1",
-       "line": 77,
+       "line": 96,
        "hash": "a650e3fbb37a",
        "text": "Sparavigna and Baldi wrote a second paper in 2016 on the geometry of Mycenaean gold foils, which the review knows only from its summary."
       }
@@ -1008,24 +1232,24 @@
     {
      "id": "open.p3",
      "kind": "item",
-     "line": 78,
+     "line": 97,
      "sentences": [
       {
        "id": "open.p3.s1",
-       "line": 78,
-       "hash": "d35432402992",
-       "text": "The review reached few specialist studies from sub-Saharan Africa, the Americas and Oceania, so this page says nothing about the pattern in those regions."
+       "line": 97,
+       "hash": "0c9d74840d86",
+       "text": "Two books by Paulus Gerdes on geometry in African crafts and Georges Meurant's Shoowa Design on Kuba textiles could not be read for this page, and they are the likeliest places for an African example."
       }
      ]
     },
     {
      "id": "open.p4",
      "kind": "item",
-     "line": 79,
+     "line": 98,
      "sentences": [
       {
        "id": "open.p4.s1",
-       "line": 79,
+       "line": 98,
        "hash": "1bc536244d57",
        "text": "The collections of several large museums were not searched object by object, among them the Penn Museum, the Ashmolean and the Israel Museum."
       }
@@ -1037,22 +1261,22 @@
    "id": "contact",
    "title": "Send a find or a correction",
    "level": "h2",
-   "line": 81,
+   "line": 100,
    "paragraphs": [
     {
      "id": "contact.p1",
      "kind": "text",
-     "line": 83,
+     "line": 102,
      "sentences": [
       {
        "id": "contact.p1.s1",
-       "line": 83,
+       "line": 102,
        "hash": "f8fbc31f2086",
        "text": "The author collects new finds for a later edition of the books."
       },
       {
        "id": "contact.p1.s2",
-       "line": 83,
+       "line": 102,
        "hash": "c5a239e4375f",
        "text": "A dated object that carries one of the three patterns, a study that this page does not list and a correction to the books or to this page are all welcome at (mailto:contact@flowerofliferesearch.com)."
       }
@@ -1062,8 +1286,8 @@
   }
  ],
  "counts": {
-  "sections": 8,
-  "paragraphs": 45,
-  "sentences": 113
+  "sections": 9,
+  "paragraphs": 51,
+  "sentences": 142
  }
 }
