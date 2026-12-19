@@ -33,7 +33,7 @@ const leftovers = [
   [/@@[A-Z]+@@/, 'still holds a build placeholder'],
   [/\{caption=|\{style /, 'still holds a picture option'],
   [/<!-- (cite|nopb|note|clear|pagebreak|pagewrapper)/, 'still holds a layout comment'],
-  [/flowerofliferesearch\.com/, 'still names the old GitBook address'],
+  [/(artifacts|creative)\.flowerofliferesearch\.com/, 'still names the old GitBook address'],
   [/gitbook\.com\/download/, 'still links to the closed GitBook download service'],
 ];
 

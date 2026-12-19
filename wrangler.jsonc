@@ -2,6 +2,9 @@
   // One Cloudflare Worker project that serves both ebooks as static files.
   "name": "floweroflife",
   "compatibility_date": "2026-12-01",
+  // The workers.dev address stays in use beside the domain.
+  "workers_dev": true,
+  "routes": [{ "pattern": "flowerofliferesearch.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",

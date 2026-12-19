@@ -5,7 +5,9 @@ export const site = {
   tagline: 'Two open research ebooks on the history and meaning of the Flower of Life symbol',
   author: 'Marko T. Manninen',
   // Public address of the deployed site, without a trailing slash.
-  url: process.env.SITE_URL || 'https://floweroflife.elonmedia.workers.dev',
+  // Mail to this address is forwarded by Cloudflare Email Routing.
+  contact: 'contact@flowerofliferesearch.com',
+  url: process.env.SITE_URL || 'https://flowerofliferesearch.com',
   repo: 'https://github.com/markomanninen/floweroflife',
 };
 

@@ -95,7 +95,7 @@ ${body}
 ${pager}
 <footer class="foot">
 <p>This book is also available on ${elsewhere(book)}.</p>
-<p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page.</p>
+<p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page. Send new finds and corrections to <a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a>.</p>
 </footer>
 </main>
 </div>
@@ -120,7 +120,7 @@ ${body}
 </article>
 <footer class="foot">
 <p>The two books are <a href="/artifacts/">Artifacts of the Flower of Life</a> and <a href="/creative/">Creative Power of the Flower of Life</a>.</p>
-<p>The text is © 2014–2026 ${esc(site.author)}.</p>
+<p>The text is © 2014–2026 ${esc(site.author)}. Send new finds and corrections to <a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a>.</p>
 </footer>
 </main>
 <script src="/site.js" defer></script>
@@ -176,7 +176,7 @@ ${docCards}
 </section>
 <footer class="foot">
 <p>Both books are independent research and free to read. The site is built from the books’ original sources, which are kept on <a href="${site.repo}" rel="noopener">GitHub</a>.</p>
-<p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page.</p>
+<p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page. Send new finds and corrections to <a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a>.</p>
 </footer>
 </main>
 <script src="/site.js" defer></script>

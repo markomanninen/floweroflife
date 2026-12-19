@@ -1,0 +1,12 @@
+{
+  // A small Worker that redirects the old book addresses and www to the main site.
+  "name": "floweroflife-redirects",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "www.flowerofliferesearch.com", "custom_domain": true },
+    { "pattern": "artifacts.flowerofliferesearch.com", "custom_domain": true },
+    { "pattern": "creative.flowerofliferesearch.com", "custom_domain": true }
+  ]
+}
