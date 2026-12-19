@@ -4,6 +4,7 @@
 const ICONS = {
   menu: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   close: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  back: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   prev: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   next: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   sun: '<svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -77,9 +78,9 @@ ${next ? `<a class="pager-link pager-next" href="${next.url}"><span><small>Next<
 <body class="reader" data-book="${book.slug}">
 <a class="skip" href="#main">Skip to the text</a>
 <header class="topbar">
+<a class="btn topbar-back" href="/" aria-label="Front page of ${esc(site.title)}" data-tip="Front page">${ICONS.back}</a>
 <button type="button" class="btn toc-open" aria-controls="toc" aria-expanded="false">${ICONS.menu}<span>Contents</span></button>
 <a class="topbar-book" href="/${book.slug}/">${esc(book.title)}</a>
-<a class="topbar-home" href="/">Front page</a>
 ${THEME_BUTTON}
 </header>
 <div class="shell">
