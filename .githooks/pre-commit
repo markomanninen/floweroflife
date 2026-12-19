@@ -1,0 +1,16 @@
+#!/bin/sh
+# >>> semanttinen-verkko
+# NeuroPajan semanttisen verkon portti, jonka kayttoonotto.py kirjoitti. Portti
+# tarkistaa verkon, kun muutos koskee verkotettua tekstiä, ja pysäyttää muutoksen
+# löydöksiin. Ohitus tehdään muuttujalla SEMANTTINEN_VERKKO_OHITA=1.
+SV_PY=""
+for p in /opt/homebrew/bin/python3 /usr/local/bin/python3 python3; do
+  if command -v "$p" >/dev/null 2>&1; then SV_PY="$p"; break; fi
+done
+SV_PORTTI="/Users/markomanninen/.claude/skills/semanttinen-verkko/scripts/portti.py"
+if [ -n "$SV_PY" ] && [ -f "$SV_PORTTI" ]; then
+  "$SV_PY" -I "$SV_PORTTI" --vaihe pre-commit || exit 1
+else
+  echo "Semanttisen verkon porttia tai Pythonia ei löytynyt, joten verkon tarkastus jäi tekemättä." >&2
+fi
+# <<< semanttinen-verkko

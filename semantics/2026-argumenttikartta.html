@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New findings and citations, 2026 &mdash; argumenttikartta</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1: #fcfcfb; --surface-2: #f4f3f1; --border: #dedcd7;
+  --ink-1: #0b0b0b; --ink-2: #52514e;
+  --c-vaite: #2a78d6; --c-oletus: #eb6834; --c-peruste: #1baf7a;
+  --c-esim: #eda100; --c-sitaatti: #e87ba4; --c-tuomio: #008300;
+  --c-vastaus: #4a3aa7;
+  --c-maaritelma: #8a5a2b; --c-lause: #0b7285;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1: #1a1a19; --surface-2: #242423; --border: #3a3a38;
+  --ink-1: #ffffff; --ink-2: #c3c2b7;
+  --c-vaite: #3987e5; --c-oletus: #d95926; --c-peruste: #199e70;
+  --c-esim: #c98500; --c-sitaatti: #d55181; --c-tuomio: #008300;
+  --c-vastaus: #9085e9;
+  --c-maaritelma: #c08a55; --c-lause: #3bb0c4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-1); color: var(--ink-1);
+  font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 920px; margin: 0 auto; padding: 32px 20px 80px; }
+h1 { font-size: 1.55rem; line-height: 1.25; margin: 0 0 4px; }
+.subtitle { color: var(--ink-2); margin: 0 0 20px; font-size: .9rem; }
+h2 { font-size: 1.15rem; margin: 44px 0 2px; }
+h3 { font-size: 1.02rem; margin: 34px 0 2px; }
+.thread { color: var(--ink-2); font-style: italic; font-size: .92rem; margin: 0 0 14px; }
+.toggle { position: fixed; top: 14px; right: 14px; font-size: .8rem;
+  background: var(--surface-2); color: var(--ink-1); border: 1px solid var(--border);
+  border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.thesis { border: 1px solid var(--border); border-left: 4px solid var(--c-tuomio);
+  background: var(--surface-2); border-radius: 6px; padding: 14px 16px; margin: 18px 0; }
+.thesis strong { display: block; margin-bottom: 4px; }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  margin: 28px 0 4px; padding-top: 14px; border-top: 1px solid var(--border); font-size: .82rem; }
+.legend .lead { color: var(--ink-2); flex-basis: 100%; }
+.legend .key { display: inline-flex; align-items: center; gap: 6px; }
+.legend .sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+.node { border: 1px solid var(--border); border-left: 4px solid var(--c, var(--border));
+  background: var(--surface-2); border-radius: 6px; padding: 10px 14px; margin: 10px 0; }
+.node p { margin: 6px 0 0; }
+.chip { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink-1);
+  background: color-mix(in srgb, var(--c, var(--ink-2)) 16%, transparent);
+  border-radius: 4px; padding: 2px 7px; }
+.laji { display: inline-block; font-size: .68rem; font-weight: 700; border: 1px solid var(--border);
+  border-radius: 4px; padding: 1px 6px; margin-left: 6px; color: var(--ink-2); }
+.nid { float: right; font-size: .72rem; color: var(--ink-2); font-family: ui-monospace, monospace; }
+.meta-line { display: block; margin-top: 6px; font-size: .78rem; color: var(--ink-2); }
+.meta-line a { color: inherit; }
+.warn { border: 1px dashed var(--c-oletus); border-radius: 6px; font-size: .82rem;
+  color: var(--ink-2); padding: 6px 10px; margin-top: 8px; }
+.warn b { color: var(--ink-1); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; }
+.vaite { --c: var(--c-vaite); } .oletus { --c: var(--c-oletus); }
+.peruste { --c: var(--c-peruste); } .esim { --c: var(--c-esim); }
+.sitaatti { --c: var(--c-sitaatti); } .tuomio { --c: var(--c-tuomio); }
+.vastaus { --c: var(--c-vastaus); }
+.maaritelma { --c: var(--c-maaritelma); } .lause { --c: var(--c-lause); }
+.sitaatti p.body { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.gen-note { border: 1px dashed var(--border); border-radius: 6px; color: var(--ink-2);
+  font-size: .85rem; padding: 8px 12px; margin: 14px 0; }
+.flowmap { margin: 14px 0 6px; font-size: .82rem; }
+.flowmap .stage { display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; }
+.flowmap .box { background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 5px; padding: 5px 11px; }
+.flowmap .box b { display: block; }
+.flowmap .box small { color: var(--ink-2); }
+.flowmap .box a { color: inherit; text-decoration: none; }
+.flowmap .box a:hover b { text-decoration: underline; }
+.flowmap .down { text-align: center; color: var(--ink-2); margin: 3px 0; }
+.flowmap .claims { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.flowmap .steps { margin: 5px 0 0; padding-left: 4px; list-style: none; color: var(--ink-2); }
+.flowmap .steps li { margin: 2px 0; }
+.flowmap i { color: var(--ink-2); font-style: normal; }
+.uplink { margin: 0 0 14px; font-size: .84rem; }
+.uplink a { color: var(--ink-2); text-decoration: none; }
+.uplink a:hover { color: var(--ink-1); text-decoration: underline; }
+@media (max-width: 640px) { .flowmap .claims { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<button class="toggle" onclick="const r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark'">Vaihda teema</button>
+<main>
+<h1>New findings and citations, 2026</h1>
+<p class="subtitle">Argumenttikartta &middot; lähde: <code>/Users/markomanninen/Documents/GitHub/floweroflife/updates/2026.md</code></p>
+<div class="gen-note">Tämä tiedosto generoidaan. Muokkaa verkkoa <code>2026.graph.json</code> ja yksiköintiä <code>2026.units.json</code>, ja piirrä kartta uudelleen skriptillä render.py.</div>
+<div class="legend"><span class="lead">Solmutyypit ja runkolajit (D määritelmä, A aksiooma tai lähtökohta, T teoreema johtoineen, E esimerkki tai havainto, O oletus tai kehys):</span>
+<span class="key"><span class="sw" style="background:var(--c-vaite)"></span>Väite</span>
+<span class="key"><span class="sw" style="background:var(--c-oletus)"></span>Oletus</span>
+<span class="key"><span class="sw" style="background:var(--c-peruste)"></span>Peruste</span>
+<span class="key"><span class="sw" style="background:var(--c-maaritelma)"></span>Määritelmä</span>
+<span class="key"><span class="sw" style="background:var(--c-lause)"></span>Lause</span>
+<span class="key"><span class="sw" style="background:var(--c-esim)"></span>Esimerkki</span>
+<span class="key"><span class="sw" style="background:var(--c-sitaatti)"></span>Sitaatti</span>
+<span class="key"><span class="sw" style="background:var(--c-tuomio)"></span>Tulos</span>
+<span class="key"><span class="sw" style="background:var(--c-vastaus)"></span>Vastaus</span>
+</div>
+<h2 id="sec-intro">0 &middot; New findings and citations, 2026</h2>
+<p class="thread">Nimeää kirjat, rajaa haun ja määrittelee kolme kuviota niin, että ne voi piirtää.</p>
+<div class="node maaritelma" id="d-kirjat">
+<span class="nid">d-kirjat &middot; r.&nbsp;3</span>
+<span class="chip">Määritelmä</span>
+<span class="laji" title="määritelmä">D</span>
+<p><strong>Ensimmäinen kirja on Artifacts (2015) ja toinen Creative Power (2016)</strong></p>
+<p class="body">Marko T. Manninen's two books on this site trace a pattern of overlapping circles through the objects that carry it. Artifacts of the Flower of Life (2015) is a catalogue of dated objects, and this page calls it the first book. Creative Power of the Flower of Life (2016), the second book, studies the geometry of the pattern and adds further objects.</p>
+</div>
+<div class="node oletus" id="o-rajaus">
+<span class="nid">o-rajaus &middot; r.&nbsp;3</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Sivu kertoo, mitä vuoden 2016 jälkeen on julkaistu, joulukuussa 2026 tehdyn haun perusteella</strong></p>
+<p class="body">This page reports what scholars and museums have published since then, and it lists the works that cite or use the books. The review behind the page was made in December 2026. It searched journals, preprints and museum catalogues, and its limits are listed at the end of the page.</p>
+</div>
+<div class="node oletus" id="o-kolme-kuviota">
+<span class="nid">o-kolme-kuviota &middot; r.&nbsp;5</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Sivu pitää kirjojen tavoin kolme kuviota erillään</strong></p>
+<p class="body">The books keep three patterns apart, and so does this page.</p>
+</div>
+<div class="node maaritelma" id="d-kuusihila">
+<span class="nid">d-kuusihila &middot; r.&nbsp;7</span>
+<span class="chip">Määritelmä</span>
+<span class="laji" title="määritelmä">D</span>
+<p><strong>Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä</strong></p>
+<p class="body">The six-fold lattice is a grid of equal circles in which every circle passes through the centres of its six nearest neighbours. The overlaps form six petals inside every circle, and this grid is the figure that people call the Flower of Life.</p>
+</div>
+<div class="node maaritelma" id="d-neliohila">
+<span class="nid">d-neliohila &middot; r.&nbsp;8</span>
+<span class="chip">Määritelmä</span>
+<span class="laji" title="määritelmä">D</span>
+<p><strong>Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta</strong></p>
+<p class="body">The four-fold lattice is a grid of equal circles whose centres sit at the corners of squares. Each circle is cut by its four nearest neighbours into four petals that meet tip to tip, and a square with curved-in sides stays in the middle of the circle. The same grid arises when one layer of touching circles is laid over another and shifted by half a step in both directions.</p>
+</div>
+<div class="node maaritelma" id="d-cownose">
+<span class="nid">d-cownose &middot; r.&nbsp;8</span>
+<span class="chip">Määritelmä</span>
+<span class="laji" title="määritelmä">D</span>
+<p><strong>Ensimmäinen kirja kutsuu neljän suunnan hilaa nimellä Cownose, babylonialaisittain apsamikku</strong></p>
+<p class="body">The first book calls the grid the Cownose, a translation of its Babylonian name apsamikku.</p>
+</div>
+<div class="node maaritelma" id="d-ruusuke">
+<span class="nid">d-ruusuke &middot; r.&nbsp;9</span>
+<span class="chip">Määritelmä</span>
+<span class="laji" title="määritelmä">D</span>
+<p><strong>Kuusiterälehtinen ruusuke on yksittäinen harpilla piirretty ympyrä ilman naapureita</strong></p>
+<p class="body">The six-petal rosette is a single circle with six petals inside it. A compass set to the radius of the circle is placed on six evenly spaced points of the circle in turn, and each arc it draws passes through the centre. The six petals meet at the centre, and the rosette has no neighbouring circles.</p>
+</div>
+<h2 id="sec-oldest">1 &middot; The review found no dated six-fold lattice older than the Late Bronze Age</h2>
+<p class="thread">Kertoo, ettei haku löytänyt kirjan ajoitusta vanhempaa kuuden suunnan hilaa, ja käy läpi kolme koetinkohtaa.</p>
+<div class="node lahde" id="a-kirjan-ajoitus">
+<span class="nid">a-kirjan-ajoitus &middot; r.&nbsp;13</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Ensimmäinen kirja ajoittaa vanhimmat varmat kuuden suunnan hilat noin vuosiin 1600–1100 eaa.</strong></p>
+<p class="body">The first book places the oldest securely dated examples of the six-fold lattice between about 1600 and 1100 BC.</p>
+<span class="meta-line"><a href="#a-met-rasia" title="Metropolitan-museo ajoittaa Theban kosmetiikkarasian noin vuosiin 1491–1473 eaa. ja sanoo kannen kuvion piirretyn harpilla, kuten kirja jo siteeraa">a-met-rasia</a> &rarr; havainnollistaa</span>
+</div>
+<div class="node lahde" id="a-ei-vanhempaa">
+<span class="nid">a-ei-vanhempaa &middot; r.&nbsp;13</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.</strong></p>
+<p class="body">The review looked for a published object that carries the six-fold lattice and has a date before 1600 BC, and it found none.</p>
+<span class="meta-line"><a href="#t-halaf-ei-hilaa" title="Halaf-keramiikka ei anna hilalle varhaisempaa esimerkkiä, koska jokainen kukka on yksittäinen">t-halaf-ei-hilaa</a> &rarr; tukee &middot; <a href="#t-abydos-ei-ajoita" title="Haku ei löytänyt kumpaakaan vuoden 2016 jälkeen, joten Abydoksen piirrokset eivät vieläkään ajoita hilaa">t-abydos-ei-ajoita</a> &rarr; tukee &middot; <a href="#o-alueet" title="Haku tavoitti vähän tutkimuksia Saharan eteläpuolisesta Afrikasta, Amerikoista ja Oseaniasta, joten sivu ei sano niistä mitään">o-alueet</a> &rarr; rajaa &middot; <a href="#o-museot" title="Useiden suurten museoiden kokoelmia ei haettu esine kerrallaan">o-museot</a> &rarr; rajaa</span>
+</div>
+<div class="node lahde" id="a-met-rasia">
+<span class="nid">a-met-rasia &middot; r.&nbsp;15</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Metropolitan-museo ajoittaa Theban kosmetiikkarasian noin vuosiin 1491–1473 eaa. ja sanoo kannen kuvion piirretyn harpilla, kuten kirja jo siteeraa</strong></p>
+<p class="body">One of those early examples is a cosmetic box, and the first book asks whether the circles on its lid were drawn with a string or with a compass. The museum that keeps the box answers that they were drawn with a compass, in the sentence that the book already quotes. The Metropolitan Museum of Art dates the wooden cosmetic box from Thebes to about 1491 to 1473 BCE, and its catalogue says that the pattern on the lid "must have been made with an early version of a drawing compass" (Metropolitan Museum, object 548960).</p>
+<span class="meta-line">havainnollistaa &rarr; <a href="#a-kirjan-ajoitus" title="Ensimmäinen kirja ajoittaa vanhimmat varmat kuuden suunnan hilat noin vuosiin 1600–1100 eaa.">a-kirjan-ajoitus</a></span>
+</div>
+<div class="node lahde" id="a-halaf">
+<span class="nid">a-halaf &middot; r.&nbsp;17</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Garfinkel ja Krulwich laskivat 375 Halaf-keramiikan kukkaa, joiden terälehtiluvut kahdentuvat ja joissa kuusi on poikkeus</strong></p>
+<p class="body">A study of pottery about 4,000 years older than the box reports no six-fold lattice either. Yosef Garfinkel and Sarah Krulwich counted the petals of 375 painted flowers on Halafian pottery from northern Mesopotamia, made between about 6200 and 5500 BC. The petal counts they found are mostly 4, 8, 16, 32 and 64, each the double of the one before. Six-petal flowers are rare in their material, and the two authors treat them as exceptions (Journal of World Prehistory, 2025).</p>
+</div>
+<div class="node vaite" id="t-halaf-ei-hilaa">
+<span class="nid">t-halaf-ei-hilaa &middot; r.&nbsp;17</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Halaf-keramiikka ei anna hilalle varhaisempaa esimerkkiä, koska jokainen kukka on yksittäinen</strong></p>
+<p class="body">Each painted flower stands alone, and none of them is a grid of overlapping circles, so the Halafian pottery gives no earlier example of the lattice.</p>
+<span class="meta-line">Johto: <a href="#a-kirjan-ajoitus" title="Ensimmäinen kirja ajoittaa vanhimmat varmat kuuden suunnan hilat noin vuosiin 1600–1100 eaa.">a-kirjan-ajoitus</a> &middot; <a href="#a-halaf" title="Garfinkel ja Krulwich laskivat 375 Halaf-keramiikan kukkaa, joiden terälehtiluvut kahdentuvat ja joissa kuusi on poikkeus">a-halaf</a> &middot; <a href="#d-kuusihila" title="Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä">d-kuusihila</a></span>
+<span class="meta-line">tukee &rarr; <a href="#a-ei-vanhempaa" title="Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.">a-ei-vanhempaa</a></span>
+</div>
+<div class="node lahde" id="a-abydos">
+<span class="nid">a-abydos &middot; r.&nbsp;19</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Abydoksen Osireionin piirrokset ovat kirjassa ajoittamattomia, koska ehdotetut ajoitukset ulottuvat 3000 eaa.–1900 jaa.</strong></p>
+<p class="body">The best-known drawings of the six-fold lattice are in red on the stone pillars of the Osireion, a monument behind the temple of Seti I at Abydos in Egypt. The first book lists them as undated, because the dates proposed for them run from 3000 BC to after 1900 AD.</p>
+</div>
+<div class="node lahde" id="a-abydos-keino">
+<span class="nid">a-abydos-keino &middot; r.&nbsp;19</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Pigmenttianalyysi tai piirtokirjoitusten tutkimus voisi kaventaa Abydoksen ajoitusväliä</strong></p>
+<p class="body">An analysis of the red pigment or a study of the inscriptions around the drawings could narrow that range.</p>
+</div>
+<div class="node vaite" id="t-abydos-ei-ajoita">
+<span class="nid">t-abydos-ei-ajoita &middot; r.&nbsp;19</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Haku ei löytänyt kumpaakaan vuoden 2016 jälkeen, joten Abydoksen piirrokset eivät vieläkään ajoita hilaa</strong></p>
+<p class="body">The review found neither among the work published since 2016, so the Abydos drawings still give no date for the lattice.</p>
+<span class="meta-line">Johto: <a href="#a-abydos" title="Abydoksen Osireionin piirrokset ovat kirjassa ajoittamattomia, koska ehdotetut ajoitukset ulottuvat 3000 eaa.–1900 jaa.">a-abydos</a> &middot; <a href="#a-abydos-keino" title="Pigmenttianalyysi tai piirtokirjoitusten tutkimus voisi kaventaa Abydoksen ajoitusväliä">a-abydos-keino</a> &middot; <a href="#o-rajaus" title="Sivu kertoo, mitä vuoden 2016 jälkeen on julkaistu, joulukuussa 2026 tehdyn haun perusteella">o-rajaus</a></span>
+<span class="meta-line">tukee &rarr; <a href="#a-ei-vanhempaa" title="Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.">a-ei-vanhempaa</a></span>
+</div>
+<h2 id="sec-museums">2 &middot; Museum records that have changed</h2>
+<p class="thread">Vertaa viiden esineen tietoja kirjassa ja museoiden luetteloissa.</p>
+<div class="node lahde" id="a-museot">
+<span class="nid">a-museot &middot; r.&nbsp;23</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Neljä museota on päivittänyt viiden kirjan esineen tiedot, ja taulukko vertaa kirjaa museon luetteloon</strong></p>
+<p class="body">Four museums have revised or republished the records of five objects in the first book. The four are the Metropolitan Museum of Art, the Los Angeles County Museum of Art (LACMA), the Louvre and the British Museum. The table sets the date or place given in the book beside what each museum's own catalogue said in December 2026.</p>
+</div>
+<div class="node vaite" id="t-suurimmat-muutokset">
+<span class="nid">t-suurimmat-muutokset &middot; r.&nbsp;23</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Suurimmat muutokset ovat LACMA:n foinikialainen malja ja Louvren kynnys</strong></p>
+<p class="body">The largest changes are the Phoenician bowl, which the museum now places up to a century and a half later than the book, and the Louvre door sill, whose record gives no date.</p>
+<span class="meta-line">Johto: <a href="#a-taulukko" title="Viiden esineen ajoitus tai paikka kirjassa ja museon tiedoissa 2026">a-taulukko</a> (todistus seuraa tulosta)</span>
+</div>
+<div class="node lahde" id="a-taulukko">
+<span class="nid">a-taulukko &middot; r.&nbsp;25</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Viiden esineen ajoitus tai paikka kirjassa ja museon tiedoissa 2026</strong></p>
+<p class="body">Object — In the book — Museum record in 2026</p>
+<p class="body">Wooden cosmetic box, Metropolitan Museum 36.3.11 — 1492 to 1473 BC — about 1491 to 1473 BCE</p>
+<p class="body">Ivory cosmetic box, Metropolitan Museum 16.10.425 — 1550 BC — about 1550 to 1458 BCE</p>
+<p class="body">Phoenician bronze bowl, LACMA M.76.97.385 — 850 BC — about the 8th century BCE</p>
+<p class="body">Stone door sill, Louvre AO 19915 — Nineveh, 645 BC — Kouyunjik, which is Nineveh, North Palace, entrance of room I, with no date and no king named</p>
+<p class="body">Stone door sill, British Museum 118913 — Nineveh, 645 BC — 645 to 640 BC, reign of Ashurbanipal</p>
+<span class="meta-line"><a href="#a-xie-kynnys" title="Xie ajoittaa Kouyunjikin huoneen I kynnyksen noin vuosiin 668–631 eaa. ja kertoo Readen näkemyksen tekstiilimallista">a-xie-kynnys</a> &rarr; vertaa</span>
+</div>
+<div class="node lahde" id="a-bm-kuvaus">
+<span class="nid">a-bm-kuvaus &middot; r.&nbsp;33</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>British Museum kuvaa Niniven kynnyksen harpilla piirretyiksi lomittaisiksi ympyröiksi, jotka näyttävät kuusiterälehtisiltä kukilta</strong></p>
+<p class="body">The British Museum describes the decoration of its door sill from Nineveh, made between 645 and 640 BC, as "interlocking circles, drawn with a compass, giving the effect of flowers with six petals".</p>
+</div>
+<div class="node vaite" id="t-bm-kuusihila">
+<span class="nid">t-bm-kuusihila &middot; r.&nbsp;33</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Lomittaiset ympyrät, joissa kussakin on kuusi terälehteä, ovat kuuden suunnan hila eivätkä yksittäinen ruusuke</strong></p>
+<p class="body">Circles that interlock and show six petals each are the six-fold lattice defined at the top of this page, and the words come from the museum's own catalogue.</p>
+<span class="meta-line">Johto: <a href="#a-bm-kuvaus" title="British Museum kuvaa Niniven kynnyksen harpilla piirretyiksi lomittaisiksi ympyröiksi, jotka näyttävät kuusiterälehtisiltä kukilta">a-bm-kuvaus</a> &middot; <a href="#d-kuusihila" title="Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä">d-kuusihila</a> &middot; <a href="#d-ruusuke" title="Kuusiterälehtinen ruusuke on yksittäinen harpilla piirretty ympyrä ilman naapureita">d-ruusuke</a></span>
+</div>
+<h2 id="sec-fourfold">3 &middot; New literature on the four-fold lattice</h2>
+<p class="thread">Tunnistaa neljän suunnan hilan neljän alueen uusista lähteistä määritelmän avulla.</p>
+<div class="node oletus" id="o-enin-neliohilasta">
+<span class="nid">o-enin-neliohilasta &middot; r.&nbsp;37</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Kehys: suurin osa uudesta tutkimuksesta koskee neljän suunnan hilaa</strong></p>
+<p class="body">Most of the new scholarly writing concerns the four-fold lattice, the Cownose of the first book.</p>
+<span class="meta-line"><a href="#t-kha-neliohila" title="Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan">t-kha-neliohila</a> &rarr; tukee &middot; <a href="#t-indus-kaksi-kerrosta" title="Induksen intersecting circle -kuvio kahtena siirrettynä kerroksena on neljän suunnan hila">t-indus-kaksi-kerrosta</a> &rarr; tukee &middot; <a href="#t-shippo" title="Neliterälehtinen ketju on neljän suunnan hila, Japanissa shippō">t-shippo</a> &rarr; tukee</span>
+</div>
+<div class="node lahde" id="a-susa-nimi">
+<span class="nid">a-susa-nimi &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Heydari ja Muroi: Susan taulu nimeää koveran neliön sanalla apusamikkum, joka tulee sumerin sanoista lyyran aukko</strong></p>
+<p class="body">The Babylonian name. Nasser Heydari and Kazuo Muroi explain a mathematical tablet from Susa that names the concave square of the four-fold lattice apusamikkum, a fuller form of the word apsamikku, and gives a constant for computing its area. They derive the word from the Sumerian ab-za-mi, "the hole of a lyre".</p>
+</div>
+<div class="node vaite" id="t-nimi-sopii-kirjaan">
+<span class="nid">t-nimi-sopii-kirjaan &middot; r.&nbsp;39</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Sanan johdos sopii kirjan tietoon, että lyyran ääniaukkoa kutsuttiin samalla sanalla</strong></p>
+<p class="body">The first book reports from an earlier study that the sound hole of a lyre or a harp was called by the same word, and the derivation agrees with that report.</p>
+<span class="meta-line">Johto: <a href="#a-susa-nimi" title="Heydari ja Muroi: Susan taulu nimeää koveran neliön sanalla apusamikkum, joka tulee sumerin sanoista lyyran aukko">a-susa-nimi</a> &middot; <a href="#d-cownose" title="Ensimmäinen kirja kutsuu neljän suunnan hilaa nimellä Cownose, babylonialaisittain apsamikku">d-cownose</a></span>
+</div>
+<div class="node lahde" id="a-linssit">
+<span class="nid">a-linssit &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Taulu antaa vakiot kahdelle linssimuodolle, ja ohrapellossa ympyrä leikkaa neljänneksen toisen kehästä</strong></p>
+<p class="body">The tablet also gives constants for two lens shapes, each the overlap of two equal circles. In the barley-field each circle cuts a quarter off the circumference of the other.</p>
+</div>
+<div class="node vaite" id="t-ohrapelto">
+<span class="nid">t-ohrapelto &middot; r.&nbsp;39</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Neljän suunnan hilassa neljä naapuria jakaa ympyrän kehän, joten kukin leikkaa neljänneksen ja ohrapelto on hilan terälehti</strong></p>
+<p class="body">In the four-fold lattice the four neighbours of a circle share its whole circumference between them, so each neighbour cuts off a quarter, and the barley-field is the petal of the four-fold lattice.</p>
+<span class="meta-line">Johto: <a href="#a-linssit" title="Taulu antaa vakiot kahdelle linssimuodolle, ja ohrapellossa ympyrä leikkaa neljänneksen toisen kehästä">a-linssit</a> &middot; <a href="#d-neliohila" title="Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta">d-neliohila</a></span>
+</div>
+<div class="node lahde" id="a-haransilma-kolmannes">
+<span class="nid">a-haransilma-kolmannes &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Häränsilmässä ympyrä leikkaa kolmanneksen toisen kehästä</strong></p>
+<p class="body">In the ox-eye each circle cuts off a third.</p>
+</div>
+<div class="node vaite" id="t-kolmannes-keskipisteet">
+<span class="nid">t-kolmannes-keskipisteet &middot; r.&nbsp;39</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Toistensa keskipisteiden kautta kulkevat ympyrät leikkaavat kolmanneksen, koska keskipisteet ja leikkauspiste muodostavat tasasivuisen kolmion ja kaari on 120 astetta</strong></p>
+<p class="body">Two circles that pass through each other's centres cut each other in this way, because their two centres form an equilateral triangle with each crossing point, and the arc between the crossing points therefore spans 120 degrees.</p>
+<span class="meta-line">Johto: <a href="#a-haransilma-kolmannes" title="Häränsilmässä ympyrä leikkaa kolmanneksen toisen kehästä">a-haransilma-kolmannes</a></span>
+</div>
+<div class="node vaite" id="t-haransilma">
+<span class="nid">t-haransilma &middot; r.&nbsp;39</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Häränsilmä on kuuden suunnan hilan kahden naapuriympyrän leikkaus</strong></p>
+<p class="body">Neighbouring circles of the six-fold lattice pass through each other's centres, so the ox-eye is the overlap of two of them.</p>
+<span class="meta-line">Johto: <a href="#t-kolmannes-keskipisteet" title="Toistensa keskipisteiden kautta kulkevat ympyrät leikkaavat kolmanneksen, koska keskipisteet ja leikkauspiste muodostavat tasasivuisen kolmion ja kaari on 120 astetta">t-kolmannes-keskipisteet</a> &middot; <a href="#d-kuusihila" title="Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä">d-kuusihila</a></span>
+</div>
+<div class="node lahde" id="a-nimen-selitys">
+<span class="nid">a-nimen-selitys &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Tekijät selittävät nimen härän silmän muodolla</strong></p>
+<p class="body">The two authors explain the name by the shape of the eye of an ox.</p>
+</div>
+<div class="node vaite" id="t-nimi-ja-vakio">
+<span class="nid">t-nimi-ja-vakio &middot; r.&nbsp;39</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Susan taulu antaa vesica piscis-, mandorla- ja kalan rakko -nimien takana olevalle kuviolle babylonialaisen nimen ja lasketun pinta-alan</strong></p>
+<p class="body">Later traditions know the ox-eye as the vesica piscis or the mandorla, and Finnish calls it kalan rakko, so the Susa tablet gives the figure behind those names a Babylonian name and a computed area.</p>
+<span class="meta-line">Johto: <a href="#t-haransilma" title="Häränsilmä on kuuden suunnan hilan kahden naapuriympyrän leikkaus">t-haransilma</a> &middot; <a href="#a-linssit" title="Taulu antaa vakiot kahdelle linssimuodolle, ja ohrapellossa ympyrä leikkaa neljänneksen toisen kehästä">a-linssit</a></span>
+<span class="meta-line"><a href="#a-taulu-ajoittamatta" title="Artikkeli ei ajoita taulua">a-taulu-ajoittamatta</a> &rarr; rajaa</span>
+</div>
+<div class="node lahde" id="a-taulu-ajoittamatta">
+<span class="nid">a-taulu-ajoittamatta &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Artikkeli ei ajoita taulua</strong></p>
+<p class="body">The paper states no date for the tablet.</p>
+<span class="meta-line">rajaa &rarr; <a href="#t-nimi-ja-vakio" title="Susan taulu antaa vesica piscis-, mandorla- ja kalan rakko -nimien takana olevalle kuviolle babylonialaisen nimen ja lasketun pinta-alan">t-nimi-ja-vakio</a></span>
+</div>
+<div class="node lahde" id="a-elam-maljakot">
+<span class="nid">a-elam-maljakot &middot; r.&nbsp;39</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Sama artikkeli luettelee Louvren elamilaisia maljakoita (noin 4000–3500 eaa.), joissa ympyrät koskettavat toisiaan</strong></p>
+<p class="body">The same paper lists Elamite painted vases in the Louvre, dated about 4000 to 3500 BC, on which circles touch each other in groups of three and five (arXiv 2212.12423, 2022).</p>
+</div>
+<div class="node lahde" id="a-indus-viite">
+<span class="nid">a-indus-viite &middot; r.&nbsp;40</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Toinen kirja viittaa jo Sinhan, Yadavin ja Vahian tutkimukseen, ja siitä lisätään yksi yksityiskohta</strong></p>
+<p class="body">The Indus Valley. The second book already cites the study by Sinha, Yadav and Vahia as evidence that the potters of the Indus civilization used an instrument to draw circles (Creative Power, the chapter on line and plane). One detail of that study bears on the four-fold lattice and is added here.</p>
+</div>
+<div class="node vaite" id="t-indus-kaksi-kerrosta">
+<span class="nid">t-indus-kaksi-kerrosta &middot; r.&nbsp;40</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Induksen intersecting circle -kuvio kahtena siirrettynä kerroksena on neljän suunnan hila</strong></p>
+<p class="body">The three authors describe the "intersecting circle" pattern of Indus pottery as two layers of circles shifted against each other by half a step in both directions, which is the second way of building the four-fold lattice described at the top of this page.</p>
+<span class="meta-line">Johto: <a href="#a-indus-viite" title="Toinen kirja viittaa jo Sinhan, Yadavin ja Vahian tutkimukseen, ja siitä lisätään yksi yksityiskohta">a-indus-viite</a> &middot; <a href="#d-neliohila" title="Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta">d-neliohila</a></span>
+<span class="meta-line">tukee &rarr; <a href="#o-enin-neliohilasta" title="Kehys: suurin osa uudesta tutkimuksesta koskee neljän suunnan hilaa">o-enin-neliohilasta</a> &middot; <a href="#a-indus-arvaus" title="Tekijät pitävät jokaista selitystä kuvion piirtotavasta arvauksena">a-indus-arvaus</a> &rarr; rajaa</span>
+</div>
+<div class="node lahde" id="a-indus-arvaus">
+<span class="nid">a-indus-arvaus &middot; r.&nbsp;40</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Tekijät pitävät jokaista selitystä kuvion piirtotavasta arvauksena</strong></p>
+<p class="body">They call every explanation of how the potters drew the pattern a conjecture (arXiv 1112.6232, 2011).</p>
+<span class="meta-line">rajaa &rarr; <a href="#t-indus-kaksi-kerrosta" title="Induksen intersecting circle -kuvio kahtena siirrettynä kerroksena on neljän suunnan hila">t-indus-kaksi-kerrosta</a></span>
+</div>
+<div class="node lahde" id="a-kha">
+<span class="nid">a-kha &middot; r.&nbsp;41</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Sparavigna ja Baldi kuvaavat Khan haudan puupaneelin (noin 1400–1350 eaa., Museo Egizio), ja kuva 4 on sen valokuva</strong></p>
+<p class="body">Egypt. Amelia Sparavigna and Mauro Baldi describe a wooden panel from the tomb of the architect Kha, dated about 1400 to 1350 BC and kept in the Museo Egizio in Turin. Figure 4 of their paper is a photograph of the panel.</p>
+</div>
+<div class="node vaite" id="t-kha-neliohila">
+<span class="nid">t-kha-neliohila &middot; r.&nbsp;41</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan</strong></p>
+<p class="body">The photograph shows black circles of equal size whose centres sit where red lines cross at right angles, and each circle is cut into four petals by its neighbours, so the panel carries the four-fold lattice.</p>
+<span class="meta-line">Johto: <a href="#a-kha" title="Sparavigna ja Baldi kuvaavat Khan haudan puupaneelin (noin 1400–1350 eaa., Museo Egizio), ja kuva 4 on sen valokuva">a-kha</a> &middot; <a href="#d-neliohila" title="Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta">d-neliohila</a></span>
+<span class="meta-line">tukee &rarr; <a href="#o-enin-neliohilasta" title="Kehys: suurin osa uudesta tutkimuksesta koskee neljän suunnan hilaa">o-enin-neliohilasta</a> &middot; <a href="#a-kha-preprint" title="Artikkeli on vertaisarvioimaton preprint">a-kha-preprint</a> &rarr; rajaa &middot; <a href="#o-kha-numero" title="Khan paneelin inventaarionumero on löytämättä, ja museon tieto vahvistaisi preprintin ajoituksen">o-kha-numero</a> &rarr; rajaa</span>
+</div>
+<div class="node lahde" id="a-kha-tulkinta">
+<span class="nid">a-kha-tulkinta &middot; r.&nbsp;41</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Tekijät päättelevät harpin ja viivaimen käytön ja pitävät paneelia valmistelupiirroksena</strong></p>
+<p class="body">The two authors conclude from the drawing that its maker used a compass and a straightedge, and they take the panel for a preparatory drawing that was meant to be painted over (arXiv 1603.08536, 2016).</p>
+</div>
+<div class="node lahde" id="a-kha-preprint">
+<span class="nid">a-kha-preprint &middot; r.&nbsp;41</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Artikkeli on vertaisarvioimaton preprint</strong></p>
+<p class="body">Their paper is a preprint that has not passed peer review.</p>
+<span class="meta-line">rajaa &rarr; <a href="#t-kha-neliohila" title="Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan">t-kha-neliohila</a></span>
+</div>
+<div class="node lahde" id="a-xie">
+<span class="nid">a-xie &middot; r.&nbsp;42</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Xie Mingliang seuraa neliterälehtistä ketjukuviota Tang-kauden ajoitetuissa esineissä ja katsoo sen tulleen lännestä</strong></p>
+<p class="body">China. Xie Mingliang follows the four-petal chain pattern on dated Chinese objects of the Tang period, among them a gold cup from the Batu Hitam shipwreck of 826 and the finds sealed in the Famen Temple in 874. He argues that the pattern reached China from the west along the Silk Road (National Palace Museum Research Quarterly 36, no. 4).</p>
+</div>
+<div class="node vaite" id="t-shippo">
+<span class="nid">t-shippo &middot; r.&nbsp;42</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Neliterälehtinen ketju on neljän suunnan hila, Japanissa shippō</strong></p>
+<p class="body">The four-petal chain is the four-fold lattice, and in Japan it is known as shippō.</p>
+<span class="meta-line">Johto: <a href="#a-xie" title="Xie Mingliang seuraa neliterälehtistä ketjukuviota Tang-kauden ajoitetuissa esineissä ja katsoo sen tulleen lännestä">a-xie</a> &middot; <a href="#d-neliohila" title="Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta">d-neliohila</a></span>
+<span class="meta-line">tukee &rarr; <a href="#o-enin-neliohilasta" title="Kehys: suurin osa uudesta tutkimuksesta koskee neljän suunnan hilaa">o-enin-neliohilasta</a></span>
+</div>
+<div class="node lahde" id="a-yingzao">
+<span class="nid">a-yingzao &middot; r.&nbsp;42</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Xie toistaa vuoden 1103 Yingzao Fashin ristikkoikkunoiden kuviot, ja sivu tunnistaa kuvan 20 neljän suunnan hilaksi ja kuvan 22 kahdeksi kuusijakoiseksi malliksi</strong></p>
+<p class="body">The same article reproduces the patterns that the Yingzao Fashi, the building manual that Li Jie compiled for the Song court and printed in 1103, prescribes for lattice windows. Xie's figure 20 is the four-fold lattice under the name tiaobai qiuwen geyan (挑白毬文格眼). His figure 22 shows two six-fold designs from volume 32 of the manual, culiu tianhua qiuwen (簇六填華毬文) and culiu chong qiuwen (簇六重毬文).</p>
+</div>
+<div class="node vaite" id="t-yingzao-kuusi">
+<span class="nid">t-yingzao-kuusi &middot; r.&nbsp;42</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Toinen malleista näyttää kuuden suunnan hilalta, minkä käsikirjan oman kuvataulun selvä kopio vahvistaisi</strong></p>
+<p class="body">In the second design the circles overlap into six-petal rosettes, and the drawing has the look of the six-fold lattice, which a clear copy of the manual's own plate would confirm.</p>
+<span class="meta-line">Johto: <a href="#a-yingzao" title="Xie toistaa vuoden 1103 Yingzao Fashin ristikkoikkunoiden kuviot, ja sivu tunnistaa kuvan 20 neljän suunnan hilaksi ja kuvan 22 kahdeksi kuusijakoiseksi malliksi">a-yingzao</a> &middot; <a href="#d-kuusihila" title="Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä">d-kuusihila</a></span>
+</div>
+<div class="node vaite" id="t-yingzao-uusi">
+<span class="nid">t-yingzao-uusi &middot; r.&nbsp;42</span>
+<span class="chip">Väite</span>
+<span class="laji" title="teoreema johtoineen">T</span>
+<p><strong>Yingzao Fashi on uusi ajoitettu kiinalainen lähde neljän suunnan hilalle, ja kuuden suunnan hilalle, jos käsikirjan kuvataulu vahvistaa toisen mallin</strong></p>
+<p class="body">The books do not mention the manual, so it is a new dated Chinese source for the four-fold lattice, and for the six-fold lattice as well if the manual's plate confirms the second design.</p>
+<span class="meta-line">Johto: <a href="#a-yingzao" title="Xie toistaa vuoden 1103 Yingzao Fashin ristikkoikkunoiden kuviot, ja sivu tunnistaa kuvan 20 neljän suunnan hilaksi ja kuvan 22 kahdeksi kuusijakoiseksi malliksi">a-yingzao</a> &middot; <a href="#t-yingzao-kuusi" title="Toinen malleista näyttää kuuden suunnan hilalta, minkä käsikirjan oman kuvataulun selvä kopio vahvistaisi">t-yingzao-kuusi</a> &middot; <a href="#d-kirjat" title="Ensimmäinen kirja on Artifacts (2015) ja toinen Creative Power (2016)">d-kirjat</a></span>
+</div>
+<div class="node lahde" id="a-xie-kynnys">
+<span class="nid">a-xie-kynnys &middot; r.&nbsp;42</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Xie ajoittaa Kouyunjikin huoneen I kynnyksen noin vuosiin 668–631 eaa. ja kertoo Readen näkemyksen tekstiilimallista</strong></p>
+<p class="body">Xie also discusses the door sill from room I of the North Palace at Kouyunjik, which he dates to about 668 to 631 BC, and he reports Julian Reade's view that the Assyrian carvers copied a Phoenician textile whose design came from Egypt.</p>
+<span class="meta-line">vertaa &rarr; <a href="#a-taulukko" title="Viiden esineen ajoitus tai paikka kirjassa ja museon tiedoissa 2026">a-taulukko</a></span>
+</div>
+<h2 id="sec-rosette">4 &middot; New literature on the six-petal rosette</h2>
+<p class="thread">Luettelee ruusukkeen uuden tutkimuksen.</p>
+<div class="node lahde" id="a-ruusuke-tutkimus">
+<span class="nid">a-ruusuke-tutkimus &middot; r.&nbsp;46</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Vuoden 2016 jälkeen useat tutkimukset käsittelevät kuusiterälehtistä ruusuketta yksinään</strong></p>
+<p class="body">Since 2016 several studies have treated the six-petal rosette by itself, a figure that both books mention beside the lattices.</p>
+</div>
+<div class="node lahde" id="a-guri-rimon">
+<span class="nid">a-guri-rimon &middot; r.&nbsp;48</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Guri-Rimon julkaisi Hecht-museon neljä juutalaista kiviossuaaria, joissa on kuusiterälehtisiä ruusukkeita</strong></p>
+<p class="body">Ofra Guri-Rimon published four Jewish stone ossuaries of the Hecht Museum in Haifa that carry six-petalled rosettes inside zigzag circles (Journal of Hellenistic Pottery and Material Culture, 2017).</p>
+</div>
+<div class="node lahde" id="a-garshol">
+<span class="nid">a-garshol &middot; r.&nbsp;49</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Garshol kirjoitti ruusukkeesta artikkelin Olav's Rose, Perun's Mark, Taranis's Wheel</strong></p>
+<p class="body">Lars Marius Garshol devoted an article to the six-petal rosette under the title "Olav's Rose, Perun's Mark, Taranis's Wheel" (Peregrinations 7, no. 4, 2021).</p>
+</div>
+<div class="node oletus" id="o-garshol-rajaus">
+<span class="nid">o-garshol-rajaus &middot; r.&nbsp;49</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Artikkelista on luettu vain tiivistelmä, joten sivu kertoo aiheen ja jättää argumentin sivuun</strong></p>
+<p class="body">The review has read only the summary of this article, so this page reports its subject and leaves its argument aside.</p>
+</div>
+<div class="node lahde" id="a-suojamerkit">
+<span class="nid">a-suojamerkit &middot; r.&nbsp;50</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Englantilaisten rakennusten suojamerkkien tutkimus tuntee ruusukkeen nimillä hexafoil ja daisy wheel, ja Hoggard ja Lacy viittaavat kirjaan</strong></p>
+<p class="body">Research on protective marks in old English buildings treats the compass-drawn rosette under the names hexafoil and daisy wheel. Brian Hoggard and Robyn S. Lacy work in this field, and both list the first book in their references, as the next section shows.</p>
+<span class="meta-line">ennakoi &rarr; <a href="#a-viiteluettelot" title="Kuusi muuta teosta luettelee kirjat lähteissään">a-viiteluettelot</a></span>
+</div>
+<h2 id="sec-citing">5 &middot; Works that cite or use the books</h2>
+<p class="thread">Luettelee kirjoja käyttävät ja niihin viittaavat teokset.</p>
+<div class="node lahde" id="a-turkki">
+<span class="nid">a-turkki &middot; r.&nbsp;54</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Kaksi turkkilaista tutkimusta (Gökler, Şen) käyttää kirjoja laajasti, ja molemmat on luettu kokonaan</strong></p>
+<p class="body">Two Turkish studies draw on the books at length, and both were read in full for this page.</p>
+<p class="body">B. M. Gökler, "Yaşam Çiçeği ve Osmanlı Cami Mimarisine Yansımaları" (The Flower of Life and its reflections in Ottoman mosque architecture), Selçuk Üniversitesi Türkiyat Araştırmaları Dergisi 60, 2023. Gökler uses Creative Power of the Flower of Life for the ancient examples and adds his own survey of Ottoman mosques, where he finds the motif from 1605 onwards.</p>
+<p class="body">A. Şen, on the Flower of Life and Tree of Life motifs of the gravestones of Kars, Motif Akademi Halkbilimi Dergisi 19, no. 55, 2026. Şen builds the chain of ancient examples from the books and credits several pictures to them.</p>
+</div>
+<div class="node lahde" id="a-viiteluettelot">
+<span class="nid">a-viiteluettelot &middot; r.&nbsp;59</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Kuusi muuta teosta luettelee kirjat lähteissään</strong></p>
+<p class="body">The following works list the books in their references.</p>
+<p class="body">Brian Hoggard, Magical House Protection. The Archaeology of Counter-Witchcraft (Berghahn, 2019).</p>
+<p class="body">Brian Hoggard, "Supernatural defenses activated through death", Preternature 11, no. 1, 2022.</p>
+<p class="body">Robyn S. Lacy, Daisy Wheel, Hexfoil, Hexafoil, Rosette. Protective Marks in Gravestone Art (Berghahn, 2024).</p>
+<p class="body">Vatan Özgül, a Turkish book of 2022 on the founding period of the Ottoman state, which cites the online edition of Artifacts of the Flower of Life.</p>
+<p class="body">A Vietnamese archaeology volume of 2020, which lists Artifacts of the Flower of Life in its references.</p>
+<p class="body">M. Persengieva, summary of a doctoral dissertation on the symbolism of the floor mosaics in the Early Christian basilicas of the Balkans (2021).</p>
+<span class="meta-line"><a href="#a-suojamerkit" title="Englantilaisten rakennusten suojamerkkien tutkimus tuntee ruusukkeen nimillä hexafoil ja daisy wheel, ja Hoggard ja Lacy viittaavat kirjaan">a-suojamerkit</a> &rarr; ennakoi</span>
+</div>
+<div class="node lahde" id="a-tekijan-tieto">
+<span class="nid">a-tekijan-tieto &middot; r.&nbsp;68</span>
+<span class="chip">lahde</span>
+<span class="laji" title="aksiooma tai lähtökohta">A</span>
+<p><strong>Tekijä tietää kolme muuta kirjojen käyttöä: Morroni, DeMeritt ja Resonance Science Foundation</strong></p>
+<p class="body">Marko T. Manninen knows of three further uses of the books.</p>
+<p class="body">The essayist Furio Morroni refers to the books in his published writing.</p>
+<p class="body">Matthew S. DeMeritt refers to the books in The Flower of Life Revealed. Ancient Meanings, Modern Dimensions (2025).</p>
+<p class="body">The Resonance Science Foundation has used material from the books in a study item of one of its courses.</p>
+</div>
+<h2 id="sec-open">6 &middot; Questions the review left open</h2>
+<p class="thread">Kirjaa haun rajat.</p>
+<div class="node oletus" id="o-kha-numero">
+<span class="nid">o-kha-numero &middot; r.&nbsp;76</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Khan paneelin inventaarionumero on löytämättä, ja museon tieto vahvistaisi preprintin ajoituksen</strong></p>
+<p class="body">The inventory number of the Kha panel in the Museo Egizio is still to be found, and the museum's own record would confirm the date that the preprint gives.</p>
+<span class="meta-line">rajaa &rarr; <a href="#t-kha-neliohila" title="Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan">t-kha-neliohila</a></span>
+</div>
+<div class="node oletus" id="o-mykene">
+<span class="nid">o-mykene &middot; r.&nbsp;77</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Sparavignan ja Baldin toinen artikkeli mykeneläisistä kultafolioista tunnetaan vain tiivistelmästä</strong></p>
+<p class="body">Sparavigna and Baldi wrote a second paper in 2016 on the geometry of Mycenaean gold foils, which the review knows only from its summary.</p>
+</div>
+<div class="node oletus" id="o-alueet">
+<span class="nid">o-alueet &middot; r.&nbsp;78</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Haku tavoitti vähän tutkimuksia Saharan eteläpuolisesta Afrikasta, Amerikoista ja Oseaniasta, joten sivu ei sano niistä mitään</strong></p>
+<p class="body">The review reached few specialist studies from sub-Saharan Africa, the Americas and Oceania, so this page says nothing about the pattern in those regions.</p>
+<span class="meta-line">rajaa &rarr; <a href="#a-ei-vanhempaa" title="Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.">a-ei-vanhempaa</a></span>
+</div>
+<div class="node oletus" id="o-museot">
+<span class="nid">o-museot &middot; r.&nbsp;79</span>
+<span class="chip">Oletus</span>
+<span class="laji" title="oletus tai kehys">O</span>
+<p><strong>Useiden suurten museoiden kokoelmia ei haettu esine kerrallaan</strong></p>
+<p class="body">The collections of several large museums were not searched object by object, among them the Penn Museum, the Ashmolean and the Israel Museum.</p>
+<span class="meta-line">rajaa &rarr; <a href="#a-ei-vanhempaa" title="Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.">a-ei-vanhempaa</a></span>
+</div>
+</main>
+</body>
+</html>

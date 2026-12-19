@@ -1,0 +1,895 @@
+{
+ "title": "New findings and citations, 2026",
+ "source_units": "2026.units.json",
+ "unit_ref_syntax": "osio.pN.sM, osio.pN.sM-sK tai kappale osio.pN",
+ "skeleton_note": "Solmutettu 19.12.2026. Lähteiden ja museoiden raportoidut tiedot ovat lajia A, ja sivun omat tunnistukset (tämä kuvio on määritelmän mukainen hila) ovat lajia T. Osio Send a find or a correction on yhteystieto ja jää verkon ulkopuolelle. Kylmä lukija luki verkon tekstiä vasten 19.12.2026, ja sen löydökset korjattiin sekä tekstiin että verkkoon.",
+ "sections": [
+  {
+   "id": "intro",
+   "map_code": "0",
+   "otsikko": "New findings and citations, 2026",
+   "thread": "Nimeää kirjat, rajaa haun ja määrittelee kolme kuviota niin, että ne voi piirtää."
+  },
+  {
+   "id": "oldest",
+   "map_code": "1",
+   "otsikko": "The review found no dated six-fold lattice older than the Late Bronze Age",
+   "thread": "Kertoo, ettei haku löytänyt kirjan ajoitusta vanhempaa kuuden suunnan hilaa, ja käy läpi kolme koetinkohtaa."
+  },
+  {
+   "id": "museums",
+   "map_code": "2",
+   "otsikko": "Museum records that have changed",
+   "thread": "Vertaa viiden esineen tietoja kirjassa ja museoiden luetteloissa."
+  },
+  {
+   "id": "fourfold",
+   "map_code": "3",
+   "otsikko": "New literature on the four-fold lattice",
+   "thread": "Tunnistaa neljän suunnan hilan neljän alueen uusista lähteistä määritelmän avulla."
+  },
+  {
+   "id": "rosette",
+   "map_code": "4",
+   "otsikko": "New literature on the six-petal rosette",
+   "thread": "Luettelee ruusukkeen uuden tutkimuksen."
+  },
+  {
+   "id": "citing",
+   "map_code": "5",
+   "otsikko": "Works that cite or use the books",
+   "thread": "Luettelee kirjoja käyttävät ja niihin viittaavat teokset."
+  },
+  {
+   "id": "open",
+   "map_code": "6",
+   "otsikko": "Questions the review left open",
+   "thread": "Kirjaa haun rajat."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "d-kirjat",
+   "type": "maaritelma",
+   "section": "intro",
+   "laji": "D",
+   "title": "Ensimmäinen kirja on Artifacts (2015) ja toinen Creative Power (2016)",
+   "units": [
+    "intro.p1.s1-s3"
+   ]
+  },
+  {
+   "id": "o-rajaus",
+   "type": "oletus",
+   "section": "intro",
+   "laji": "O",
+   "title": "Sivu kertoo, mitä vuoden 2016 jälkeen on julkaistu, joulukuussa 2026 tehdyn haun perusteella",
+   "units": [
+    "intro.p1.s4-s6"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "o-kolme-kuviota",
+   "type": "oletus",
+   "section": "intro",
+   "laji": "O",
+   "title": "Sivu pitää kirjojen tavoin kolme kuviota erillään",
+   "units": [
+    "intro.p2"
+   ]
+  },
+  {
+   "id": "d-kuusihila",
+   "type": "maaritelma",
+   "section": "intro",
+   "laji": "D",
+   "title": "Kuuden suunnan hila eli Flower of Life: jokainen ympyrä kulkee kuuden naapurinsa keskipisteen kautta, ja jokaisen ympyrän sisään syntyy kuusi terälehteä",
+   "units": [
+    "intro.p3"
+   ],
+   "edellyttaa": [
+    "o-kolme-kuviota"
+   ]
+  },
+  {
+   "id": "d-neliohila",
+   "type": "maaritelma",
+   "section": "intro",
+   "laji": "D",
+   "title": "Neljän suunnan hila: ympyrät neliöruudukossa, neljä terälehteä ja kovera neliö, eli kaksi puolella askeleella siirrettyä kerrosta",
+   "units": [
+    "intro.p4.s1-s3"
+   ],
+   "edellyttaa": [
+    "o-kolme-kuviota"
+   ]
+  },
+  {
+   "id": "d-cownose",
+   "type": "maaritelma",
+   "section": "intro",
+   "laji": "D",
+   "title": "Ensimmäinen kirja kutsuu neljän suunnan hilaa nimellä Cownose, babylonialaisittain apsamikku",
+   "units": [
+    "intro.p4.s4"
+   ],
+   "edellyttaa": [
+    "d-neliohila",
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "d-ruusuke",
+   "type": "maaritelma",
+   "section": "intro",
+   "laji": "D",
+   "title": "Kuusiterälehtinen ruusuke on yksittäinen harpilla piirretty ympyrä ilman naapureita",
+   "units": [
+    "intro.p5"
+   ],
+   "edellyttaa": [
+    "o-kolme-kuviota"
+   ]
+  },
+  {
+   "id": "a-kirjan-ajoitus",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Ensimmäinen kirja ajoittaa vanhimmat varmat kuuden suunnan hilat noin vuosiin 1600–1100 eaa.",
+   "units": [
+    "oldest.p1.s1"
+   ],
+   "edellyttaa": [
+    "d-kuusihila",
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-ei-vanhempaa",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Haku ei löytänyt julkaistua kuuden suunnan hilaa, joka olisi ajoitettu ennen vuotta 1600 eaa.",
+   "units": [
+    "oldest.p1.s2"
+   ],
+   "edellyttaa": [
+    "a-kirjan-ajoitus",
+    "o-rajaus"
+   ],
+   "taustatieto": "Haun oma tulos. Särmät tukee kertovat, mitkä osion kohdat koettelevat sitä, eivätkä ne ole johto."
+  },
+  {
+   "id": "a-met-rasia",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Metropolitan-museo ajoittaa Theban kosmetiikkarasian noin vuosiin 1491–1473 eaa. ja sanoo kannen kuvion piirretyn harpilla, kuten kirja jo siteeraa",
+   "units": [
+    "oldest.p2"
+   ],
+   "edellyttaa": [
+    "a-kirjan-ajoitus"
+   ]
+  },
+  {
+   "id": "a-halaf",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Garfinkel ja Krulwich laskivat 375 Halaf-keramiikan kukkaa, joiden terälehtiluvut kahdentuvat ja joissa kuusi on poikkeus",
+   "units": [
+    "oldest.p3.s1-s4"
+   ]
+  },
+  {
+   "id": "t-halaf-ei-hilaa",
+   "type": "vaite",
+   "section": "oldest",
+   "laji": "T",
+   "title": "Halaf-keramiikka ei anna hilalle varhaisempaa esimerkkiä, koska jokainen kukka on yksittäinen",
+   "units": [
+    "oldest.p3.s5"
+   ],
+   "johto": [
+    "a-kirjan-ajoitus",
+    "a-halaf",
+    "d-kuusihila"
+   ]
+  },
+  {
+   "id": "a-abydos",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Abydoksen Osireionin piirrokset ovat kirjassa ajoittamattomia, koska ehdotetut ajoitukset ulottuvat 3000 eaa.–1900 jaa.",
+   "units": [
+    "oldest.p4.s1-s2"
+   ],
+   "edellyttaa": [
+    "d-kuusihila",
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-abydos-keino",
+   "type": "lahde",
+   "section": "oldest",
+   "laji": "A",
+   "title": "Pigmenttianalyysi tai piirtokirjoitusten tutkimus voisi kaventaa Abydoksen ajoitusväliä",
+   "units": [
+    "oldest.p4.s3"
+   ],
+   "edellyttaa": [
+    "a-abydos"
+   ]
+  },
+  {
+   "id": "t-abydos-ei-ajoita",
+   "type": "vaite",
+   "section": "oldest",
+   "laji": "T",
+   "title": "Haku ei löytänyt kumpaakaan vuoden 2016 jälkeen, joten Abydoksen piirrokset eivät vieläkään ajoita hilaa",
+   "units": [
+    "oldest.p4.s4"
+   ],
+   "johto": [
+    "a-abydos",
+    "a-abydos-keino",
+    "o-rajaus"
+   ]
+  },
+  {
+   "id": "a-museot",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "Neljä museota on päivittänyt viiden kirjan esineen tiedot, ja taulukko vertaa kirjaa museon luetteloon",
+   "units": [
+    "museums.p1.s1-s3"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-taulukko",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "Viiden esineen ajoitus tai paikka kirjassa ja museon tiedoissa 2026",
+   "units": [
+    "museums.p2",
+    "museums.p3",
+    "museums.p4",
+    "museums.p5",
+    "museums.p6",
+    "museums.p7"
+   ],
+   "edellyttaa": [
+    "a-museot"
+   ]
+  },
+  {
+   "id": "t-suurimmat-muutokset",
+   "type": "vaite",
+   "section": "museums",
+   "laji": "T",
+   "title": "Suurimmat muutokset ovat LACMA:n foinikialainen malja ja Louvren kynnys",
+   "units": [
+    "museums.p1.s4"
+   ],
+   "johto": [
+    "a-taulukko"
+   ],
+   "todistus_seuraa": true
+  },
+  {
+   "id": "a-bm-kuvaus",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "British Museum kuvaa Niniven kynnyksen harpilla piirretyiksi lomittaisiksi ympyröiksi, jotka näyttävät kuusiterälehtisiltä kukilta",
+   "units": [
+    "museums.p8.s1"
+   ],
+   "edellyttaa": [
+    "a-taulukko"
+   ]
+  },
+  {
+   "id": "t-bm-kuusihila",
+   "type": "vaite",
+   "section": "museums",
+   "laji": "T",
+   "title": "Lomittaiset ympyrät, joissa kussakin on kuusi terälehteä, ovat kuuden suunnan hila eivätkä yksittäinen ruusuke",
+   "units": [
+    "museums.p8.s2"
+   ],
+   "johto": [
+    "a-bm-kuvaus",
+    "d-kuusihila",
+    "d-ruusuke"
+   ]
+  },
+  {
+   "id": "o-enin-neliohilasta",
+   "type": "oletus",
+   "section": "fourfold",
+   "laji": "O",
+   "title": "Kehys: suurin osa uudesta tutkimuksesta koskee neljän suunnan hilaa",
+   "units": [
+    "fourfold.p1"
+   ],
+   "edellyttaa": [
+    "d-cownose"
+   ]
+  },
+  {
+   "id": "a-susa-nimi",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Heydari ja Muroi: Susan taulu nimeää koveran neliön sanalla apusamikkum, joka tulee sumerin sanoista lyyran aukko",
+   "units": [
+    "fourfold.p2.s1-s3"
+   ],
+   "edellyttaa": [
+    "d-neliohila"
+   ]
+  },
+  {
+   "id": "t-nimi-sopii-kirjaan",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Sanan johdos sopii kirjan tietoon, että lyyran ääniaukkoa kutsuttiin samalla sanalla",
+   "units": [
+    "fourfold.p2.s4"
+   ],
+   "johto": [
+    "a-susa-nimi",
+    "d-cownose"
+   ]
+  },
+  {
+   "id": "a-linssit",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Taulu antaa vakiot kahdelle linssimuodolle, ja ohrapellossa ympyrä leikkaa neljänneksen toisen kehästä",
+   "units": [
+    "fourfold.p2.s5-s6"
+   ],
+   "edellyttaa": [
+    "a-susa-nimi"
+   ]
+  },
+  {
+   "id": "t-ohrapelto",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Neljän suunnan hilassa neljä naapuria jakaa ympyrän kehän, joten kukin leikkaa neljänneksen ja ohrapelto on hilan terälehti",
+   "units": [
+    "fourfold.p2.s7"
+   ],
+   "johto": [
+    "a-linssit",
+    "d-neliohila"
+   ]
+  },
+  {
+   "id": "a-haransilma-kolmannes",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Häränsilmässä ympyrä leikkaa kolmanneksen toisen kehästä",
+   "units": [
+    "fourfold.p2.s8"
+   ],
+   "edellyttaa": [
+    "a-linssit"
+   ]
+  },
+  {
+   "id": "t-kolmannes-keskipisteet",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Toistensa keskipisteiden kautta kulkevat ympyrät leikkaavat kolmanneksen, koska keskipisteet ja leikkauspiste muodostavat tasasivuisen kolmion ja kaari on 120 astetta",
+   "units": [
+    "fourfold.p2.s9"
+   ],
+   "johto": [
+    "a-haransilma-kolmannes"
+   ],
+   "taustatieto": "Tasasivuisen kolmion kulma on 60 astetta, ja kaksi kolmiota antaa keskuskulman 120 astetta eli kolmanneksen kehästä."
+  },
+  {
+   "id": "t-haransilma",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Häränsilmä on kuuden suunnan hilan kahden naapuriympyrän leikkaus",
+   "units": [
+    "fourfold.p2.s10"
+   ],
+   "johto": [
+    "t-kolmannes-keskipisteet",
+    "d-kuusihila"
+   ]
+  },
+  {
+   "id": "a-nimen-selitys",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Tekijät selittävät nimen härän silmän muodolla",
+   "units": [
+    "fourfold.p2.s11"
+   ],
+   "edellyttaa": [
+    "t-haransilma"
+   ]
+  },
+  {
+   "id": "t-nimi-ja-vakio",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Susan taulu antaa vesica piscis-, mandorla- ja kalan rakko -nimien takana olevalle kuviolle babylonialaisen nimen ja lasketun pinta-alan",
+   "units": [
+    "fourfold.p2.s12"
+   ],
+   "johto": [
+    "t-haransilma",
+    "a-linssit"
+   ],
+   "taustatieto": "Myöhemmät nimet vesica piscis, mandorla ja kalan rakko ovat yleistietoa, jolle sivu ei anna lähdettä."
+  },
+  {
+   "id": "a-taulu-ajoittamatta",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Artikkeli ei ajoita taulua",
+   "units": [
+    "fourfold.p2.s13"
+   ],
+   "edellyttaa": [
+    "a-susa-nimi"
+   ]
+  },
+  {
+   "id": "a-elam-maljakot",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Sama artikkeli luettelee Louvren elamilaisia maljakoita (noin 4000–3500 eaa.), joissa ympyrät koskettavat toisiaan",
+   "units": [
+    "fourfold.p2.s14"
+   ],
+   "edellyttaa": [
+    "a-susa-nimi"
+   ]
+  },
+  {
+   "id": "a-indus-viite",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Toinen kirja viittaa jo Sinhan, Yadavin ja Vahian tutkimukseen, ja siitä lisätään yksi yksityiskohta",
+   "units": [
+    "fourfold.p3.s1-s3"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "t-indus-kaksi-kerrosta",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Induksen intersecting circle -kuvio kahtena siirrettynä kerroksena on neljän suunnan hila",
+   "units": [
+    "fourfold.p3.s4"
+   ],
+   "johto": [
+    "a-indus-viite",
+    "d-neliohila"
+   ],
+   "taustatieto": "Määritelmä puhuu toisiaan koskettavien ympyröiden kerroksista. Sivu ei sano, että Induksen kerrosten ympyrät koskettavat toisiaan, joten tunnistus olettaa sen."
+  },
+  {
+   "id": "a-indus-arvaus",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Tekijät pitävät jokaista selitystä kuvion piirtotavasta arvauksena",
+   "units": [
+    "fourfold.p3.s5"
+   ],
+   "edellyttaa": [
+    "t-indus-kaksi-kerrosta"
+   ]
+  },
+  {
+   "id": "a-kha",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Sparavigna ja Baldi kuvaavat Khan haudan puupaneelin (noin 1400–1350 eaa., Museo Egizio), ja kuva 4 on sen valokuva",
+   "units": [
+    "fourfold.p4.s1-s3"
+   ]
+  },
+  {
+   "id": "t-kha-neliohila",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Valokuvan mustat ympyrät suorakulmaisen ruudukon risteyksissä muodostavat neljän suunnan hilan",
+   "units": [
+    "fourfold.p4.s4"
+   ],
+   "johto": [
+    "a-kha",
+    "d-neliohila"
+   ]
+  },
+  {
+   "id": "a-kha-tulkinta",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Tekijät päättelevät harpin ja viivaimen käytön ja pitävät paneelia valmistelupiirroksena",
+   "units": [
+    "fourfold.p4.s5"
+   ],
+   "edellyttaa": [
+    "t-kha-neliohila"
+   ]
+  },
+  {
+   "id": "a-kha-preprint",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Artikkeli on vertaisarvioimaton preprint",
+   "units": [
+    "fourfold.p4.s6"
+   ],
+   "edellyttaa": [
+    "a-kha"
+   ]
+  },
+  {
+   "id": "a-xie",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Xie Mingliang seuraa neliterälehtistä ketjukuviota Tang-kauden ajoitetuissa esineissä ja katsoo sen tulleen lännestä",
+   "units": [
+    "fourfold.p5.s1-s3"
+   ]
+  },
+  {
+   "id": "t-shippo",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Neliterälehtinen ketju on neljän suunnan hila, Japanissa shippō",
+   "units": [
+    "fourfold.p5.s4"
+   ],
+   "johto": [
+    "a-xie",
+    "d-neliohila"
+   ],
+   "taustatieto": "Japanilainen nimi shippō on yleistietoa, jolle sivu ei anna lähdettä."
+  },
+  {
+   "id": "a-yingzao",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Xie toistaa vuoden 1103 Yingzao Fashin ristikkoikkunoiden kuviot, ja sivu tunnistaa kuvan 20 neljän suunnan hilaksi ja kuvan 22 kahdeksi kuusijakoiseksi malliksi",
+   "units": [
+    "fourfold.p5.s5-s7"
+   ],
+   "edellyttaa": [
+    "a-xie",
+    "d-neliohila"
+   ],
+   "taustatieto": "Tunnistukset neljän suunnan hilaksi ja kuusijakoisiksi ovat sivun omia, Xien artikkelin kuvista tehtyjä."
+  },
+  {
+   "id": "t-yingzao-kuusi",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Toinen malleista näyttää kuuden suunnan hilalta, minkä käsikirjan oman kuvataulun selvä kopio vahvistaisi",
+   "units": [
+    "fourfold.p5.s8"
+   ],
+   "johto": [
+    "a-yingzao",
+    "d-kuusihila"
+   ]
+  },
+  {
+   "id": "t-yingzao-uusi",
+   "type": "vaite",
+   "section": "fourfold",
+   "laji": "T",
+   "title": "Yingzao Fashi on uusi ajoitettu kiinalainen lähde neljän suunnan hilalle, ja kuuden suunnan hilalle, jos käsikirjan kuvataulu vahvistaa toisen mallin",
+   "units": [
+    "fourfold.p5.s9"
+   ],
+   "johto": [
+    "a-yingzao",
+    "t-yingzao-kuusi",
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-xie-kynnys",
+   "type": "lahde",
+   "section": "fourfold",
+   "laji": "A",
+   "title": "Xie ajoittaa Kouyunjikin huoneen I kynnyksen noin vuosiin 668–631 eaa. ja kertoo Readen näkemyksen tekstiilimallista",
+   "units": [
+    "fourfold.p5.s10"
+   ],
+   "edellyttaa": [
+    "a-xie"
+   ]
+  },
+  {
+   "id": "a-ruusuke-tutkimus",
+   "type": "lahde",
+   "section": "rosette",
+   "laji": "A",
+   "title": "Vuoden 2016 jälkeen useat tutkimukset käsittelevät kuusiterälehtistä ruusuketta yksinään",
+   "units": [
+    "rosette.p1"
+   ],
+   "edellyttaa": [
+    "d-ruusuke"
+   ]
+  },
+  {
+   "id": "a-guri-rimon",
+   "type": "lahde",
+   "section": "rosette",
+   "laji": "A",
+   "title": "Guri-Rimon julkaisi Hecht-museon neljä juutalaista kiviossuaaria, joissa on kuusiterälehtisiä ruusukkeita",
+   "units": [
+    "rosette.p2"
+   ],
+   "edellyttaa": [
+    "d-ruusuke"
+   ]
+  },
+  {
+   "id": "a-garshol",
+   "type": "lahde",
+   "section": "rosette",
+   "laji": "A",
+   "title": "Garshol kirjoitti ruusukkeesta artikkelin Olav's Rose, Perun's Mark, Taranis's Wheel",
+   "units": [
+    "rosette.p3.s1"
+   ],
+   "edellyttaa": [
+    "d-ruusuke"
+   ]
+  },
+  {
+   "id": "o-garshol-rajaus",
+   "type": "oletus",
+   "section": "rosette",
+   "laji": "O",
+   "title": "Artikkelista on luettu vain tiivistelmä, joten sivu kertoo aiheen ja jättää argumentin sivuun",
+   "units": [
+    "rosette.p3.s2"
+   ],
+   "edellyttaa": [
+    "a-garshol"
+   ]
+  },
+  {
+   "id": "a-suojamerkit",
+   "type": "lahde",
+   "section": "rosette",
+   "laji": "A",
+   "title": "Englantilaisten rakennusten suojamerkkien tutkimus tuntee ruusukkeen nimillä hexafoil ja daisy wheel, ja Hoggard ja Lacy viittaavat kirjaan",
+   "units": [
+    "rosette.p4"
+   ],
+   "edellyttaa": [
+    "d-ruusuke",
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-turkki",
+   "type": "lahde",
+   "section": "citing",
+   "laji": "A",
+   "title": "Kaksi turkkilaista tutkimusta (Gökler, Şen) käyttää kirjoja laajasti, ja molemmat on luettu kokonaan",
+   "units": [
+    "citing.p1",
+    "citing.p2",
+    "citing.p3"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-viiteluettelot",
+   "type": "lahde",
+   "section": "citing",
+   "laji": "A",
+   "title": "Kuusi muuta teosta luettelee kirjat lähteissään",
+   "units": [
+    "citing.p4",
+    "citing.p5",
+    "citing.p6",
+    "citing.p7",
+    "citing.p8",
+    "citing.p9",
+    "citing.p10"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "a-tekijan-tieto",
+   "type": "lahde",
+   "section": "citing",
+   "laji": "A",
+   "title": "Tekijä tietää kolme muuta kirjojen käyttöä: Morroni, DeMeritt ja Resonance Science Foundation",
+   "units": [
+    "citing.p11",
+    "citing.p12",
+    "citing.p13",
+    "citing.p14"
+   ],
+   "edellyttaa": [
+    "d-kirjat"
+   ]
+  },
+  {
+   "id": "o-kha-numero",
+   "type": "oletus",
+   "section": "open",
+   "laji": "O",
+   "title": "Khan paneelin inventaarionumero on löytämättä, ja museon tieto vahvistaisi preprintin ajoituksen",
+   "units": [
+    "open.p1"
+   ],
+   "edellyttaa": [
+    "a-kha"
+   ]
+  },
+  {
+   "id": "o-mykene",
+   "type": "oletus",
+   "section": "open",
+   "laji": "O",
+   "title": "Sparavignan ja Baldin toinen artikkeli mykeneläisistä kultafolioista tunnetaan vain tiivistelmästä",
+   "units": [
+    "open.p2"
+   ],
+   "edellyttaa": [
+    "a-kha"
+   ]
+  },
+  {
+   "id": "o-alueet",
+   "type": "oletus",
+   "section": "open",
+   "laji": "O",
+   "title": "Haku tavoitti vähän tutkimuksia Saharan eteläpuolisesta Afrikasta, Amerikoista ja Oseaniasta, joten sivu ei sano niistä mitään",
+   "units": [
+    "open.p3"
+   ],
+   "edellyttaa": [
+    "o-rajaus"
+   ]
+  },
+  {
+   "id": "o-museot",
+   "type": "oletus",
+   "section": "open",
+   "laji": "O",
+   "title": "Useiden suurten museoiden kokoelmia ei haettu esine kerrallaan",
+   "units": [
+    "open.p4"
+   ],
+   "edellyttaa": [
+    "o-rajaus"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "t-halaf-ei-hilaa",
+   "type": "tukee",
+   "to": "a-ei-vanhempaa"
+  },
+  {
+   "from": "t-abydos-ei-ajoita",
+   "type": "tukee",
+   "to": "a-ei-vanhempaa"
+  },
+  {
+   "from": "a-xie-kynnys",
+   "type": "vertaa",
+   "to": "a-taulukko"
+  },
+  {
+   "from": "a-kha-preprint",
+   "type": "rajaa",
+   "to": "t-kha-neliohila"
+  },
+  {
+   "from": "o-kha-numero",
+   "type": "rajaa",
+   "to": "t-kha-neliohila"
+  },
+  {
+   "from": "a-taulu-ajoittamatta",
+   "type": "rajaa",
+   "to": "t-nimi-ja-vakio"
+  },
+  {
+   "from": "a-indus-arvaus",
+   "type": "rajaa",
+   "to": "t-indus-kaksi-kerrosta"
+  },
+  {
+   "from": "a-suojamerkit",
+   "type": "ennakoi",
+   "to": "a-viiteluettelot"
+  },
+  {
+   "from": "t-kha-neliohila",
+   "type": "tukee",
+   "to": "o-enin-neliohilasta"
+  },
+  {
+   "from": "t-indus-kaksi-kerrosta",
+   "type": "tukee",
+   "to": "o-enin-neliohilasta"
+  },
+  {
+   "from": "t-shippo",
+   "type": "tukee",
+   "to": "o-enin-neliohilasta"
+  },
+  {
+   "from": "o-alueet",
+   "type": "rajaa",
+   "to": "a-ei-vanhempaa"
+  },
+  {
+   "from": "o-museot",
+   "type": "rajaa",
+   "to": "a-ei-vanhempaa"
+  },
+  {
+   "from": "a-met-rasia",
+   "type": "havainnollistaa",
+   "to": "a-kirjan-ajoitus"
+  }
+ ]
+}

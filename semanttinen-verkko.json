@@ -1,0 +1,23 @@
+{
+  "hakemisto": "semantics",
+  "kieli": "en",
+  "tekstit": {
+    "2026": "updates/2026.md"
+  },
+  "osiot": {
+    "New findings and citations, 2026": "intro",
+    "The review found no dated six-fold lattice older than the Late Bronze Age": "oldest",
+    "Museum records that have changed": "museums",
+    "New literature on the four-fold lattice": "fourfold",
+    "New literature on the six-petal rosette": "rosette",
+    "Works that cite or use the books": "citing",
+    "Questions the review left open": "open",
+    "Send a find or a correction": "contact"
+  },
+  "lyhenteet": [
+    "T.",
+    "S.",
+    "M.",
+    "no."
+  ]
+}

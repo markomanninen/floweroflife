@@ -55,3 +55,7 @@ Patterns used. (1) six-fold lattice, (2) four-fold lattice (apsamikku), (3) six-
 
 - Cleveland's API and the MFA's server-rendered search (through the user's Chrome) are the two sources that give clean counts. The Getty SPARQL endpoint works but needs a narrower query, for example first collecting antiquities object IDs by label and then reading each record's linked-art description.
 - Phrase searches by pattern name find modern objects. Ancient ornament is better found by object type plus culture (for example Nimrud ivory, Cypriot spindle whorl, Assyrian threshold) and then by viewing images.
+
+## Checked from the picture after the first round
+
+MFA Boston 88.1051, the scarab from Tell el-Yahudiyeh described as "interlaced circles", was viewed on its object page (https://collections.mfa.org/objects/133376). The base carries a symmetric scroll and loop interlace of the kind cut on Second Intermediate Period scarabs. It is neither the six-fold lattice, the four-fold lattice nor a six-petal rosette.
