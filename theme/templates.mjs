@@ -119,8 +119,7 @@ export function docShell({ site, doc, body, esc }) {
 <body class="reader document">
 <a class="skip" href="#main">Skip to the text</a>
 <header class="topbar">
-<a class="topbar-book" href="/${doc.slug}/">${esc(doc.title)}</a>
-<a class="topbar-home" href="/">Front page</a>
+<a class="topbar-book" href="/">${esc(site.title)}</a>
 ${THEME_BUTTON}
 </header>
 <main id="main" class="main">
