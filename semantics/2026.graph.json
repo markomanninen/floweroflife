@@ -270,9 +270,9 @@
    "type": "lahde",
    "section": "museums",
    "laji": "A",
-   "title": "Neljä museota on päivittänyt viiden kirjan esineen tiedot, ja taulukko vertaa kirjaa museon luetteloon",
+   "title": "Viisi laitosta on päivittänyt kymmenen kirjan esineen tiedot, taulukko rinnastaa kirjan ja luettelon tiedot, ja kirjojen varsinaiset virheet ovat errata-sivulla",
    "units": [
-    "museums.p1.s1-s3"
+    "museums.p1.s1-s4"
    ],
    "edellyttaa": [
     "d-kirjat"
@@ -283,14 +283,19 @@
    "type": "lahde",
    "section": "museums",
    "laji": "A",
-   "title": "Viiden esineen ajoitus tai paikka kirjassa ja museon tiedoissa 2026",
+   "title": "Kymmenen esineen ajoitus tai paikka kirjassa ja laitoksen tiedoissa joulukuussa 2026",
    "units": [
     "museums.p2",
     "museums.p3",
     "museums.p4",
     "museums.p5",
     "museums.p6",
-    "museums.p7"
+    "museums.p7",
+    "museums.p8",
+    "museums.p9",
+    "museums.p10",
+    "museums.p11",
+    "museums.p12"
    ],
    "edellyttaa": [
     "a-museot"
@@ -303,7 +308,7 @@
    "laji": "T",
    "title": "Suurimmat muutokset ovat LACMA:n foinikialainen malja ja Louvren kynnys",
    "units": [
-    "museums.p1.s4"
+    "museums.p1.s5"
    ],
    "johto": [
     "a-taulukko"
@@ -317,7 +322,7 @@
    "laji": "A",
    "title": "British Museum kuvaa Niniven kynnyksen harpilla piirretyiksi lomittaisiksi ympyröiksi, jotka näyttävät kuusiterälehtisiltä kukilta",
    "units": [
-    "museums.p8.s1"
+    "museums.p13.s1"
    ],
    "edellyttaa": [
     "a-taulukko"
@@ -330,12 +335,56 @@
    "laji": "T",
    "title": "Lomittaiset ympyrät, joissa kussakin on kuusi terälehteä, vastaavat kuuden suunnan hilaa, koska ympyrät jakavat terälehtensä hilana ja ruusuke on yksittäinen ympyrä",
    "units": [
-    "museums.p8.s2"
+    "museums.p13.s2"
    ],
    "johto": [
     "a-bm-kuvaus",
     "d-kuusihila",
     "d-ruusuke"
+   ]
+  },
+  {
+   "id": "a-viite-robson",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "Robsonin apsamikku-tutkimus on luku (s. 211–226) Rossin toimittamassa teoksessa, Eisenbrauns 2008, ei vuodelta 2007",
+   "units": [
+    "museums.p14",
+    "museums.p15"
+   ]
+  },
+  {
+   "id": "a-viite-leonardo",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "Toisen kirjan Leonardo-viitteen vuosi 1637 on Codex Atlanticuksen lahjoitusvuosi Ambrosianalle, ja Leonardo kuoli 1519",
+   "units": [
+    "museums.p16"
+   ]
+  },
+  {
+   "id": "a-viite-moskeija",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "A",
+   "title": "Toinen kirja ajoittaa Sinisen moskeijan ikkunaristikoiden koristeen rakennuksen mukaan vuoteen 1616",
+   "units": [
+    "museums.p17.s1"
+   ]
+  },
+  {
+   "id": "t-moskeija-auki",
+   "type": "lahde",
+   "section": "museums",
+   "laji": "T",
+   "title": "Gökler pitää rautaristikoita luultavasti 1700–1800-luvun lisäyksinä, joten vuosi 1616 ajoittaa moskeijan ja koristeen ajoitus jää auki",
+   "units": [
+    "museums.p17.s2"
+   ],
+   "johto": [
+    "a-viite-moskeija"
    ]
   },
   {

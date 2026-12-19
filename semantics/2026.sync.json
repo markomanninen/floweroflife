@@ -66,26 +66,49 @@
   "oldest.p4.s4:92a6da9a96fc"
  ],
  "a-museot": [
-  "museums.p1.s1:890dea0900b0",
-  "museums.p1.s2:17635f3e67a3",
-  "museums.p1.s3:add3362e4766"
+  "museums.p1.s1:7c8ea83ebed2",
+  "museums.p1.s2:4730c24e4070",
+  "museums.p1.s3:7dff637ae481",
+  "museums.p1.s4:1dbd93880155"
  ],
  "a-taulukko": [
   "museums.p2.s1:85bef1aaefbe",
   "museums.p3.s1:0ccb3170405a",
   "museums.p4.s1:ca11f04c69a6",
   "museums.p5.s1:c2dd249d5879",
-  "museums.p6.s1:2311422c453e",
-  "museums.p7.s1:61a2ab3bba48"
+  "museums.p6.s1:e7048b358427",
+  "museums.p7.s1:bdcc7d3b7de5",
+  "museums.p8.s1:ae00cc44e237",
+  "museums.p9.s1:2311422c453e",
+  "museums.p10.s1:61a2ab3bba48",
+  "museums.p11.s1:919aeda9caed",
+  "museums.p12.s1:5f42f03fcdfc"
  ],
  "t-suurimmat-muutokset": [
-  "museums.p1.s4:e3972d90e922"
+  "museums.p1.s5:e3972d90e922"
  ],
  "a-bm-kuvaus": [
-  "museums.p8.s1:9b8e9a72f4e3"
+  "museums.p13.s1:9b8e9a72f4e3"
  ],
  "t-bm-kuusihila": [
-  "museums.p8.s2:2acb60fe66af"
+  "museums.p13.s2:2acb60fe66af"
+ ],
+ "a-viite-robson": [
+  "museums.p14.s1:27cb884ce769",
+  "museums.p15.s1:6e4818537dd5",
+  "museums.p15.s2:e4c3368d8a7b",
+  "museums.p15.s3:abf1dec9bb32"
+ ],
+ "a-viite-leonardo": [
+  "museums.p16.s1:ddb33ef485dc",
+  "museums.p16.s2:cb9774415557",
+  "museums.p16.s3:797d71f6f16c"
+ ],
+ "a-viite-moskeija": [
+  "museums.p17.s1:6408422d38a7"
+ ],
+ "t-moskeija-auki": [
+  "museums.p17.s2:1f2fb86034fb"
  ],
  "o-museohaku": [
   "searched.p1.s1:92a3c9f4c151",

@@ -300,23 +300,29 @@
       {
        "id": "museums.p1.s1",
        "line": 23,
-       "hash": "890dea0900b0",
-       "text": "Four museums have revised or republished the records of five objects in the first book."
+       "hash": "7c8ea83ebed2",
+       "text": "Five institutions have revised or republished the records of ten objects in the first book."
       },
       {
        "id": "museums.p1.s2",
        "line": 23,
-       "hash": "17635f3e67a3",
-       "text": "The four are the Metropolitan Museum of Art, the Los Angeles County Museum of Art (LACMA), the Louvre and the British Museum."
+       "hash": "4730c24e4070",
+       "text": "The five are the Metropolitan Museum of Art, the Los Angeles County Museum of Art (LACMA), the Louvre, the British Museum and the Biblioteca Ambrosiana in Milan."
       },
       {
        "id": "museums.p1.s3",
        "line": 23,
-       "hash": "add3362e4766",
-       "text": "The table sets the date or place that the book gives, or the lack of one, beside what each museum's own catalogue said in December 2026."
+       "hash": "7dff637ae481",
+       "text": "The table sets the date or place that the book gives, or the lack of one, beside what each institution's own catalogue said in December 2026."
       },
       {
        "id": "museums.p1.s4",
+       "line": 23,
+       "hash": "1dbd93880155",
+       "text": "Statements in the books that are wrong, and not only less exact than a newer record, are listed on the page Errata to the two books."
+      },
+      {
+       "id": "museums.p1.s5",
        "line": 23,
        "hash": "e3972d90e922",
        "text": "The largest changes are the Phoenician bowl, which the museum now places up to a century and a half later than the book, and the Louvre door sill, whose record gives no date."
@@ -383,8 +389,8 @@
       {
        "id": "museums.p6.s1",
        "line": 30,
-       "hash": "2311422c453e",
-       "text": "Stone door sill, Louvre AO 19915 — palace of King Ashurbanipal, northern Iraq, 645 BC — Kouyunjik, which is Nineveh, North Palace, entrance of room I, with no date and no king named"
+       "hash": "e7048b358427",
+       "text": "Silver goblet, Louvre AO 27985 — Marlik, 1400 to 1100 BC, no inventory number — second half of the 2nd millennium BC, assigned to Marlik by its style, bought in 1983"
       }
      ]
     },
@@ -396,27 +402,174 @@
       {
        "id": "museums.p7.s1",
        "line": 31,
+       "hash": "bdcc7d3b7de5",
+       "text": "Golden goblet, Louvre AO 20281 — Marlik, 1400 to 1100 BC, gold, no inventory number — second half of the 2nd millennium BC, electrum, assigned to Marlik by its style, bought in 1956"
+      }
+     ]
+    },
+    {
+     "id": "museums.p8",
+     "kind": "row",
+     "line": 32,
+     "sentences": [
+      {
+       "id": "museums.p8.s1",
+       "line": 32,
+       "hash": "ae00cc44e237",
+       "text": "Idalion cup, Louvre AO 20135 — 800 to 700 BC, no inventory number — about 750 to 600 BCE"
+      }
+     ]
+    },
+    {
+     "id": "museums.p9",
+     "kind": "row",
+     "line": 33,
+     "sentences": [
+      {
+       "id": "museums.p9.s1",
+       "line": 33,
+       "hash": "2311422c453e",
+       "text": "Stone door sill, Louvre AO 19915 — palace of King Ashurbanipal, northern Iraq, 645 BC — Kouyunjik, which is Nineveh, North Palace, entrance of room I, with no date and no king named"
+      }
+     ]
+    },
+    {
+     "id": "museums.p10",
+     "kind": "row",
+     "line": 34,
+     "sentences": [
+      {
+       "id": "museums.p10.s1",
+       "line": 34,
        "hash": "61a2ab3bba48",
        "text": "Stone door sill, British Museum 118913 — no date given, listed beside the Louvre sill as a related object — 645 to 640 BC, reign of Ashurbanipal"
       }
      ]
     },
     {
-     "id": "museums.p8",
-     "kind": "text",
-     "line": 33,
+     "id": "museums.p11",
+     "kind": "row",
+     "line": 35,
      "sentences": [
       {
-       "id": "museums.p8.s1",
-       "line": 33,
+       "id": "museums.p11.s1",
+       "line": 35,
+       "hash": "919aeda9caed",
+       "text": "Stone door sill, British Museum 118910 — no date given, listed beside the Louvre sill as a related object — 645 to 635 BC, North Palace, room I"
+      }
+     ]
+    },
+    {
+     "id": "museums.p12",
+     "kind": "row",
+     "line": 36,
+     "sentences": [
+      {
+       "id": "museums.p12.s1",
+       "line": 36,
+       "hash": "5f42f03fcdfc",
+       "text": "Codex Atlanticus, folio 307 verso, Biblioteca Ambrosiana — 1500 AD — about 1517"
+      }
+     ]
+    },
+    {
+     "id": "museums.p13",
+     "kind": "text",
+     "line": 38,
+     "sentences": [
+      {
+       "id": "museums.p13.s1",
+       "line": 38,
        "hash": "9b8e9a72f4e3",
        "text": "The British Museum describes the decoration of its door sill from Nineveh, made between 645 and 640 BC, as \"interlocking circles, drawn with a compass, giving the effect of flowers with six petals\"."
       },
       {
-       "id": "museums.p8.s2",
-       "line": 33,
+       "id": "museums.p13.s2",
+       "line": 38,
        "hash": "2acb60fe66af",
        "text": "Interlocking circles that give six petals each match the six-fold lattice defined at the top of this page, because several circles share their petals in a grid, while a rosette is a single circle."
+      }
+     ]
+    },
+    {
+     "id": "museums.p14",
+     "kind": "text",
+     "line": 40,
+     "sentences": [
+      {
+       "id": "museums.p14.s1",
+       "line": 40,
+       "hash": "27cb884ce769",
+       "text": "Three references in the books can now be given more exactly."
+      }
+     ]
+    },
+    {
+     "id": "museums.p15",
+     "kind": "item",
+     "line": 42,
+     "sentences": [
+      {
+       "id": "museums.p15.s1",
+       "line": 42,
+       "hash": "6e4818537dd5",
+       "text": "The first book cites Eleanor Robson's study of the apsamikku with the year 2007 and a shortened title (Cownose)."
+      },
+      {
+       "id": "museums.p15.s2",
+       "line": 42,
+       "hash": "e4c3368d8a7b",
+       "text": "The study is a chapter, \"The Long Career of a Favorite Figure."
+      },
+      {
+       "id": "museums.p15.s3",
+       "line": 42,
+       "hash": "abf1dec9bb32",
+       "text": "The apsamikku in Neo-Babylonian Mathematics\", on pages 211 to 226 of the volume From the Banks of the Euphrates, which Micah Ross edited and Eisenbrauns published in 2008."
+      }
+     ]
+    },
+    {
+     "id": "museums.p16",
+     "kind": "item",
+     "line": 43,
+     "sentences": [
+      {
+       "id": "museums.p16.s1",
+       "line": 43,
+       "hash": "ddb33ef485dc",
+       "text": "The second book cites Leonardo da Vinci's studies on lunes in the Codex Atlanticus with the year 1637 (Previous work)."
+      },
+      {
+       "id": "museums.p16.s2",
+       "line": 43,
+       "hash": "cb9774415557",
+       "text": "In that year Galeazzo Arconati gave the manuscript to the Biblioteca Ambrosiana, where it has been kept since."
+      },
+      {
+       "id": "museums.p16.s3",
+       "line": 43,
+       "hash": "797d71f6f16c",
+       "text": "Leonardo died in 1519."
+      }
+     ]
+    },
+    {
+     "id": "museums.p17",
+     "kind": "item",
+     "line": 44,
+     "sentences": [
+      {
+       "id": "museums.p17.s1",
+       "line": 44,
+       "hash": "6408422d38a7",
+       "text": "The second book dates the ornament of the window grilles of the Blue Mosque in Istanbul by the building, to 1616."
+      },
+      {
+       "id": "museums.p17.s2",
+       "line": 44,
+       "hash": "1f2fb86034fb",
+       "text": "Gökler, whose study is listed below among the works that use the books, holds that the iron grilles were probably added in the 18th or 19th century, so the year 1616 dates the mosque and leaves the date of the ornament open."
       }
      ]
     }
@@ -426,28 +579,28 @@
    "id": "searched",
    "title": "Museum collections searched for further objects",
    "level": "h2",
-   "line": 35,
+   "line": 46,
    "paragraphs": [
     {
      "id": "searched.p1",
      "kind": "text",
-     "line": 37,
+     "line": 48,
      "sentences": [
       {
        "id": "searched.p1.s1",
-       "line": 37,
+       "line": 48,
        "hash": "92a3c9f4c151",
        "text": "The review searched the online catalogues of thirteen museums for objects that the books do not contain."
       },
       {
        "id": "searched.p1.s2",
-       "line": 37,
+       "line": 48,
        "hash": "cf1f73b2dc66",
        "text": "It searched by the words that curators use for the patterns, such as intersecting, interlocking and overlapping circles, and by the kinds of objects that carry them, such as cosmetic boxes, door sills, mosaics and textiles."
       },
       {
        "id": "searched.p1.s3",
-       "line": 37,
+       "line": 48,
        "hash": "444d2f0dcd40",
        "text": "The thirteen are the Cleveland Museum of Art, the Museum of Fine Arts in Boston, the Petrie Museum in London, the Ashmolean Museum in Oxford, the Walters Art Museum in Baltimore, the Getty Museum, the museum of the Institute for the Study of Ancient Cultures in Chicago, the Museo Egizio in Turin, the Israel Museum, National Museums Scotland, the Brooklyn Museum, the Rijksmuseum van Oudheden in Leiden and the Royal Ontario Museum in Toronto."
       }
@@ -456,29 +609,29 @@
     {
      "id": "searched.p2",
      "kind": "item",
-     "line": 39,
+     "line": 50,
      "sentences": [
       {
        "id": "searched.p2.s1",
-       "line": 39,
+       "line": 50,
        "hash": "2778493c49bf",
        "text": "A painted sherd in the Petrie Museum."
       },
       {
        "id": "searched.p2.s2",
-       "line": 39,
+       "line": 50,
        "hash": "02447c0fd312",
        "text": "The sherd UC19502 carries a painted rectangle in which black circles cut each other into pointed petals around red squares with curved-in sides, which is the four-fold lattice (Petrie Museum UC19502)."
       },
       {
        "id": "searched.p2.s3",
-       "line": 39,
+       "line": 50,
        "hash": "6ff3b411f2f6",
        "text": "The photograph in the museum's record was viewed for this page."
       },
       {
        "id": "searched.p2.s4",
-       "line": 39,
+       "line": 50,
        "hash": "c3cc76d10b57",
        "text": "The record gives no date and no findspot, and it names the place where Flinders Petrie published the sherd, Ancient Egypt and the East, 1935, plate V, 6."
       }
@@ -487,23 +640,23 @@
     {
      "id": "searched.p3",
      "kind": "item",
-     "line": 40,
+     "line": 51,
      "sentences": [
       {
        "id": "searched.p3.s1",
-       "line": 40,
+       "line": 51,
        "hash": "c1078a9fb5af",
        "text": "A glass bowl in the Petrie Museum."
       },
       {
        "id": "searched.p3.s2",
-       "line": 40,
+       "line": 51,
        "hash": "0428eab4d688",
        "text": "The record of the fragment UC22191 says that the bowl was \"pressed in a mould of intersecting circles\" and gives no date (Petrie Museum UC22191)."
       },
       {
        "id": "searched.p3.s3",
-       "line": 40,
+       "line": 51,
        "hash": "57383eccb758",
        "text": "Its photograph is too small to show which of the two lattices the mould had."
       }
@@ -512,23 +665,23 @@
     {
      "id": "searched.p4",
      "kind": "item",
-     "line": 41,
+     "line": 52,
      "sentences": [
       {
        "id": "searched.p4.s1",
-       "line": 41,
+       "line": 52,
        "hash": "e6146f154628",
        "text": "A Roman mosaic in the Getty Museum."
       },
       {
        "id": "searched.p4.s2",
-       "line": 41,
+       "line": 52,
        "hash": "d79bc47db344",
        "text": "Two panels of a floor from Sainte-Colombe near Vienne in France, dated AD 150 to 200, are described as \"a field of intersecting circles and small crosses\" (Getty 62.AH.2.1)."
       },
       {
        "id": "searched.p4.s3",
-       "line": 41,
+       "line": 52,
        "hash": "466fa3484f5a",
        "text": "The record shows no photograph, so the lattice is known here from the description alone."
       }
@@ -537,23 +690,23 @@
     {
      "id": "searched.p5",
      "kind": "item",
-     "line": 42,
+     "line": 53,
      "sentences": [
       {
        "id": "searched.p5.s1",
-       "line": 42,
+       "line": 53,
        "hash": "0368cebc9c86",
        "text": "Later textiles and sword guards in the Ashmolean."
       },
       {
        "id": "searched.p5.s2",
-       "line": 42,
+       "line": 53,
        "hash": "436582dc19e7",
        "text": "The catalogue describes about ten textile fragments from Egypt of the 10th to 15th centuries with interlocking or linked circles, and about thirteen Japanese sword guards of the 17th to 19th centuries with the shippō pattern."
       },
       {
        "id": "searched.p5.s3",
-       "line": 42,
+       "line": 53,
        "hash": "f6df884dd7a0",
        "text": "These records were read without their photographs."
       }
@@ -562,41 +715,41 @@
     {
      "id": "searched.p6",
      "kind": "text",
-     "line": 44,
+     "line": 55,
      "sentences": [
       {
        "id": "searched.p6.s1",
-       "line": 44,
+       "line": 55,
        "hash": "5d72bd44e8c5",
        "text": "None of the thirteen catalogues yielded a six-fold lattice that the books lack."
       },
       {
        "id": "searched.p6.s2",
-       "line": 44,
+       "line": 55,
        "hash": "ff75edaf0242",
        "text": "A catalogue search reads the curators' descriptions, and many records of ancient objects describe no ornament, so an object can carry a lattice and stay unfound."
       },
       {
        "id": "searched.p6.s3",
-       "line": 44,
+       "line": 55,
        "hash": "aefe42d1a816",
        "text": "The catalogues of Leiden and Toronto name few ornaments."
       },
       {
        "id": "searched.p6.s4",
-       "line": 44,
+       "line": 55,
        "hash": "289fc015818c",
        "text": "Leiden tags ring-and-dot ornament as a circle pattern, and the eleven photographs opened there and the six opened in Toronto show neither lattice."
       },
       {
        "id": "searched.p6.s5",
-       "line": 44,
+       "line": 55,
        "hash": "724c70bc8e64",
        "text": "Three further museums could not be searched in December 2026."
       },
       {
        "id": "searched.p6.s6",
-       "line": 44,
+       "line": 55,
        "hash": "32238a244bab",
        "text": "The website of the Fitzwilliam Museum in Cambridge was offline for maintenance, the catalogue search of the Staatliche Museen in Berlin answered with a server time-out, and the catalogue of the Penn Museum in Philadelphia refused access."
       }
@@ -608,16 +761,16 @@
    "id": "fourfold",
    "title": "New literature on the four-fold lattice",
    "level": "h2",
-   "line": 46,
+   "line": 57,
    "paragraphs": [
     {
      "id": "fourfold.p1",
      "kind": "text",
-     "line": 48,
+     "line": 59,
      "sentences": [
       {
        "id": "fourfold.p1.s1",
-       "line": 48,
+       "line": 59,
        "hash": "062740d95fac",
        "text": "Most of the new scholarly writing concerns the four-fold lattice, the Cownose of the first book."
       }
@@ -626,89 +779,89 @@
     {
      "id": "fourfold.p2",
      "kind": "item",
-     "line": 50,
+     "line": 61,
      "sentences": [
       {
        "id": "fourfold.p2.s1",
-       "line": 50,
+       "line": 61,
        "hash": "704564e1cf7c",
        "text": "The Babylonian name."
       },
       {
        "id": "fourfold.p2.s2",
-       "line": 50,
+       "line": 61,
        "hash": "523a2d51fe33",
        "text": "Nasser Heydari and Kazuo Muroi explain a mathematical tablet from Susa that names the concave square of the four-fold lattice apusamikkum, a fuller form of the word apsamikku, and gives a constant for computing its area."
       },
       {
        "id": "fourfold.p2.s3",
-       "line": 50,
+       "line": 61,
        "hash": "ab7cc5737507",
        "text": "They derive the word from the Sumerian ab-za-mi, \"the hole of a lyre\"."
       },
       {
        "id": "fourfold.p2.s4",
-       "line": 50,
+       "line": 61,
        "hash": "2a0f6c53eeda",
        "text": "The first book reports from an earlier study that the sound hole of a lyre or a harp was called by the same word, and the derivation agrees with that report."
       },
       {
        "id": "fourfold.p2.s5",
-       "line": 50,
+       "line": 61,
        "hash": "b09794116e35",
        "text": "The tablet also gives constants for two lens shapes, each the overlap of two equal circles."
       },
       {
        "id": "fourfold.p2.s6",
-       "line": 50,
+       "line": 61,
        "hash": "74fe6bdc1f8e",
        "text": "In the barley-field each circle cuts a quarter off the circumference of the other."
       },
       {
        "id": "fourfold.p2.s7",
-       "line": 50,
+       "line": 61,
        "hash": "fda5ba920a55",
        "text": "In the four-fold lattice the four neighbours of a circle share its whole circumference between them, so each neighbour cuts off a quarter, and the barley-field is the petal of the four-fold lattice."
       },
       {
        "id": "fourfold.p2.s8",
-       "line": 50,
+       "line": 61,
        "hash": "f0b3d849e112",
        "text": "In the ox-eye each circle cuts off a third."
       },
       {
        "id": "fourfold.p2.s9",
-       "line": 50,
+       "line": 61,
        "hash": "a0023af4b935",
        "text": "Two circles that pass through each other's centres cut each other in this way, because their two centres form an equilateral triangle with each crossing point, and the arc between the crossing points therefore spans 120 degrees."
       },
       {
        "id": "fourfold.p2.s10",
-       "line": 50,
+       "line": 61,
        "hash": "5df107ae4b69",
        "text": "Neighbouring circles of the six-fold lattice pass through each other's centres, so the ox-eye is the overlap of two of them."
       },
       {
        "id": "fourfold.p2.s11",
-       "line": 50,
+       "line": 61,
        "hash": "e4cce3b1f15d",
        "text": "The two authors explain the name by the shape of the eye of an ox."
       },
       {
        "id": "fourfold.p2.s12",
-       "line": 50,
+       "line": 61,
        "hash": "1bedbcde70d6",
        "text": "Later traditions know the ox-eye as the vesica piscis or the mandorla, and Finnish calls it kalan rakko, so the Susa tablet gives the figure behind those names a Babylonian name and a computed area."
       },
       {
        "id": "fourfold.p2.s13",
-       "line": 50,
+       "line": 61,
        "hash": "28caef442649",
        "text": "The paper states no date for the tablet."
       },
       {
        "id": "fourfold.p2.s14",
-       "line": 50,
+       "line": 61,
        "hash": "4c7df1fe30cd",
        "text": "The same paper lists Elamite painted vases in the Louvre, dated about 4000 to 3500 BC, on which circles touch each other in groups of three and five (arXiv 2212.12423, 2022)."
       }
@@ -717,47 +870,47 @@
     {
      "id": "fourfold.p3",
      "kind": "item",
-     "line": 51,
+     "line": 62,
      "sentences": [
       {
        "id": "fourfold.p3.s1",
-       "line": 51,
+       "line": 62,
        "hash": "92ba217a80b1",
        "text": "The Indus Valley."
       },
       {
        "id": "fourfold.p3.s2",
-       "line": 51,
+       "line": 62,
        "hash": "067bc334bcb5",
        "text": "The second book already cites the study by Sinha, Yadav and Vahia as evidence that the potters of the Indus civilization used an instrument to draw circles (Creative Power, the chapter on line and plane)."
       },
       {
        "id": "fourfold.p3.s3",
-       "line": 51,
+       "line": 62,
        "hash": "0d9ba97fbfb9",
        "text": "One detail of that study bears on the four-fold lattice and is added here."
       },
       {
        "id": "fourfold.p3.s4",
-       "line": 51,
+       "line": 62,
        "hash": "919ed0fd04a8",
        "text": "The three authors describe the \"intersecting circle\" pattern of Indus pottery as two layers of circles shifted against each other by half a step in both directions, which is the construction from two shifted layers described at the top of this page."
       },
       {
        "id": "fourfold.p3.s5",
-       "line": 51,
+       "line": 62,
        "hash": "6af21eb04967",
        "text": "Their pattern is the four-fold lattice, a different pattern from the six-fold ornament in Quivron's drawing."
       },
       {
        "id": "fourfold.p3.s6",
-       "line": 51,
+       "line": 62,
        "hash": "0a6392092207",
        "text": "They write that a circle is easy to draw on soft clay with a rope and a stick, that the pattern is easy to make by pressing a round object into wet clay, and that there is evidence for compass-like devices in the Indus civilization."
       },
       {
        "id": "fourfold.p3.s7",
-       "line": 51,
+       "line": 62,
        "hash": "16cfd9796caf",
        "text": "What they call a matter of conjecture is whether the intersecting circles had an astral meaning (arXiv 1112.6232, 2011)."
       }
@@ -766,53 +919,53 @@
     {
      "id": "fourfold.p4",
      "kind": "item",
-     "line": 52,
+     "line": 63,
      "sentences": [
       {
        "id": "fourfold.p4.s1",
-       "line": 52,
+       "line": 63,
        "hash": "8a0eb176388e",
        "text": "Egypt."
       },
       {
        "id": "fourfold.p4.s2",
-       "line": 52,
+       "line": 63,
        "hash": "fd17884a894d",
        "text": "Amelia Sparavigna and Mauro Baldi describe a wooden panel from the tomb of Kha, an architect who worked about 1400 to 1350 BC."
       },
       {
        "id": "fourfold.p4.s3",
-       "line": 52,
+       "line": 63,
        "hash": "c3ae22fddd62",
        "text": "The panel is kept in the Museo Egizio in Turin."
       },
       {
        "id": "fourfold.p4.s4",
-       "line": 52,
+       "line": 63,
        "hash": "3cea89ff20d8",
        "text": "Figure 4 of their paper is a photograph of the panel."
       },
       {
        "id": "fourfold.p4.s5",
-       "line": 52,
+       "line": 63,
        "hash": "e73da20dcd66",
        "text": "The photograph shows black circles of equal size, each cut into four petals by its neighbours, so the panel carries the four-fold lattice."
       },
       {
        "id": "fourfold.p4.s6",
-       "line": 52,
+       "line": 63,
        "hash": "17cff7f00cf8",
        "text": "The caption of the figure says that red lines mark the grid on which the centres of the circles sit."
       },
       {
        "id": "fourfold.p4.s7",
-       "line": 52,
+       "line": 63,
        "hash": "a90055bf426f",
        "text": "The two authors conclude from the arcs and the guide lines on the panel that its maker used a compass and a straightedge, and they take the panel for a preparatory drawing that was meant to be painted over (arXiv 1603.08536, 2016)."
       },
       {
        "id": "fourfold.p4.s8",
-       "line": 52,
+       "line": 63,
        "hash": "2230347c5e68",
        "text": "Their paper is a preprint that has not passed peer review."
       }
@@ -821,95 +974,95 @@
     {
      "id": "fourfold.p5",
      "kind": "item",
-     "line": 53,
+     "line": 64,
      "sentences": [
       {
        "id": "fourfold.p5.s1",
-       "line": 53,
+       "line": 64,
        "hash": "4be184f1b26f",
        "text": "China."
       },
       {
        "id": "fourfold.p5.s2",
-       "line": 53,
+       "line": 64,
        "hash": "2af08fb5824e",
        "text": "Xie Mingliang traces the four-petal chain pattern on dated objects of China's Tang dynasty (618 to 907), among them a gold cup from the Batu Hitam shipwreck and the finds sealed in the Famen Temple in 874."
       },
       {
        "id": "fourfold.p5.s3",
-       "line": 53,
+       "line": 64,
        "hash": "926d4c85c7bc",
        "text": "The Batu Hitam wreck is of the 9th century, and its cargo includes a bowl inscribed with the year 826."
       },
       {
        "id": "fourfold.p5.s4",
-       "line": 53,
+       "line": 64,
        "hash": "3a32d8858cb4",
        "text": "He argues that the pattern probably reached China from the west along the Silk Road (National Palace Museum Research Quarterly 36, no. 4)."
       },
       {
        "id": "fourfold.p5.s5",
-       "line": 53,
+       "line": 64,
        "hash": "5bb54eaa47a4",
        "text": "The four-petal chain is the four-fold lattice, and in Japan it is known as shippō."
       },
       {
        "id": "fourfold.p5.s6",
-       "line": 53,
+       "line": 64,
        "hash": "b630023563bc",
        "text": "The same article reproduces the patterns that the Yingzao Fashi, the building manual that Li Jie compiled for the Song court and printed in 1103, prescribes for lattice windows."
       },
       {
        "id": "fourfold.p5.s7",
-       "line": 53,
+       "line": 64,
        "hash": "02769348b9ea",
        "text": "Xie's figure 20 is the four-fold lattice under the name tiaobai qiuwen geyan (挑白毬文格眼)."
       },
       {
        "id": "fourfold.p5.s8",
-       "line": 53,
+       "line": 64,
        "hash": "0d9a07e8d963",
        "text": "His figure 22 shows two six-fold designs from volume 32 of the manual, culiu tianhua qiuwen (簇六填華毬文) and culiu chong qiuwen (簇六重毬文)."
       },
       {
        "id": "fourfold.p5.s9",
-       "line": 53,
+       "line": 64,
        "hash": "e87944a40d7e",
        "text": "The plate itself was checked for this page in a scan of the Siku Quanshu copy of the manual, a court manuscript of the late 18th century (volume 32, image 100)."
       },
       {
        "id": "fourfold.p5.s10",
-       "line": 53,
+       "line": 64,
        "hash": "65c9a709a781",
        "text": "In culiu chong qiuwen every circle holds six petals that it shares with its six neighbours, which is the six-fold lattice defined at the top of this page."
       },
       {
        "id": "fourfold.p5.s11",
-       "line": 53,
+       "line": 64,
        "hash": "e025108b9d74",
        "text": "In culiu tianhua qiuwen the circles stand further apart, so each neighbour cuts only a narrow lens from a circle, and a small flower fills the middle of the circle."
       },
       {
        "id": "fourfold.p5.s12",
-       "line": 53,
+       "line": 64,
        "hash": "31714705c477",
        "text": "The same volume draws the six-fold lattice once more, inside a hexagon on a ceiling panel named culiu qiuwen (簇六毬文, image 94)."
       },
       {
        "id": "fourfold.p5.s13",
-       "line": 53,
+       "line": 64,
        "hash": "c917eee76083",
        "text": "The books do not mention the manual, so it is a new Chinese source for both lattices."
       },
       {
        "id": "fourfold.p5.s14",
-       "line": 53,
+       "line": 64,
        "hash": "58beaaa05e10",
        "text": "Its text dates from 1103, and its drawings are known from later copies such as this manuscript."
       },
       {
        "id": "fourfold.p5.s15",
-       "line": 53,
+       "line": 64,
        "hash": "9fd4fda2e837",
        "text": "Xie also discusses the door sill from room I of the North Palace at Kouyunjik, which he dates to about 668 to 631 BC, and he reports Julian Reade's view that the Assyrian carvers copied a Phoenician textile whose design came from Egypt."
       }
@@ -918,65 +1071,65 @@
     {
      "id": "fourfold.p6",
      "kind": "item",
-     "line": 54,
+     "line": 65,
      "sentences": [
       {
        "id": "fourfold.p6.s1",
-       "line": 54,
+       "line": 65,
        "hash": "084c12022483",
        "text": "Java."
       },
       {
        "id": "fourfold.p6.s2",
-       "line": 54,
+       "line": 65,
        "hash": "7a9c631d43a7",
        "text": "Kawung is the Javanese name of the four-fold lattice, a classic pattern of batik cloth, and neither book mentions it."
       },
       {
        "id": "fourfold.p6.s3",
-       "line": 54,
+       "line": 65,
        "hash": "14a312b47595",
        "text": "Siti Maziyah follows kawung along the trade routes between India, China and Java."
       },
       {
        "id": "fourfold.p6.s4",
-       "line": 54,
+       "line": 65,
        "hash": "9aab6f3ad390",
        "text": "She reports it carved in stone at Preah Khan, a temple at Angkor in Cambodia, in the 12th century, where Gillian Green calls it the \"cash\" motif after the round Chinese coin."
       },
       {
        "id": "fourfold.p6.s5",
-       "line": 54,
+       "line": 65,
        "hash": "5f35dc14057a",
        "text": "She also reports it printed on cotton cloth from Gujarat in western India that was found in Egypt and that Ruth Barnes dates between 1260 and 1330 (Maziyah, 2019)."
       },
       {
        "id": "fourfold.p6.s6",
-       "line": 54,
+       "line": 65,
        "hash": "408e4bcdd477",
        "text": "On Java kawung covers the cloth wrapped around the hips of a stone statue of Ganesha, the elephant-headed Hindu god, from Bara near Blitar in East Java."
       },
       {
        "id": "fourfold.p6.s7",
-       "line": 54,
+       "line": 65,
        "hash": "5845c2b62722",
        "text": "The inscription on the base of the statue gives its year, which is read as 1239 and by other scholars as 1259."
       },
       {
        "id": "fourfold.p6.s8",
-       "line": 54,
+       "line": 65,
        "hash": "1e079b52cc40",
        "text": "Lesley Pullen calls the Ganesha of Bara the earliest representation of kawung in Java (Patterned Splendour, 2021)."
       },
       {
        "id": "fourfold.p6.s9",
-       "line": 54,
+       "line": 65,
        "hash": "64a041eb0bb3",
        "text": "Maziyah places kawung four centuries earlier, on the 9th-century Ganesha of the Prambanan temples in Central Java."
       },
       {
        "id": "fourfold.p6.s10",
-       "line": 54,
+       "line": 65,
        "hash": "a0c9424a6c30",
        "text": "The one photograph of the Prambanan statue viewed for this page shows no legible pattern on its cloth, so this page counts the Prambanan statue as unconfirmed, and the Ganesha of Bara of 1239 or 1259 is the oldest Javanese example that the page can confirm."
       }
@@ -988,16 +1141,16 @@
    "id": "rosette",
    "title": "New literature on the six-petal rosette",
    "level": "h2",
-   "line": 63,
+   "line": 74,
    "paragraphs": [
     {
      "id": "rosette.p1",
      "kind": "text",
-     "line": 65,
+     "line": 76,
      "sentences": [
       {
        "id": "rosette.p1.s1",
-       "line": 65,
+       "line": 76,
        "hash": "7c9087d0dcbe",
        "text": "Since 2016 several studies have treated the six-petal rosette by itself, a figure that both books mention beside the lattices."
       }
@@ -1006,11 +1159,11 @@
     {
      "id": "rosette.p2",
      "kind": "item",
-     "line": 67,
+     "line": 78,
      "sentences": [
       {
        "id": "rosette.p2.s1",
-       "line": 67,
+       "line": 78,
        "hash": "7022610a4e9c",
        "text": "Ofra Guri-Rimon published four Jewish stone ossuaries of the Hecht Museum in Haifa that carry six-petalled rosettes inside zigzag circles (Journal of Hellenistic Pottery and Material Culture, 2017)."
       }
@@ -1019,17 +1172,17 @@
     {
      "id": "rosette.p3",
      "kind": "item",
-     "line": 68,
+     "line": 79,
      "sentences": [
       {
        "id": "rosette.p3.s1",
-       "line": 68,
+       "line": 79,
        "hash": "db3ea2f1ee72",
        "text": "Lars Marius Garshol devoted an article to the six-petal rosette under the title \"Olav's Rose, Perun's Mark, Taranis's Wheel\" (Peregrinations 7, no. 4, 2021)."
       },
       {
        "id": "rosette.p3.s2",
-       "line": 68,
+       "line": 79,
        "hash": "895e9b13aa0f",
        "text": "The review has read only the summary of this article, so this page reports its subject and leaves its argument aside."
       }
@@ -1038,23 +1191,23 @@
     {
      "id": "rosette.p4",
      "kind": "item",
-     "line": 69,
+     "line": 80,
      "sentences": [
       {
        "id": "rosette.p4.s1",
-       "line": 69,
+       "line": 80,
        "hash": "ae52d9d72376",
        "text": "Protective marks are signs cut into old buildings and gravestones to ward off harm."
       },
       {
        "id": "rosette.p4.s2",
-       "line": 69,
+       "line": 80,
        "hash": "b5d4fa2cb00f",
        "text": "Research on them records the six-petal rosette under the names hexafoil and daisy wheel."
       },
       {
        "id": "rosette.p4.s3",
-       "line": 69,
+       "line": 80,
        "hash": "40f103a37da5",
        "text": "Brian Hoggard and Robyn S. Lacy work in this field, and both list the first book in their references, as the section on works that cite the books shows."
       }
@@ -1066,28 +1219,28 @@
    "id": "regions",
    "title": "Sub-Saharan Africa, the Americas and Oceania",
    "level": "h2",
-   "line": 71,
+   "line": 82,
    "paragraphs": [
     {
      "id": "regions.p1",
      "kind": "text",
-     "line": 73,
+     "line": 84,
      "sentences": [
       {
        "id": "regions.p1.s1",
-       "line": 73,
+       "line": 84,
        "hash": "c309e6ac051d",
        "text": "The books contain no object from sub-Saharan Africa, the Americas before European settlement, or Oceania."
       },
       {
        "id": "regions.p1.s2",
-       "line": 73,
+       "line": 84,
        "hash": "8ad162b84ddf",
        "text": "The review looked for the three patterns in these regions by viewing photographs of the kinds of objects that carry geometric ornament there."
       },
       {
        "id": "regions.p1.s3",
-       "line": 73,
+       "line": 84,
        "hash": "eac9b2d8286c",
        "text": "It found neither lattice in them, and it found the six-petal rosette only where European settlers brought it to North America."
       }
@@ -1096,35 +1249,35 @@
     {
      "id": "regions.p2",
      "kind": "item",
-     "line": 75,
+     "line": 86,
      "sentences": [
       {
        "id": "regions.p2.s1",
-       "line": 75,
+       "line": 86,
        "hash": "55fe7dd53c88",
        "text": "Sub-Saharan Africa."
       },
       {
        "id": "regions.p2.s2",
-       "line": 75,
+       "line": 86,
        "hash": "7afd76d7a244",
        "text": "Twelve photographs of carved doors and plaster niches from Lamu, Kilwa, Zanzibar, Mikindani and Mombasa on the Swahili coast of East Africa show studs, vine scrolls and chain borders."
       },
       {
        "id": "regions.p2.s3",
-       "line": 75,
+       "line": 86,
        "hash": "5108bcc7fc60",
        "text": "Eight pages of Ethiopian and Timbuktu manuscripts show interlaced borders and one astronomical diagram."
       },
       {
        "id": "regions.p2.s4",
-       "line": 75,
+       "line": 86,
        "hash": "aadf72d49206",
        "text": "The Walters Art Museum describes two Ethiopian processional crosses of the 15th century (54.2894 and 54.2942) as made of \"interlocking circles\", and their photographs show bands that loop over and under each other, which is interlace and neither lattice."
       },
       {
        "id": "regions.p2.s5",
-       "line": 75,
+       "line": 86,
        "hash": "9e37f4b2e26d",
        "text": "Paulus Gerdes's African Pythagoras (2011), a survey of African geometric design, contains no lattice of circles and no compass-drawn rosette."
       }
@@ -1133,35 +1286,35 @@
     {
      "id": "regions.p3",
      "kind": "item",
-     "line": 76,
+     "line": 87,
      "sentences": [
       {
        "id": "regions.p3.s1",
-       "line": 76,
+       "line": 87,
        "hash": "466029a6dd46",
        "text": "The Americas."
       },
       {
        "id": "regions.p3.s2",
-       "line": 76,
+       "line": 87,
        "hash": "e76df4432c27",
        "text": "Twenty-two photographs were viewed."
       },
       {
        "id": "regions.p3.s3",
-       "line": 76,
+       "line": 87,
        "hash": "94531c92e8be",
        "text": "They show painted pottery of the Mimbres and Hohokam cultures from the south-west of North America, engraved shell pendants of the Mississippian culture, and woven tunics of the Inca and Wari cultures from the Andes."
       },
       {
        "id": "regions.p3.s4",
-       "line": 76,
+       "line": 87,
        "hash": "8bcfc0ff0b30",
        "text": "The ornament consists of animals, stepped and straight-line figures, spirals and coils."
       },
       {
        "id": "regions.p3.s5",
-       "line": 76,
+       "line": 87,
        "hash": "148f28165749",
        "text": "The six-petal rosette appears after European settlement, for example as three painted rosettes on the front of a Pennsylvania blanket chest of 1800 to 1840 (Winterthur Museum 1959.1960)."
       }
@@ -1170,29 +1323,29 @@
     {
      "id": "regions.p4",
      "kind": "item",
-     "line": 77,
+     "line": 88,
      "sentences": [
       {
        "id": "regions.p4.s1",
-       "line": 77,
+       "line": 88,
        "hash": "5216e713fd61",
        "text": "Oceania."
       },
       {
        "id": "regions.p4.s2",
-       "line": 77,
+       "line": 88,
        "hash": "bce29ded0715",
        "text": "Eleven photographs were viewed."
       },
       {
        "id": "regions.p4.s3",
-       "line": 77,
+       "line": 88,
        "hash": "e8eea12f889b",
        "text": "They show sherds of Lapita pottery, the stamped ware of the first settlers of the western Pacific, from Fiji, barkcloth from Fiji and Samoa, and Maori carving and weaving."
       },
       {
        "id": "regions.p4.s4",
-       "line": 77,
+       "line": 88,
        "hash": "009583a2a8c5",
        "text": "The ornament consists of stamped arcs, zigzags, chevrons, checkerboards and spirals."
       }
@@ -1201,17 +1354,17 @@
     {
      "id": "regions.p5",
      "kind": "text",
-     "line": 79,
+     "line": 90,
      "sentences": [
       {
        "id": "regions.p5.s1",
-       "line": 79,
+       "line": 90,
        "hash": "a5473a467c4e",
        "text": "Each of these samples holds between 8 and 22 photographs, so a pattern that is rare in a region could have escaped it."
       },
       {
        "id": "regions.p5.s2",
-       "line": 79,
+       "line": 90,
        "hash": "a609dacbe727",
        "text": "A dated object from one of these regions that carries one of the three patterns would be new to the books."
       }
@@ -1223,16 +1376,16 @@
    "id": "citing",
    "title": "Works that cite or use the books",
    "level": "h2",
-   "line": 81,
+   "line": 92,
    "paragraphs": [
     {
      "id": "citing.p1",
      "kind": "text",
-     "line": 83,
+     "line": 94,
      "sentences": [
       {
        "id": "citing.p1.s1",
-       "line": 83,
+       "line": 94,
        "hash": "2c219251f82c",
        "text": "Two Turkish studies draw on the books at length, and both were read in full for this page."
       }
@@ -1241,29 +1394,29 @@
     {
      "id": "citing.p2",
      "kind": "item",
-     "line": 85,
+     "line": 96,
      "sentences": [
       {
        "id": "citing.p2.s1",
-       "line": 85,
+       "line": 96,
        "hash": "be651d5a8e97",
        "text": "B."
       },
       {
        "id": "citing.p2.s2",
-       "line": 85,
+       "line": 96,
        "hash": "cce597219ce0",
        "text": "M. Gökler, \"Yaşam Çiçeği ve Osmanlı Cami Mimarisine Yansımaları\" (The Flower of Life and its reflections in Ottoman mosque architecture), Selçuk Üniversitesi Türkiyat Araştırmaları Dergisi 60, 2023."
       },
       {
        "id": "citing.p2.s3",
-       "line": 85,
+       "line": 96,
        "hash": "e94d0537d842",
        "text": "Gökler uses Creative Power of the Flower of Life for the ancient examples and adds his own survey of Ottoman mosques."
       },
       {
        "id": "citing.p2.s4",
-       "line": 85,
+       "line": 96,
        "hash": "bb75909d1427",
        "text": "He reports single six-petal rosettes in mosques built from 1605 onwards, and he assigns some of these rosettes, such as the window grilles of the Sultan Ahmed Mosque, to later repairs."
       }
@@ -1272,29 +1425,29 @@
     {
      "id": "citing.p3",
      "kind": "item",
-     "line": 86,
+     "line": 97,
      "sentences": [
       {
        "id": "citing.p3.s1",
-       "line": 86,
+       "line": 97,
        "hash": "8585b9c5e828",
        "text": "A. Şen, on the Flower of Life and Tree of Life motifs of the gravestones of Kars, Motif Akademi Halkbilimi Dergisi 19, no. 55, 2026. Şen builds the chain of ancient examples from the books and credits several pictures to them."
       },
       {
        "id": "citing.p3.s2",
-       "line": 86,
+       "line": 97,
        "hash": "d14fe1991964",
        "text": "He records the two motifs on 18 gravestones in Kars in north-eastern Turkey, the earliest dated 1823."
       },
       {
        "id": "citing.p3.s3",
-       "line": 86,
+       "line": 97,
        "hash": "2a69c638f4ba",
        "text": "One of them, the headstone of Ahmed Ağa at Cebeci dated 1902, carries many equal interlocking circles inside one large circle, and Şen calls this figure the only full Flower of Life among the stones."
       },
       {
        "id": "citing.p3.s4",
-       "line": 86,
+       "line": 97,
        "hash": "60112339bfa0",
        "text": "The other 17 carry the single rosette or a tree built of rosettes."
       }
@@ -1303,11 +1456,11 @@
     {
      "id": "citing.p4",
      "kind": "text",
-     "line": 88,
+     "line": 99,
      "sentences": [
       {
        "id": "citing.p4.s1",
-       "line": 88,
+       "line": 99,
        "hash": "0b9a83f977cb",
        "text": "The following works list the first book in their references, and the review has seen each reference."
       }
@@ -1316,17 +1469,17 @@
     {
      "id": "citing.p5",
      "kind": "item",
-     "line": 90,
+     "line": 101,
      "sentences": [
       {
        "id": "citing.p5.s1",
-       "line": 90,
+       "line": 101,
        "hash": "78e98dd1d844",
        "text": "Brian Hoggard, Magical House Protection."
       },
       {
        "id": "citing.p5.s2",
-       "line": 90,
+       "line": 101,
        "hash": "935a72594e08",
        "text": "The Archaeology of Counter-Witchcraft (Berghahn, 2019)."
       }
@@ -1335,17 +1488,17 @@
     {
      "id": "citing.p6",
      "kind": "item",
-     "line": 91,
+     "line": 102,
      "sentences": [
       {
        "id": "citing.p6.s1",
-       "line": 91,
+       "line": 102,
        "hash": "45b9b482ff02",
        "text": "Robyn S. Lacy, Daisy Wheel, Hexfoil, Hexafoil, Rosette."
       },
       {
        "id": "citing.p6.s2",
-       "line": 91,
+       "line": 102,
        "hash": "988a8439d1bb",
        "text": "Protective Marks in Gravestone Art (Berghahn, 2024)."
       }
@@ -1354,11 +1507,11 @@
     {
      "id": "citing.p7",
      "kind": "item",
-     "line": 92,
+     "line": 103,
      "sentences": [
       {
        "id": "citing.p7.s1",
-       "line": 92,
+       "line": 103,
        "hash": "0ef4cc6702af",
        "text": "Vatan Özgül wrote a Turkish book of 2022 on the founding period of the Ottoman state, and the book cites the online edition of Artifacts of the Flower of Life."
       }
@@ -1367,11 +1520,11 @@
     {
      "id": "citing.p8",
      "kind": "item",
-     "line": 93,
+     "line": 104,
      "sentences": [
       {
        "id": "citing.p8.s1",
-       "line": 93,
+       "line": 104,
        "hash": "d81ed99d2593",
        "text": "A Vietnamese archaeology volume of 2020, which lists Artifacts of the Flower of Life in its references."
       }
@@ -1380,17 +1533,17 @@
     {
      "id": "citing.p9",
      "kind": "text",
-     "line": 95,
+     "line": 106,
      "sentences": [
       {
        "id": "citing.p9.s1",
-       "line": 95,
+       "line": 106,
        "hash": "f776fc9f45ca",
        "text": "Google Scholar lists two further works as citing the first book."
       },
       {
        "id": "citing.p9.s2",
-       "line": 95,
+       "line": 106,
        "hash": "7d56e9d25a35",
        "text": "The review could not open either of them, so it has not read what they cite the book for."
       }
@@ -1399,11 +1552,11 @@
     {
      "id": "citing.p10",
      "kind": "item",
-     "line": 97,
+     "line": 108,
      "sentences": [
       {
        "id": "citing.p10.s1",
-       "line": 97,
+       "line": 108,
        "hash": "ca79df3b0ab0",
        "text": "Brian Hoggard, \"Supernatural defenses activated through death\", Preternature 11, no. 1, 2022."
       }
@@ -1412,11 +1565,11 @@
     {
      "id": "citing.p11",
      "kind": "item",
-     "line": 98,
+     "line": 109,
      "sentences": [
       {
        "id": "citing.p11.s1",
-       "line": 98,
+       "line": 109,
        "hash": "da98a4ed2315",
        "text": "M. Persengieva, summary of a doctoral dissertation on the symbolism of the floor mosaics in the Early Christian basilicas of the Balkans (2021)."
       }
@@ -1425,11 +1578,11 @@
     {
      "id": "citing.p12",
      "kind": "text",
-     "line": 100,
+     "line": 111,
      "sentences": [
       {
        "id": "citing.p12.s1",
-       "line": 100,
+       "line": 111,
        "hash": "2d869e1ea402",
        "text": "Marko T. Manninen knows of three further uses of the books."
       }
@@ -1438,11 +1591,11 @@
     {
      "id": "citing.p13",
      "kind": "item",
-     "line": 102,
+     "line": 113,
      "sentences": [
       {
        "id": "citing.p13.s1",
-       "line": 102,
+       "line": 113,
        "hash": "6935cba185be",
        "text": "The essayist Furio Morroni refers to the books in his published writing."
       }
@@ -1451,17 +1604,17 @@
     {
      "id": "citing.p14",
      "kind": "item",
-     "line": 103,
+     "line": 114,
      "sentences": [
       {
        "id": "citing.p14.s1",
-       "line": 103,
+       "line": 114,
        "hash": "1293ad73cb0e",
        "text": "Matthew S. DeMeritt refers to the books in The Flower of Life Revealed."
       },
       {
        "id": "citing.p14.s2",
-       "line": 103,
+       "line": 114,
        "hash": "ee52a1f0da34",
        "text": "Ancient Meanings, Modern Dimensions (2025)."
       }
@@ -1470,11 +1623,11 @@
     {
      "id": "citing.p15",
      "kind": "item",
-     "line": 104,
+     "line": 115,
      "sentences": [
       {
        "id": "citing.p15.s1",
-       "line": 104,
+       "line": 115,
        "hash": "aed1f5a550c7",
        "text": "The Resonance Science Foundation has used material from the books in a study item of one of its courses."
       }
@@ -1486,16 +1639,16 @@
    "id": "open",
    "title": "Questions the review left open",
    "level": "h2",
-   "line": 106,
+   "line": 117,
    "paragraphs": [
     {
      "id": "open.p1",
      "kind": "item",
-     "line": 108,
+     "line": 119,
      "sentences": [
       {
        "id": "open.p1.s1",
-       "line": 108,
+       "line": 119,
        "hash": "962c9d19eb53",
        "text": "The inventory number of the Kha panel in the Museo Egizio is still to be found, and the museum's own record would confirm the date that the preprint gives."
       }
@@ -1504,11 +1657,11 @@
     {
      "id": "open.p2",
      "kind": "item",
-     "line": 109,
+     "line": 120,
      "sentences": [
       {
        "id": "open.p2.s1",
-       "line": 109,
+       "line": 120,
        "hash": "a650e3fbb37a",
        "text": "Sparavigna and Baldi wrote a second paper in 2016 on the geometry of Mycenaean gold foils, which the review knows only from its summary."
       }
@@ -1517,11 +1670,11 @@
     {
      "id": "open.p3",
      "kind": "item",
-     "line": 110,
+     "line": 121,
      "sentences": [
       {
        "id": "open.p3.s1",
-       "line": 110,
+       "line": 121,
        "hash": "0c9d74840d86",
        "text": "Two books by Paulus Gerdes on geometry in African crafts and Georges Meurant's Shoowa Design on Kuba textiles could not be read for this page, and they are the likeliest places for an African example."
       }
@@ -1530,11 +1683,11 @@
     {
      "id": "open.p4",
      "kind": "item",
-     "line": 111,
+     "line": 122,
      "sentences": [
       {
        "id": "open.p4.s1",
-       "line": 111,
+       "line": 122,
        "hash": "8aa1a813c94c",
        "text": "Marie Paule Hendrickx-Baudot wrote on intersecting circles as a motif on painted pottery of the ancient Near and Middle East (Orientalia Lovaniensia Periodica 1, 1970, pages 43 to 62), and this article has not been read for this page."
       }
@@ -1543,11 +1696,11 @@
     {
      "id": "open.p5",
      "kind": "item",
-     "line": 112,
+     "line": 123,
      "sentences": [
       {
        "id": "open.p5.s1",
-       "line": 112,
+       "line": 123,
        "hash": "1dadb1ea0709",
        "text": "The date and findspot of the Petrie Museum sherd UC19502 should be in Petrie's publication of 1935, which has not been read for this page."
       }
@@ -1559,22 +1712,22 @@
    "id": "contact",
    "title": "Send a find or a correction",
    "level": "h2",
-   "line": 114,
+   "line": 125,
    "paragraphs": [
     {
      "id": "contact.p1",
      "kind": "text",
-     "line": 116,
+     "line": 127,
      "sentences": [
       {
        "id": "contact.p1.s1",
-       "line": 116,
+       "line": 127,
        "hash": "f8fbc31f2086",
        "text": "The author collects new finds for a later edition of the books."
       },
       {
        "id": "contact.p1.s2",
-       "line": 116,
+       "line": 127,
        "hash": "c5a239e4375f",
        "text": "A dated object that carries one of the three patterns, a study that this page does not list and a correction to the books or to this page are all welcome at (mailto:contact@flowerofliferesearch.com)."
       }
@@ -1585,7 +1738,7 @@
  ],
  "counts": {
   "sections": 10,
-  "paragraphs": 59,
-  "sentences": 181
+  "paragraphs": 68,
+  "sentences": 196
  }
 }

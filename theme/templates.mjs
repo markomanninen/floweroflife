@@ -94,7 +94,7 @@ ${body}
 </article>
 ${pager}
 <footer class="foot">
-<p>This book is also available on ${elsewhere(book)}.</p>
+<p>This book is also available on ${elsewhere(book)}. Known errors in the book are listed in the <a href="/errata/">errata</a>, and newer museum records in the <a href="/update-2026/">2026 update</a>.</p>
 <p>The text is © 2014–2026 ${esc(site.author)}. Each picture belongs to the holder named in its caption or on the credits page. Send new finds and corrections to <a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a>.</p>
 </footer>
 </main>

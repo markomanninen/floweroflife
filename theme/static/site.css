@@ -188,9 +188,12 @@ figcaption {
 }
 .fignum { font: 600 0.78rem/1 var(--sans); font-style: normal; letter-spacing: 0.04em; text-transform: uppercase; margin-right: 0.5em; color: var(--accent); }
 
-.figrow { display: grid; gap: 16px; margin: 1.8rem 0; align-items: end; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.figrow { display: grid; gap: 16px; margin: 1.8rem 0; align-items: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .figrow-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.figrow figure.fig { margin: 0; }
+/* Picture and caption sit on two shared rows, so the pictures of a row end on one line and their captions start on one line. */
+.figrow figure.fig { margin: 0; display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: 0; }
+.figrow figure.fig img { align-self: end; }
+.figrow figure.fig figcaption { align-self: start; }
 .figrow figure.fig img { width: auto !important; max-width: 100%; }
 @media (max-width: 560px) {
   .figrow-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
