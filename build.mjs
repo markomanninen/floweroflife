@@ -12,7 +12,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import MarkdownIt from 'markdown-it';
 import sharp from 'sharp';
-import { site, books, documents } from './site.config.mjs';
+import { site, books, documents, film } from './site.config.mjs';
 import { pageShell, docShell, homePage, notFoundPage, flowerSvg } from './theme/templates.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -583,7 +583,7 @@ async function main() {
     urls.push(`/${doc.slug}/`);
   }
 
-  write('index.html', homePage({ site, books, documents, esc, flower: flowerSvg() }));
+  write('index.html', homePage({ site, books, documents, film, esc, flower: flowerSvg() }));
   write('404.html', notFoundPage({ site, books, esc }));
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
   write(

@@ -11,6 +11,14 @@ export const site = {
   repo: 'https://github.com/markomanninen/floweroflife',
 };
 
+// The short film about the research. The front page shows it under the introduction.
+export const film = {
+  youtube: '_1GzGgwLb18',
+  title: 'The Flower of Life, a 3,600-year-old pattern in a virtual museum',
+  caption:
+    'This film of 88 seconds follows the figure from the gold foils of Mycenae to a statue from Java. Its museum hall and its guide Claudia are generated for the film, and the exhibits in the hall are modelled on the real objects.',
+};
+
 export const books = [
   {
     slug: 'artifacts',

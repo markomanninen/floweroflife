@@ -129,7 +129,14 @@ ${body}
 `;
 }
 
-export function homePage({ site, books, documents = [], esc, flower }) {
+export function homePage({ site, books, documents = [], film, esc, flower }) {
+  // The player comes from YouTube's address that sets no cookies before playback.
+  const filmSection = film
+    ? `<section class="film" aria-label="Film">
+<div class="film-frame"><iframe src="https://www.youtube-nocookie.com/embed/${film.youtube}?rel=0" title="${esc(film.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="film-caption">${esc(film.caption)}</p>
+</section>`
+    : '';
   const docCards = documents
     .filter((d) => d.card !== false)
     .map(
@@ -169,6 +176,7 @@ ${flower}
 <h1>${esc(site.title)}</h1>
 <p class="hero-lead">The Flower of Life is a figure of evenly spaced, overlapping circles. These two books by ${esc(site.author)} document where the figure appears on dated objects, from the Bronze Age Near East to the Renaissance, and what it meant to the people who used it.</p>
 </header>
+${filmSection}
 <section class="books" aria-label="Books">
 ${cards}
 </section>
